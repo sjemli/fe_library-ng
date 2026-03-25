@@ -1,0 +1,43 @@
+@import '~@leveris/library-common/styles/constants';
+@import './constants';
+
+$money-model-currency-select-margin-bottom: 0 !default;
+
+.#{$money-model-base-name} {
+  .#{$money-model-base-name}__input {
+    width: calc(100% - #{$size-s} - #{$inputs-small-width});
+  }
+
+  &_input_m {
+    .#{$money-model-base-name}__input {
+      width: $inputs-medium-width - $size-s - $inputs-small-width + 6px;
+    }
+  }
+
+  &_input_l {
+    .#{$money-model-base-name}__input {
+      width: $inputs-large-width - $size-s - $inputs-small-width + 6px;
+    }
+  }
+
+  &__currency-select {
+    display: inline-block;
+    margin-left: $size-s;
+    margin-bottom: $money-model-currency-select-margin-bottom;
+
+    & .#{$money-model-base-name}__currency-select-input {
+      width: $inputs-small-width;
+    }
+  }
+
+
+}
+
+.inputs_inline {
+  .#{$money-model-base-name} {
+    & .#{$money-model-base-name}__currency-select {
+      margin-bottom: $money-model-currency-select-margin-bottom;
+    }
+  }
+}
+

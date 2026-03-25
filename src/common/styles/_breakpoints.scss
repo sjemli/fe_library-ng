@@ -1,0 +1,55 @@
+@import 'container';
+
+$breakpoint-page-horizontal-padding-percent: 3 !default;
+$breakpoint-container-divisor: (100 - ($breakpoint-page-horizontal-padding-percent * 2)) !default; // padding 6%
+$breakpoint-scrollbar-width: 20 !default;
+$breakpoint-unit: 1px !default; // multiply unitless by unit - do not add, creates string.
+$breakpoint-unit-divisor: 1 !default; // for px use 1, for em *always* use 16
+$breakpoint-max-substractor: 1 !default;
+
+@function breakpoints($container, $divisor: $breakpoint-container-divisor, $scrollbar: $breakpoint-scrollbar-width) {
+  @return ceil((($container / $divisor) * 100) + $scrollbar)
+}
+
+$breakpoint-unitless-xsmall: breakpoints($container-unitless-width-xsmall) !default; // 427
+$breakpoint-unitless-small: breakpoints($container-unitless-width-small) !default; // 851
+$breakpoint-unitless-medium: breakpoints($container-unitless-width-medium) !default; // 1275
+$breakpoint-unitless-large: breakpoints($container-unitless-width-large) !default; // 1699
+$breakpoint-unitless-xlarge: breakpoints($container-unitless-width-xlarge) !default; // 2123
+
+@function breakpointUnit($breakpoint-unitless, $unit-divisor: $breakpoint-unit-divisor, $unit: $breakpoint-unit ) {
+  @return ($breakpoint-unitless / $breakpoint-unit-divisor) * $breakpoint-unit
+}
+
+$breakpoint-xsmall: breakpointUnit($breakpoint-unitless-xsmall) !default; // 427px
+$breakpoint-small: breakpointUnit($breakpoint-unitless-small) !default; // 851px
+$breakpoint-medium: breakpointUnit($breakpoint-unitless-medium) !default; // 1275px
+$breakpoint-large: breakpointUnit($breakpoint-unitless-large) !default; // 1699px
+$breakpoint-xlarge: breakpointUnit($breakpoint-unitless-xlarge) !default; // 2123px
+
+$breakpoint-unitless-xsmall-max: ($breakpoint-unitless-small - $breakpoint-max-substractor) !default;
+$breakpoint-unitless-small-max: ($breakpoint-unitless-medium - $breakpoint-max-substractor) !default;
+$breakpoint-unitless-medium-max: ($breakpoint-unitless-large - $breakpoint-max-substractor) !default;
+$breakpoint-unitless-large-max: ($breakpoint-unitless-xlarge - $breakpoint-max-substractor) !default;
+
+$breakpoint-xsmall-max: $breakpoint-unitless-xsmall-max * $breakpoint-unit !default; // 850px
+$breakpoint-small-max: $breakpoint-unitless-small-max * $breakpoint-unit !default; // 1274px
+$breakpoint-medium-max: $breakpoint-unitless-medium-max * $breakpoint-unit !default; // 1698px
+$breakpoint-large-max: $breakpoint-unitless-large-max * $breakpoint-unit !default; // 2122px
+
+$breakpoints: (
+  xsmall: $breakpoint-xsmall, // 427px
+  small: $breakpoint-small, // 851px
+  medium: $breakpoint-medium, // 1275px
+  large: $breakpoint-large, // 1699px
+  xlarge: $breakpoint-xlarge // 2123px
+);
+
+$breakpoints-max: (
+  xsmall: $breakpoint-xsmall-max, // 850px
+  small: $breakpoint-small-max, // 1274px
+  medium: $breakpoint-medium-max, // 1698px
+  large: $breakpoint-large-max // 2122px
+);
+
+$breakpoint-modal-close-text: 600px !default;

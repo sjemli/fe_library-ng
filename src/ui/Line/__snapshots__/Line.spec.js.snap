@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Line /> render() should be rendered with className 1`] = `
+<hr
+  className="ldb-lib-ui-line test__class_name"
+/>
+`;
+
+exports[`<Line /> render() should be rendered without props 1`] = `
+<hr
+  className="ldb-lib-ui-line"
+/>
+`;

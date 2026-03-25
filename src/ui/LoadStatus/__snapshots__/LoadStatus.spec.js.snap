@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<LoadStatus /> render() should be rendered loading status 1`] = `
+<div
+  className="lib-ui-load-status"
+>
+  <Pending />
+</div>
+`;
+
+exports[`<LoadStatus /> render() should be rendered with error 1`] = `
+<div
+  className="lib-ui-load-status lib-ui-load-status_error"
+>
+  <div
+    className="lib-ui-load-status__error"
+  >
+    <div
+      className="lib-ui-load-status__error-icon"
+    />
+    <div
+      className="lib-ui-load-status__error-text"
+    >
+      <FormattedMessage
+        defaultMessage="Cannot load data"
+        description="Cannot load data"
+        id="library.loadStatus.cannotLoadData"
+        values={Object {}}
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<LoadStatus /> render() should be rendered with error and with refresh button 1`] = `
+<div
+  className="lib-ui-load-status lib-ui-load-status_error"
+>
+  <div
+    className="lib-ui-load-status__error"
+  >
+    <div
+      className="lib-ui-load-status__error-icon"
+    />
+    <div
+      className="lib-ui-load-status__error-text"
+    >
+      <FormattedMessage
+        defaultMessage="Cannot load data"
+        description="Cannot load data"
+        id="library.loadStatus.cannotLoadData"
+        values={Object {}}
+      />
+    </div>
+    <Button
+      className="lib-ui-load-status__refresh-link"
+      formStatusProps={Object {}}
+      onClick={[Function]}
+      option="real-link"
+      type="button"
+    >
+      <FormattedMessage
+        defaultMessage="Please, try again"
+        description="Please try again message on load status"
+        id="library.loadStatus.pleaseTryAgain"
+        values={Object {}}
+      />
+    </Button>
+  </div>
+</div>
+`;
+
+exports[`<LoadStatus /> render() should be rendered without props 1`] = `""`;

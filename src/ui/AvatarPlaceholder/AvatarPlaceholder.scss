@@ -1,0 +1,9 @@
+$block-name: 'lib-avatar-placeholder';
+
+$ldb-lib-avatar-placeholder-background-size: contain !default;
+$ldb-lib-avatar-placeholder-border-radius: 50% !default;
+
+.#{$block-name} {
+  border-radius: $ldb-lib-avatar-placeholder-border-radius;
+  background-size: $ldb-lib-avatar-placeholder-background-size;
+}

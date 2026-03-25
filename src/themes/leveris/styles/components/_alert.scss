@@ -1,0 +1,47 @@
+$alert-font-size: $font-size-m;
+$alert-line-height: 18px;
+$alert-text-color: $color-leveris-black;
+$alert-font-size: $font-size-m;
+$alert-padding: 18px;
+$alert-padding-xsmall: 3px 18px;
+$alert-border-radius: 6px;
+$alert-border: 1px solid transparent;
+$alert-shadow: none;
+$alert-standard-bottom-shadow-size: 16px;
+$alert-content-wrapper-padding: 0;
+$alert-content-wrapper-padding-xsmall: 15px 12px 15px 0;
+
+$alert-close-width: $size-l;
+$alert-close-height: $size-l;
+$alert-close-top: 15px;
+$alert-close-right: $size-s;
+$alert-close-color: $color-leveris-black;
+$alert-close-background: url(~@leveris/theme-leveris/assets/close-black.svg);
+$alert-close-background-color-hover: rgba(0, 0, 0, 0.03);
+$alert-close-background-color-focus: transparent !default;
+$alert-close-box-shadow-focus: 0 0 16px rgba(35, 151, 218, 0.3);
+$alert-close-background-color-active: rgba(0, 0, 0, 0.04);
+
+// success
+$alert-success-border-color: $color-leveris-green-6;
+$alert-success-background-color: $color-leveris-green-1;
+
+// warning
+$alert-warning-border-color: $color-leveris-orange-6;
+$alert-warning-background-color: $color-leveris-orange-1;
+
+// danger/error
+$alert-danger-border-color: $color-leveris-red-6;
+$alert-danger-background-color: $color-leveris-red-1;
+
+// info
+$alert-info-border-color: $color-leveris-sea-6;
+$alert-info-background-color: $color-leveris-sea-1;
+
+// default
+$alert-default-border-color: $color-leveris-grayscale-6;
+$alert-default-background-color: $color-leveris-grayscale-1;
+
+
+// notifications
+$notification-box-shadow: 0 0 12px rgba(0, 0, 0, 0.04), 0 12px 24px rgba(0, 0, 0, 0.06);

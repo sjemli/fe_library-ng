@@ -1,0 +1,9 @@
+@import './constants';
+
+$block-name: "lib-split-formatter";
+
+.#{$block-name} {
+  &__chunk + &__chunk {
+    margin-left: $lib-split-formatter-space-size;
+  }
+}

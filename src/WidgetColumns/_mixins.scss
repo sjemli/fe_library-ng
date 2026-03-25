@@ -1,0 +1,14 @@
+@import './constants';
+
+@mixin widget-columns-container() {
+  display: flex;
+}
+
+@mixin widget-column {
+  flex-basis: $ldb-lib-widget-column-width;
+  margin-right: $ldb-lib-widget-columns-gap;
+
+  &:last-child {
+    margin-right: 0px;
+  }
+}

@@ -1,0 +1,171 @@
+$icons-path: '~@leveris/library-common/assets/icons' !default;
+
+// email icon
+$lib-icon-email: url('#{$icons-path}/email-gray.svg') !default;
+$lib-icon-email-primary: url('#{$icons-path}/email-orange.svg') !default;
+$lib-icon-email-hover: url('#{$icons-path}/email-hover.svg') !default;
+
+// phone icon
+$lib-icon-phone: url('#{$icons-path}/phone-gray.svg') !default;
+$lib-icon-phone-hover: url('#{$icons-path}/phone-hover.svg') !default;
+$lib-icon-phone-primary: url('#{$icons-path}/phone-orange.svg') !default;
+
+// position icon
+$lib-icon-position: url('#{$icons-path}/position-gray.svg') !default;
+$lib-icon-position-primary: url('#{$icons-path}/position-orange.svg') !default;
+$lib-icon-position-hover: url('#{$icons-path}/position-hover.svg') !default;
+
+// other icons
+$lib-life-insurance: url('#{$icons-path}/life-insurance.svg') !default;
+$icon-more-actions: url('#{$icons-path}/3-dots-white.svg') !default;
+$icon-more-actions-disabled: url('#{$icons-path}/3-dots-grey.svg') !default;
+$icon-more-actions-secondary: url('#{$icons-path}/3-dots.svg') !default;
+$icon-more-actions-hover: url('#{$icons-path}/3-dots-hover.svg') !default;
+$lib-error-icon: url('#{$icons-path}/error.svg') !default;
+$lib-warning-icon: url('#{$icons-path}/warning.svg') !default;
+$icon-close-white: url('#{$icons-path}/close-white.svg') !default;
+$three-dots-white: url('#{$icons-path}/3-dots-white.svg') !default;
+$arrow-right-white: url('#{$icons-path}/breadcrumbs-arrow-right-white.svg') !default;
+$lib-check-icon: url('#{$icons-path}/check.svg') !default;
+$lib-mail-provider-yahoo: url('#{$icons-path}/yahoo.svg') !default;
+$lib-mail-provider-gmail: url('#{$icons-path}/gmail.svg') !default;
+$lib-mail-provider-outlook: url('#{$icons-path}/outlook.svg') !default;
+$lib-poa-doc: url('#{$icons-path}/poa-doc.svg') !default;
+$lib-poa-doc-hover: url('#{$icons-path}/poa-doc-hover.svg') !default;
+$lib-question-mark-grey: url('#{$icons-path}/question-mark-grey.svg') !default;
+$lib-icon-lateral-chain: url('#{$icons-path}/lateral-chain.svg') !default;
+$lib-arrow-right-blue: url('#{$icons-path}/arrow-right-blue.svg') !default;
+$lib-arrow-down-blue: url('#{$icons-path}/arrow-down-blue.svg') !default;
+$lib-info: url('#{$icons-path}/info.svg');
+$lib-info-black: url('#{$icons-path}/info-black.svg');
+$lib-icon-tick-black: url('#{$icons-path}/black-check.svg') !default;
+$lib-icon-close-black: url('#{$icons-path}/black-x.svg') !default;
+$lib-close-blue: url('#{$icons-path}/close.svg') !default;
+$lib-profile: url('#{$icons-path}/profile.svg') !default;
+$lib-menu: url('#{$icons-path}/menu.svg') !default;
+
+
+// shield icons
+$lib-shield-green: url('#{$icons-path}/shield-green.svg') !default;
+$lib-shield-grey: url('#{$icons-path}/shield-grey.svg') !default;
+$lib-shield-red: url('#{$icons-path}/shield-red.svg') !default;
+$lib-shield-orange: url('#{$icons-path}/shield-orange.svg') !default;
+
+// trash icon
+$lib-trash: url('#{$icons-path}/trash.svg') !default;
+$lib-trash-hover: url('#{$icons-path}/trash-hover.svg') !default;
+
+// overlay icon
+$lib-overlay-failed: url('#{$icons-path}/overlay-icon-failed.svg') !default;
+$lib-overlay-unable-verify: url('#{$icons-path}/overlay-icon-unable_verify.svg') !default;
+$lib-overlay-not-verified: url('#{$icons-path}/overlay-icon-not_verified.svg') !default;
+$lib-overlay-verified: url('#{$icons-path}/overlay-icon-verified.svg') !default;
+
+// avatars
+$ldb-bo-icon-avatar-man: url('#{$icons-path}/avatar-man+uni.svg') !default;
+$ldb-bo-icon-avatar-woman: url('#{$icons-path}/avatar-woman.svg') !default;
+$ldb-bo-icon-avatar-uni: $ldb-bo-icon-avatar-man !default;
+$ldb-bo-icon-avatar-company: url('#{$icons-path}/avatar-company.svg') !default;
+$ldb-bo-icon-avatar-self-employee: url('#{$icons-path}/avatar-self-employee.svg') !default;
+$ldb-bo-icon-coborrower: url('#{$icons-path}/coborrower.svg') !default;
+
+// sort
+$lib-sort-asc: url('#{$icons-path}/sort-asc.svg') !default;
+$lib-sort-desc: url('#{$icons-path}/sort-desc.svg') !default;
+
+// status
+$lib-status-positive: url('#{$icons-path}/status-positive.svg') !default;
+$lib-status-negative: url('#{$icons-path}/status-negative.svg') !default;
+$lib-status-unknown: url('#{$icons-path}/status-unknown.svg') !default;
+
+// menu icons
+$lib-icon-add-friends: url(./icons/add-friends.svg) !default;
+$lib-icon-bank: url(./icons/bank.svg) !default;
+$lib-icon-card: url(./icons/card.svg) !default;
+$lib-icon-consents: url(./icons/consents.svg) !default;
+$lib-icon-direct-debit: url(./icons/direct-debit.svg) !default;
+$lib-icon-home: url(./icons/home.svg) !default;
+$lib-icon-lightbulb: url(./icons/lightbulb.svg) !default;
+$lib-icon-loans: url(./icons/loans.svg) !default;
+$lib-icon-refund: url(./icons/refund.svg) !default;
+$lib-icon-selfie: url(./icons/selfie.svg) !default;
+$lib-icon-settings: url(./icons/settings.svg) !default;
+$lib-icon-transfer-money: url(./icons/transfer-money.svg) !default;
+$lib-icon-accounting: url(./icons/accounting.svg) !default;
+
+$lib-icons: (
+  phone: $lib-icon-phone,
+  phone-primary: $lib-icon-phone-primary,
+  email: $lib-icon-email,
+  email-primary: $lib-icon-email-primary,
+  position: $lib-icon-position,
+  position-primary: $lib-icon-position-primary,
+  life-insurance: $lib-life-insurance,
+  more-actions: $icon-more-actions,
+  more-actions-secondary: $icon-more-actions-secondary,
+  more-actions-disabled: $icon-more-actions-disabled,
+  error: $lib-error-icon,
+  warning: $lib-warning-icon,
+  close-white: $icon-close-white,
+  three-dots-white: $three-dots-white,
+  arrow-right-white: $arrow-right-white,
+  check: $lib-check-icon,
+  mail-provider-yahoo: $lib-mail-provider-yahoo,
+  mail-provider-gmail: $lib-mail-provider-gmail,
+  mail-provider-outlook: $lib-mail-provider-outlook,
+  shield-green: $lib-shield-green,
+  shield-grey: $lib-shield-grey,
+  shield-red: $lib-shield-red,
+  shield-orange: $lib-shield-orange,
+  poa-doc: $lib-poa-doc,
+  trash: $lib-trash,
+  avatar-man: $ldb-bo-icon-avatar-man,
+  avatar-woman: $ldb-bo-icon-avatar-woman,
+  avatar-uni: $ldb-bo-icon-avatar-uni,
+  avatar-company: $ldb-bo-icon-avatar-company,
+  avatar-self-employee: $ldb-bo-icon-avatar-self-employee,
+  coborrower: $ldb-bo-icon-coborrower,
+  question-mark-grey: $lib-question-mark-grey,
+  sort-asc: $lib-sort-asc,
+  sort-desc: $lib-sort-desc,
+  lateral-chain: $lib-icon-lateral-chain,
+  arrow-right-blue: $lib-arrow-right-blue,
+  arrow-down-blue: $lib-arrow-down-blue,
+  status-positive: $lib-status-positive,
+  status-negative: $lib-status-negative,
+  status-unknown: $lib-status-unknown,
+  info: $lib-info,
+  info-black: $lib-info-black,
+  tick: $lib-icon-tick-black,
+  close: $lib-icon-close-black,
+  close-blue: $lib-close-blue,
+  menu: $lib-menu,
+  profile: $lib-profile,
+  add-friends: $lib-icon-add-friends,
+  bank: $lib-icon-bank,
+  card: $lib-icon-card,
+  consents: $lib-icon-consents,
+  direct-debit: $lib-icon-direct-debit,
+  home: $lib-icon-home,
+  lightbulb: $lib-icon-lightbulb,
+  loans: $lib-icon-loans,
+  refund: $lib-icon-refund,
+  selfie: $lib-icon-selfie,
+  settings: $lib-icon-settings,
+  transfer-money: $lib-icon-transfer-money,
+  accounting: $lib-icon-accounting,
+);
+
+$lib-hover-icons: (
+  phone: $lib-icon-phone-hover,
+  phone-primary: $lib-icon-phone-hover,
+  email: $lib-icon-email-hover,
+  email-primary: $lib-icon-email-hover,
+  more-actions: $icon-more-actions,
+  more-actions-secondary: $icon-more-actions-hover,
+  more-actions-disabled: $icon-more-actions-disabled,
+  poa-doc: $lib-poa-doc-hover,
+  trash: $lib-trash-hover,
+  position: $lib-icon-position-hover,
+  position-primary: $lib-icon-position-hover,
+);

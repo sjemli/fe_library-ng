@@ -1,0 +1,20 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'tooltip-note';
+
+$tooltip-content-background-color: $grey-color-1 !default;
+
+.#{$base-name} {
+  display: inline-block;
+
+  &__content {
+    width: $size-m;
+    height: $size-m;
+    font-size: $font-size-2xs;
+    color: $text-color-inverse;
+    line-height: $size-m;
+    text-align: center;
+    border-radius: $size-s;
+    background-color: $tooltip-content-background-color;
+  }
+}

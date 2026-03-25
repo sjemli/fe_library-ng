@@ -1,0 +1,32 @@
+@import '~@leveris/library-common/styles/constants';
+@import './constants';
+
+// Color of background where ProgressStepper is going to be appeared
+$lib-progress-stepper-step-icon-outline-color: $light-color;
+
+// Pending color settings
+$pending-first-color: $color-green-cover;
+$pending-second-color: $color-green-cover;
+$pending-third-color: $color-green-cover;
+$pending-first-border-color: $light-color;
+$pending-second-border-color: $light-color;
+$pending-third-border-color: $light-color;
+
+$logo-background-image: url(~@leveris/platform-ib/assets/fastBank-logo-login.svg);
+
+// Guidepost color
+$guidepost-heading-background-color: $color-green-cover;
+$guidepost-boxed-border: 1px solid $color-green-cover;
+$guidepost-boxed-background-color: $color-green-cover;
+
+//Inbox message color
+$inbox-message-background-color: $color-green-cover;
+
+// Navigation
+$navigation-responsive-dropdown-menu-background-color: $color-green-cover;
+$navigation-dropdown-link-background: $color-green-cover;
+
+$navigation-menu-item-link-hover-background-color: $color-green-cover;
+
+$navigation-menu-item-responsive-background-color: $color-green-cover;
+$navigation-menu-item-responsive-background-hover-color: $color-green-cover-hover;

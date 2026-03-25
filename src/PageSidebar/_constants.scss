@@ -1,0 +1,16 @@
+@import '~@leveris/library-common/styles/constants';
+
+$page-sidebar-background-color: $grey-color-8 !default;
+$page-sidebar-breakpoint-m: large !default;
+$page-sidebar-breakpoint-l: xlarge !default;
+$page-sidebar-width-s: 100% !default;
+$page-sidebar-width-m: columns(3) !default;
+$page-sidebar-width-l: columns(4) !default;
+$page-sidebar-padding-s: $size-xl !default;
+$page-sidebar-padding-m: $size-l !default;
+$page-sidebar-padding-top-m: $size-xl !default;
+$page-sidebar-padding-l: $size-2xl !default;
+$page-sidebar-padding-top-l: $size-xl !default;
+$page-sidebar-position-top: $size-3xl !default;
+$page-sidebar-content-position: fixed !default;
+

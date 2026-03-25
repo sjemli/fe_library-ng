@@ -1,0 +1,39 @@
+{
+  "name": "@leveris/library-option-card",
+  "version": "1.3.0",
+  "description": "Option card input component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@finfactory.com",
+  "license": "UNLICENSED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bait"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "^3.0.0",
+    "@leveris/library-dll": "^3.0.1",
+    "@leveris/stylelint-config": "latest",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-card": "^1.2.0",
+    "@leveris/library-checkbox": "^1.4.0",
+    "@leveris/library-utils": "^2.8.0"
+  }
+}

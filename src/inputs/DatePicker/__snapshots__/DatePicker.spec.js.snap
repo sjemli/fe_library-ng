@@ -1,0 +1,811 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<DatePicker /> render() Render DatePicker with en moment locale 1`] = `
+<IntlProvider
+  locale="en"
+>
+  <InjectIntl(DatePicker)
+    displayDateFormat="M/D/YYYY"
+    formProps={
+      Object {
+        "value": "2019-12-03T16:34:27.853Z",
+      }
+    }
+    inputName="datePicker"
+  >
+    <DatePicker
+      align={
+        Object {
+          "offset": Array [
+            0,
+            4,
+          ],
+          "points": Array [
+            "tl",
+            "bl",
+          ],
+        }
+      }
+      calendarComponent={[Function]}
+      calendarProps={Object {}}
+      datePickerProps={Object {}}
+      dayFormat="D"
+      disabled={false}
+      displayDateFormat="M/D/YYYY"
+      endOfDay={false}
+      formProps={
+        Object {
+          "value": "2019-12-03T16:34:27.853Z",
+        }
+      }
+      getDateValueOnChange={[Function]}
+      getFormValueFromMoment={[Function]}
+      getFormattedInputValue={[Function]}
+      getMomentFromFormValue={[Function]}
+      groupClassName=""
+      inputName="datePicker"
+      inputProps={Object {}}
+      intl={
+        Object {
+          "defaultFormats": Object {},
+          "defaultLocale": "en",
+          "formatDate": [Function],
+          "formatHTMLMessage": [Function],
+          "formatMessage": [Function],
+          "formatNumber": [Function],
+          "formatPlural": [Function],
+          "formatRelative": [Function],
+          "formatTime": [Function],
+          "formats": Object {},
+          "formatters": Object {
+            "getDateTimeFormat": [Function],
+            "getMessageFormat": [Function],
+            "getNumberFormat": [Function],
+            "getPluralFormat": [Function],
+            "getRelativeFormat": [Function],
+          },
+          "locale": "en",
+          "messages": Object {},
+          "now": [Function],
+          "onError": [Function],
+          "textComponent": "span",
+          "timeZone": null,
+        }
+      }
+      modifiers=""
+      monthBeforeYear={true}
+      monthFormat="MMMM"
+      noValidation={false}
+      outputDateFormat="YYYY-MM-DD"
+      outputDateTimeFormat="YYYY-MM-DDTHH:mm:ss.SSSZ"
+      placeholder="%F"
+      yearFormat="YYYY"
+    >
+      <InputLayout
+        afterAddon=""
+        baseClassName="input"
+        beforeAddon=""
+        formProps={
+          Object {
+            "value": "2019-12-03T16:34:27.853Z",
+          }
+        }
+        groupClassName="lib-date-picker"
+        label=""
+        labelClassName=""
+        modifiers=""
+        noValidation={false}
+        secondaryLabel=""
+        secondaryLabelClassName=""
+        validationClassName=""
+      >
+        <div
+          className="input__group lib-date-picker input__group_addon"
+        >
+          <Picker
+            align={
+              Object {
+                "offset": Array [
+                  0,
+                  4,
+                ],
+                "points": Array [
+                  "tl",
+                  "bl",
+                ],
+              }
+            }
+            calendar={
+              <CalendarMixinWrapper
+                className="lib-date-picker"
+                focusablePanel={true}
+                format="M/D/YYYY"
+                locale={
+                  Object {
+                    "backToToday": "Today",
+                    "clear": "Clear",
+                    "dateFormat": "M/D/YYYY",
+                    "dateSelect": "Select date",
+                    "dateTimeFormat": "M/D/YYYY HH:mm:ss",
+                    "dayFormat": "D",
+                    "decadeSelect": "Choose a decade",
+                    "month": "Month",
+                    "monthBeforeYear": true,
+                    "monthSelect": "Choose a month",
+                    "nextCentury": "Next century",
+                    "nextDecade": "Next decade",
+                    "nextMonth": "Next month (PageDown)",
+                    "nextYear": "Next year (Control + right)",
+                    "now": "Now",
+                    "ok": "Ok",
+                    "previousCentury": "Last century",
+                    "previousDecade": "Last decade",
+                    "previousMonth": "Previous month (PageUp)",
+                    "previousYear": "Last year (Control + left)",
+                    "timeSelect": "Select time",
+                    "today": "Today",
+                    "weekSelect": "Choose a week",
+                    "year": "Year",
+                    "yearFormat": "YYYY",
+                    "yearSelect": "Choose a year",
+                  }
+                }
+                onChange={[Function]}
+                onClear={[Function]}
+                onKeyDown={[Function]}
+                onOk={[Function]}
+                onPanelChange={[Function]}
+                onSelect={[Function]}
+                prefixCls="rc-calendar"
+                renderFooter={[Function]}
+                renderSidebar={[Function]}
+                showDateInput={false}
+                showToday={false}
+                style={Object {}}
+                timePicker={null}
+                visible={true}
+              />
+            }
+            defaultOpen={false}
+            disabled={false}
+            getCalendarContainer={[Function]}
+            onBlur={[Function]}
+            onChange={[Function]}
+            onOpenChange={[Function]}
+            placement="bottomLeft"
+            prefixCls="rc-calendar-picker"
+            style={Object {}}
+            value={"2019-12-03T16:34:27.853Z"}
+          >
+            <Trigger
+              action={
+                Array [
+                  "click",
+                ]
+              }
+              afterPopupVisibleChange={[Function]}
+              blurDelay={0.15}
+              builtinPlacements={
+                Object {
+                  "bottomLeft": Object {
+                    "offset": Array [
+                      0,
+                      -3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "tl",
+                      "tl",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "bottomRight": Object {
+                    "offset": Array [
+                      0,
+                      -3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "tr",
+                      "tr",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "topLeft": Object {
+                    "offset": Array [
+                      0,
+                      3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "bl",
+                      "bl",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "topRight": Object {
+                    "offset": Array [
+                      0,
+                      3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "br",
+                      "br",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                }
+              }
+              defaultPopupVisible={false}
+              destroyPopupOnHide={true}
+              focusDelay={0}
+              getDocument={[Function]}
+              getPopupClassNameFromAlign={[Function]}
+              getPopupContainer={[Function]}
+              hideAction={Array []}
+              mask={false}
+              maskClosable={true}
+              mouseEnterDelay={0}
+              mouseLeaveDelay={0.1}
+              onPopupAlign={[Function]}
+              onPopupVisibleChange={[Function]}
+              popup={
+                <CalendarMixinWrapper
+                  className="lib-date-picker"
+                  defaultValue={"2019-12-03T16:34:27.853Z"}
+                  focusablePanel={true}
+                  format="M/D/YYYY"
+                  locale={
+                    Object {
+                      "backToToday": "Today",
+                      "clear": "Clear",
+                      "dateFormat": "M/D/YYYY",
+                      "dateSelect": "Select date",
+                      "dateTimeFormat": "M/D/YYYY HH:mm:ss",
+                      "dayFormat": "D",
+                      "decadeSelect": "Choose a decade",
+                      "month": "Month",
+                      "monthBeforeYear": true,
+                      "monthSelect": "Choose a month",
+                      "nextCentury": "Next century",
+                      "nextDecade": "Next decade",
+                      "nextMonth": "Next month (PageDown)",
+                      "nextYear": "Next year (Control + right)",
+                      "now": "Now",
+                      "ok": "Ok",
+                      "previousCentury": "Last century",
+                      "previousDecade": "Last decade",
+                      "previousMonth": "Previous month (PageUp)",
+                      "previousYear": "Last year (Control + left)",
+                      "timeSelect": "Select time",
+                      "today": "Today",
+                      "weekSelect": "Choose a week",
+                      "year": "Year",
+                      "yearFormat": "YYYY",
+                      "yearSelect": "Choose a year",
+                    }
+                  }
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onClear={[Function]}
+                  onKeyDown={[Function]}
+                  onOk={[Function]}
+                  onPanelChange={[Function]}
+                  onSelect={[Function]}
+                  prefixCls="rc-calendar"
+                  renderFooter={[Function]}
+                  renderSidebar={[Function]}
+                  selectedValue={"2019-12-03T16:34:27.853Z"}
+                  showDateInput={false}
+                  showToday={false}
+                  style={Object {}}
+                  timePicker={null}
+                  visible={true}
+                />
+              }
+              popupAlign={
+                Object {
+                  "offset": Array [
+                    0,
+                    4,
+                  ],
+                  "points": Array [
+                    "tl",
+                    "bl",
+                  ],
+                }
+              }
+              popupClassName=""
+              popupPlacement="bottomLeft"
+              popupStyle={Object {}}
+              popupVisible={false}
+              prefixCls="rc-calendar-picker"
+              showAction={Array []}
+            >
+              <InputElement
+                autoComplete="off"
+                baseClassName="input"
+                disabled={false}
+                formProps={
+                  Object {
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "value": "12/3/2019",
+                  }
+                }
+                inputClassName=""
+                inputName="datePicker"
+                isPassword={false}
+                key="trigger"
+                modifiers=""
+                noValidation={false}
+                onClick={[Function]}
+                onKeyDown={[Function]}
+                onKeyPress={[Function]}
+                onMouseDown={[Function]}
+                onTouchStart={[Function]}
+                placeholder="M/D/YYYY"
+              >
+                <input
+                  autoComplete="off"
+                  className="input__input"
+                  disabled={false}
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyPress={[Function]}
+                  onMouseDown={[Function]}
+                  placeholder="M/D/YYYY"
+                  type="text"
+                  value="12/3/2019"
+                />
+              </InputElement>
+            </Trigger>
+          </Picker>
+          <div
+            className="input__validation-container"
+          >
+            <ValidationMessage
+              className=""
+              error={false}
+              show={false}
+            />
+          </div>
+        </div>
+      </InputLayout>
+    </DatePicker>
+  </InjectIntl(DatePicker)>
+</IntlProvider>
+`;
+
+exports[`<DatePicker /> render() Render DatePicker with en-gb moment locale 1`] = `
+<IntlProvider
+  locale="en"
+>
+  <InjectIntl(DatePicker)
+    displayDateFormat="D/M/YYYY"
+    formProps={
+      Object {
+        "value": "2019-12-03T16:34:27.887Z",
+      }
+    }
+    inputName="datePicker"
+  >
+    <DatePicker
+      align={
+        Object {
+          "offset": Array [
+            0,
+            4,
+          ],
+          "points": Array [
+            "tl",
+            "bl",
+          ],
+        }
+      }
+      calendarComponent={[Function]}
+      calendarProps={Object {}}
+      datePickerProps={Object {}}
+      dayFormat="D"
+      disabled={false}
+      displayDateFormat="D/M/YYYY"
+      endOfDay={false}
+      formProps={
+        Object {
+          "value": "2019-12-03T16:34:27.887Z",
+        }
+      }
+      getDateValueOnChange={[Function]}
+      getFormValueFromMoment={[Function]}
+      getFormattedInputValue={[Function]}
+      getMomentFromFormValue={[Function]}
+      groupClassName=""
+      inputName="datePicker"
+      inputProps={Object {}}
+      intl={
+        Object {
+          "defaultFormats": Object {},
+          "defaultLocale": "en",
+          "formatDate": [Function],
+          "formatHTMLMessage": [Function],
+          "formatMessage": [Function],
+          "formatNumber": [Function],
+          "formatPlural": [Function],
+          "formatRelative": [Function],
+          "formatTime": [Function],
+          "formats": Object {},
+          "formatters": Object {
+            "getDateTimeFormat": [Function],
+            "getMessageFormat": [Function],
+            "getNumberFormat": [Function],
+            "getPluralFormat": [Function],
+            "getRelativeFormat": [Function],
+          },
+          "locale": "en",
+          "messages": Object {},
+          "now": [Function],
+          "onError": [Function],
+          "textComponent": "span",
+          "timeZone": null,
+        }
+      }
+      modifiers=""
+      monthBeforeYear={true}
+      monthFormat="MMMM"
+      noValidation={false}
+      outputDateFormat="YYYY-MM-DD"
+      outputDateTimeFormat="YYYY-MM-DDTHH:mm:ss.SSSZ"
+      placeholder="%F"
+      yearFormat="YYYY"
+    >
+      <InputLayout
+        afterAddon=""
+        baseClassName="input"
+        beforeAddon=""
+        formProps={
+          Object {
+            "value": "2019-12-03T16:34:27.887Z",
+          }
+        }
+        groupClassName="lib-date-picker"
+        label=""
+        labelClassName=""
+        modifiers=""
+        noValidation={false}
+        secondaryLabel=""
+        secondaryLabelClassName=""
+        validationClassName=""
+      >
+        <div
+          className="input__group lib-date-picker input__group_addon"
+        >
+          <Picker
+            align={
+              Object {
+                "offset": Array [
+                  0,
+                  4,
+                ],
+                "points": Array [
+                  "tl",
+                  "bl",
+                ],
+              }
+            }
+            calendar={
+              <CalendarMixinWrapper
+                className="lib-date-picker"
+                focusablePanel={true}
+                format="D/M/YYYY"
+                locale={
+                  Object {
+                    "backToToday": "Today",
+                    "clear": "Clear",
+                    "dateFormat": "M/D/YYYY",
+                    "dateSelect": "Select date",
+                    "dateTimeFormat": "M/D/YYYY HH:mm:ss",
+                    "dayFormat": "D",
+                    "decadeSelect": "Choose a decade",
+                    "month": "Month",
+                    "monthBeforeYear": true,
+                    "monthSelect": "Choose a month",
+                    "nextCentury": "Next century",
+                    "nextDecade": "Next decade",
+                    "nextMonth": "Next month (PageDown)",
+                    "nextYear": "Next year (Control + right)",
+                    "now": "Now",
+                    "ok": "Ok",
+                    "previousCentury": "Last century",
+                    "previousDecade": "Last decade",
+                    "previousMonth": "Previous month (PageUp)",
+                    "previousYear": "Last year (Control + left)",
+                    "timeSelect": "Select time",
+                    "today": "Today",
+                    "weekSelect": "Choose a week",
+                    "year": "Year",
+                    "yearFormat": "YYYY",
+                    "yearSelect": "Choose a year",
+                  }
+                }
+                onChange={[Function]}
+                onClear={[Function]}
+                onKeyDown={[Function]}
+                onOk={[Function]}
+                onPanelChange={[Function]}
+                onSelect={[Function]}
+                prefixCls="rc-calendar"
+                renderFooter={[Function]}
+                renderSidebar={[Function]}
+                showDateInput={false}
+                showToday={false}
+                style={Object {}}
+                timePicker={null}
+                visible={true}
+              />
+            }
+            defaultOpen={false}
+            disabled={false}
+            getCalendarContainer={[Function]}
+            onBlur={[Function]}
+            onChange={[Function]}
+            onOpenChange={[Function]}
+            placement="bottomLeft"
+            prefixCls="rc-calendar-picker"
+            style={Object {}}
+            value={"2019-12-03T16:34:27.887Z"}
+          >
+            <Trigger
+              action={
+                Array [
+                  "click",
+                ]
+              }
+              afterPopupVisibleChange={[Function]}
+              blurDelay={0.15}
+              builtinPlacements={
+                Object {
+                  "bottomLeft": Object {
+                    "offset": Array [
+                      0,
+                      -3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "tl",
+                      "tl",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "bottomRight": Object {
+                    "offset": Array [
+                      0,
+                      -3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "tr",
+                      "tr",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "topLeft": Object {
+                    "offset": Array [
+                      0,
+                      3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "bl",
+                      "bl",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                  "topRight": Object {
+                    "offset": Array [
+                      0,
+                      3,
+                    ],
+                    "overflow": Object {
+                      "adjustX": 1,
+                      "adjustY": 1,
+                    },
+                    "points": Array [
+                      "br",
+                      "br",
+                    ],
+                    "targetOffset": Array [
+                      0,
+                      0,
+                    ],
+                  },
+                }
+              }
+              defaultPopupVisible={false}
+              destroyPopupOnHide={true}
+              focusDelay={0}
+              getDocument={[Function]}
+              getPopupClassNameFromAlign={[Function]}
+              getPopupContainer={[Function]}
+              hideAction={Array []}
+              mask={false}
+              maskClosable={true}
+              mouseEnterDelay={0}
+              mouseLeaveDelay={0.1}
+              onPopupAlign={[Function]}
+              onPopupVisibleChange={[Function]}
+              popup={
+                <CalendarMixinWrapper
+                  className="lib-date-picker"
+                  defaultValue={"2019-12-03T16:34:27.887Z"}
+                  focusablePanel={true}
+                  format="D/M/YYYY"
+                  locale={
+                    Object {
+                      "backToToday": "Today",
+                      "clear": "Clear",
+                      "dateFormat": "M/D/YYYY",
+                      "dateSelect": "Select date",
+                      "dateTimeFormat": "M/D/YYYY HH:mm:ss",
+                      "dayFormat": "D",
+                      "decadeSelect": "Choose a decade",
+                      "month": "Month",
+                      "monthBeforeYear": true,
+                      "monthSelect": "Choose a month",
+                      "nextCentury": "Next century",
+                      "nextDecade": "Next decade",
+                      "nextMonth": "Next month (PageDown)",
+                      "nextYear": "Next year (Control + right)",
+                      "now": "Now",
+                      "ok": "Ok",
+                      "previousCentury": "Last century",
+                      "previousDecade": "Last decade",
+                      "previousMonth": "Previous month (PageUp)",
+                      "previousYear": "Last year (Control + left)",
+                      "timeSelect": "Select time",
+                      "today": "Today",
+                      "weekSelect": "Choose a week",
+                      "year": "Year",
+                      "yearFormat": "YYYY",
+                      "yearSelect": "Choose a year",
+                    }
+                  }
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onClear={[Function]}
+                  onKeyDown={[Function]}
+                  onOk={[Function]}
+                  onPanelChange={[Function]}
+                  onSelect={[Function]}
+                  prefixCls="rc-calendar"
+                  renderFooter={[Function]}
+                  renderSidebar={[Function]}
+                  selectedValue={"2019-12-03T16:34:27.887Z"}
+                  showDateInput={false}
+                  showToday={false}
+                  style={Object {}}
+                  timePicker={null}
+                  visible={true}
+                />
+              }
+              popupAlign={
+                Object {
+                  "offset": Array [
+                    0,
+                    4,
+                  ],
+                  "points": Array [
+                    "tl",
+                    "bl",
+                  ],
+                }
+              }
+              popupClassName=""
+              popupPlacement="bottomLeft"
+              popupStyle={Object {}}
+              popupVisible={false}
+              prefixCls="rc-calendar-picker"
+              showAction={Array []}
+            >
+              <InputElement
+                autoComplete="off"
+                baseClassName="input"
+                disabled={false}
+                formProps={
+                  Object {
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "value": "3/12/2019",
+                  }
+                }
+                inputClassName=""
+                inputName="datePicker"
+                isPassword={false}
+                key="trigger"
+                modifiers=""
+                noValidation={false}
+                onClick={[Function]}
+                onKeyDown={[Function]}
+                onKeyPress={[Function]}
+                onMouseDown={[Function]}
+                onTouchStart={[Function]}
+                placeholder="D/M/YYYY"
+              >
+                <input
+                  autoComplete="off"
+                  className="input__input"
+                  disabled={false}
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyPress={[Function]}
+                  onMouseDown={[Function]}
+                  placeholder="D/M/YYYY"
+                  type="text"
+                  value="3/12/2019"
+                />
+              </InputElement>
+            </Trigger>
+          </Picker>
+          <div
+            className="input__validation-container"
+          >
+            <ValidationMessage
+              className=""
+              error={false}
+              show={false}
+            />
+          </div>
+        </div>
+      </InputLayout>
+    </DatePicker>
+  </InjectIntl(DatePicker)>
+</IntlProvider>
+`;

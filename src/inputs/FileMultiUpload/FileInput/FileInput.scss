@@ -1,0 +1,9 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'lib-filemultiupload-file-input';
+
+.#{$block-name} {
+  &__input {
+    display: none;
+  }
+}

@@ -1,0 +1,109 @@
+@import '~@leveris/library-common/styles/constants';
+@import '../styles/constants';
+@import '../styles/mixins';
+
+$backoffice-layout-base-name: 'backoffice-container';
+
+$backoffice-layout-background-color: transparent !default;
+$backoffice-layout-background-image: none !default;
+$backoffice-layout-background-repeat: no-repeat !default;
+$backoffice-layout-background-position: top right !default;
+$backoffice-layout-content-padding: 0 24px !default;
+
+$backoffice-layout-nav-container-base-l: $container-width-large;
+$backoffice-layout-nav-container-base-xl: $container-width-xlarge;
+$backoffice-layout-nav-container-padding-correction: 37px;
+$backoffice-layout-nav-container-l: ($backoffice-layout-nav-container-base-l
++ $backoffice-layout-nav-container-padding-correction);
+$backoffice-layout-nav-container-xl: ($backoffice-layout-nav-container-base-xl
++ $backoffice-layout-nav-container-padding-correction);
+$backoffice-layout-nav-padding: 0 !default;
+$backoffice-layout-nav-padding-small: 0 !default;
+$backoffice-layout-nav-padding-large: 0 !default;
+
+$backoffice-layout-breadcrumb-box-sizing: border-box !default;
+
+.#{$backoffice-layout-base-name} {
+  background-image: $backoffice-layout-background-image;
+  background-position: $backoffice-layout-background-position;
+  background-repeat: $backoffice-layout-background-repeat;
+  background-color: $backoffice-layout-background-color;
+
+  &__nav {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: $backoffice-layout-nav-padding;
+
+    @include screen(small) {
+      flex-direction: row;
+      padding: $backoffice-layout-nav-padding-small;
+    }
+
+    @include screen(large) {
+      max-width: $backoffice-layout-nav-container-l;
+      padding: $backoffice-layout-nav-padding-large;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    @include screen(xlarge) {
+      max-width: $backoffice-layout-nav-container-xl;
+      margin-right: auto;
+      margin-left: auto;
+    }
+  }
+
+  &__nav-content {
+    &_left {
+      display: flex;
+      justify-content: space-between;
+
+      @include screen(small) {
+        flex: 1 1 0;
+        justify-content: flex-start;
+      }
+    }
+
+    &_right {
+      display: flex;
+      flex: 1 1 0;
+      justify-content: flex-end;
+
+      @include screen-max(xsmall) {
+        display: none;
+      }
+    }
+  }
+
+  &__bread-crumbs {
+    box-sizing: $backoffice-layout-breadcrumb-box-sizing;
+    padding: $ldb-bo-breadcrumbs-padding;
+
+    @include screen(small) {
+      padding: $ldb-bo-breadcrumbs-small-screen-padding;
+    }
+
+    @include screen(large) {
+      padding: $ldb-bo-breadcrumbs-large-screen-padding;
+    }
+
+    @include responsive-container();
+  }
+
+  &__content {
+    padding: $backoffice-layout-content-padding;
+  }
+
+  &__content + & {
+    &__footer {
+      height: 80px;
+    }
+  }
+
+  &__footer {
+    height: $ldb-bo-footer-height;
+    background-color: $ldb-bo-footer-background-color;
+  }
+}

@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<WidgetSection /> render() should be rendered with label and actions 1`] = `
+<div
+  className="ldb-lib-ui-widget-section"
+>
+  <SectionLine
+    className="ldb-lib-ui-widget-section__line"
+  >
+    <span>
+      test label
+    </span>
+  </SectionLine>
+  <div
+    className="ldb-lib-ui-widget-section__actions-button-wrapper"
+  >
+    <DropdownButton
+      align="left"
+      buttonOption="secondary"
+      disabled={false}
+      menuClassName=""
+      menuItems={
+        Array [
+          Object {
+            "id": "test action",
+            "title": <span>
+              test action
+            </span>,
+          },
+        ]
+      }
+      menuTitle={
+        <InjectIntl(FormattedMessage)
+          defaultMessage="Action"
+          description="Dropdown button title"
+          id="library.widgetSection.action"
+        />
+      }
+      onMenuItemClick={[Function]}
+    />
+  </div>
+  <WidgetDashboard
+    blockName="ldb-lib-widget-dashboard"
+  >
+    widget section
+  </WidgetDashboard>
+</div>
+`;
+
+exports[`<WidgetSection /> render() should be rendered with label and className 1`] = `
+<div
+  className="ldb-lib-ui-widget-section test__class_name"
+>
+  <SectionLine
+    className="ldb-lib-ui-widget-section__line"
+  >
+    <span>
+      test label
+    </span>
+  </SectionLine>
+  <WidgetDashboard
+    blockName="ldb-lib-widget-dashboard"
+  >
+    widget section
+  </WidgetDashboard>
+</div>
+`;

@@ -1,0 +1,37 @@
+@import './constants';
+@import '~@leveris/library-button/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$widget-status-float: right !default;
+$widget-status-padding: 18px 0 18px 18px !default;
+$widget-status-font-size: $font-size-s !default;
+
+@mixin widget-status-font-size($font-size: $widget-status-font-size) {
+  font-size: $font-size;
+}
+
+@mixin widget-status($color) {
+  @include text-label($color);
+  @include widget-status-font-size();
+
+  float: $widget-status-float;
+  padding: $widget-status-padding;
+}
+
+/**
+* animation scale-up-center
+*/
+@keyframes widget-scale-up-center {
+  0% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@mixin widget-scale-up-animation($time: 0.3s) {
+  animation: widget-scale-up-center $time cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  animation-fill-mode: initial;
+}

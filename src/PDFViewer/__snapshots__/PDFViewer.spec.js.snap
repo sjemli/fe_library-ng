@@ -1,0 +1,146 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PDFViewer /> render() should be rendered with file loaded from DMS 1`] = `
+<Document
+  className="lib-pdf-viewer__document"
+  error={
+    <LoadStatus
+      error={true}
+      loading={false}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={false}
+    >
+      [Function]
+    </LoadStatus>
+  }
+  file="/api/mw-dms-bo/api/private/dms/tokens/fakeDownloadToken/!downloadFile"
+  loading={
+    <LoadStatus
+      error={false}
+      loading={true}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={false}
+    >
+      [Function]
+    </LoadStatus>
+  }
+  noData={
+    <EmptyList
+      footerAddon=""
+      image="neutral-emoji"
+      imageClassName=""
+      message={
+        <InjectIntl(FormattedMessage)
+          defaultMessage="No data"
+          description="Message displayed when the pdf viewer has no data"
+          id="library.pdfViewer.noDataMessage"
+        />
+      }
+      size="small"
+      titleClassName=""
+    />
+  }
+  onLoadSuccess={[Function]}
+  onPassword={[Function]}
+  options={
+    Object {
+      "cMapPacked": true,
+      "cMapUrl": "/cmaps/",
+    }
+  }
+  renderMode="svg"
+/>
+`;
+
+exports[`<PDFViewer /> render() should be rendered with file which is instance of Blob 1`] = `
+<Document
+  className="lib-pdf-viewer__document"
+  error={
+    <LoadStatus
+      error={true}
+      loading={false}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={false}
+    >
+      [Function]
+    </LoadStatus>
+  }
+  file={
+    Object {
+      "size": 85409,
+      "type": "application/octet-stream",
+    }
+  }
+  loading={
+    <LoadStatus
+      error={false}
+      loading={true}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={false}
+    >
+      [Function]
+    </LoadStatus>
+  }
+  noData={
+    <EmptyList
+      footerAddon=""
+      image="neutral-emoji"
+      imageClassName=""
+      message={
+        <InjectIntl(FormattedMessage)
+          defaultMessage="No data"
+          description="Message displayed when the pdf viewer has no data"
+          id="library.pdfViewer.noDataMessage"
+        />
+      }
+      size="small"
+      titleClassName=""
+    />
+  }
+  onLoadSuccess={[Function]}
+  onPassword={[Function]}
+  options={
+    Object {
+      "cMapPacked": true,
+      "cMapUrl": "/cmaps/",
+    }
+  }
+  renderMode="svg"
+/>
+`;

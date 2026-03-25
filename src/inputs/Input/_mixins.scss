@@ -1,0 +1,33 @@
+@import './_constants.scss';
+
+@mixin input {
+  display: $inputs-input-display;
+  box-sizing: $inputs-input-box-sizing;
+  font-family: $inputs-input-font;
+  font-weight: $inputs-input-font-weight;
+  font-size: $inputs-input-font-size;
+  border: $inputs-input-border;
+  border-radius: $inputs-input-border-radius;
+  color: $inputs-input-color;
+  padding: $inputs-input-padding;
+  height: $inputs-input-height;
+  width: $inputs-input-width;
+  outline: $inputs-input-outline;
+
+  &::placeholder {
+    font-weight: $inputs-input-placeholder-font-weight;
+    font-style: $inputs-input-placeholder-font-style;
+    color: $inputs-input-placeholder-color;
+  }
+
+  &:focus {
+    border: $inputs-input-focus-border;
+    box-shadow: $inputs-input-focus-shadow;
+  }
+
+  &:disabled {
+    background-color: $inputs-input-disabled-background;
+    color: $inputs-input-disabled-color;
+    border: $inputs-input-disabled-border;
+  }
+}

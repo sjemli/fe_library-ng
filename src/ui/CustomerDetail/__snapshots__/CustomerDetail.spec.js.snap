@@ -1,0 +1,150 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CustomerDetail should be rendered with basic props 1`] = `
+<div
+  className="ldb-bo-customer-detail"
+>
+  <div
+    className="ldb-bo-customer-detail__contact"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      <Anchor
+        disabled={false}
+        href="link"
+        modifiers=""
+        onClick={[Function]}
+      >
+        cutomer name
+      </Anchor>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustomerDetail should change classname 1`] = `
+<div
+  className="ldb-bo-customer-detail test"
+>
+  <div
+    className="ldb-bo-customer-detail__contact"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      <Anchor
+        disabled={false}
+        href="link"
+        modifiers=""
+        onClick={[Function]}
+      >
+        cutomer name
+      </Anchor>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustomerDetail should render name without link/anchor 1`] = `
+<div
+  className="ldb-bo-customer-detail"
+>
+  <div
+    className="ldb-bo-customer-detail__contact"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      cutomer name
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustomerDetail should render with BUSINESS legal type 1`] = `
+<div
+  className="ldb-bo-customer-detail"
+>
+  <AvatarPlaceholder
+    className="ldb-bo-customer-detail__avatar ldb-bo-customer-detail__avatar_BUSINESS ldb-bo-customer-detail__avatar_M"
+    placeholder="avatar-company"
+    size="medium"
+    tagName="div"
+  />
+  <div
+    className="ldb-bo-customer-detail__contact ldb-bo-customer-detail__contact_avatar"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      <Anchor
+        disabled={false}
+        href="link"
+        modifiers=""
+        onClick={[Function]}
+      >
+        cutomer name
+      </Anchor>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustomerDetail should render with ENTREPRENEUR legal type 1`] = `
+<div
+  className="ldb-bo-customer-detail"
+>
+  <AvatarPlaceholder
+    className="ldb-bo-customer-detail__avatar ldb-bo-customer-detail__avatar_ENTREPRENEUR ldb-bo-customer-detail__avatar_M"
+    placeholder="avatar-self-employee"
+    size="medium"
+    tagName="div"
+  />
+  <div
+    className="ldb-bo-customer-detail__contact ldb-bo-customer-detail__contact_avatar"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      <Anchor
+        disabled={false}
+        href="link"
+        modifiers=""
+        onClick={[Function]}
+      >
+        cutomer name
+      </Anchor>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustomerDetail should render with INDIVIDUAL legal type 1`] = `
+<div
+  className="ldb-bo-customer-detail"
+>
+  <AvatarPlaceholder
+    className="ldb-bo-customer-detail__avatar ldb-bo-customer-detail__avatar_INDIVIDUAL ldb-bo-customer-detail__avatar_M"
+    placeholder="avatar-man"
+    size="medium"
+    tagName="div"
+  />
+  <div
+    className="ldb-bo-customer-detail__contact ldb-bo-customer-detail__contact_avatar"
+  >
+    <div
+      className="ldb-bo-customer-detail__name"
+    >
+      <Anchor
+        disabled={false}
+        href="link"
+        modifiers=""
+        onClick={[Function]}
+      >
+        cutomer name
+      </Anchor>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="24px" viewBox="0 0 16 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>Icon / position</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Styleguide" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Breadcrumbs" transform="translate(-93.000000, -785.000000)">
+            <g id="Icon-/-position" transform="translate(85.000000, 781.000000)">
+                <rect id="Rectangle" x="0" y="0" width="32" height="32"></rect>
+                <path d="M16,28 C16,28 8,16.418278 8,12 C8,7.581722 11.581722,4 16,4 C20.418278,4 24,7.581722 24,12 C24,16.418278 16,28 16,28 Z M16,15 C17.6568542,15 19,13.6568542 19,12 C19,10.3431458 17.6568542,9 16,9 C14.3431458,9 13,10.3431458 13,12 C13,13.6568542 14.3431458,15 16,15 Z" id="Combined-Shape" fill="#757575" fill-rule="evenodd"></path>
+            </g>
+        </g>
+    </g>
+</svg>

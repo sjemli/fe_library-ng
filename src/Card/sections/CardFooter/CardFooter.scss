@@ -1,0 +1,10 @@
+@import '../../constants';
+
+$block-name: 'lib-card-footer';
+
+$card-footer-padding: ($card-base-padding / 2) !default;
+
+.#{$block-name} {
+  order: 100;
+  padding: $card-footer-padding;
+}

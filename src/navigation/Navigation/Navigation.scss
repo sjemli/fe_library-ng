@@ -1,0 +1,19 @@
+@import '~@leveris/library-common/styles/_constants.scss';
+@import './constants';
+@import '~@leveris/library-common/styles/mixins/media-queries';
+
+$navigation-transparent-background-color: $navigation-background-color !default;
+
+.#{$navigation-base-name} {
+  background-color: $navigation-background-color;
+  height: $navigation-background-height;
+  width: $navigation-background-width;
+
+  @include screen(small) {
+    background-color: $navigation-transparent-background-color;
+  }
+
+  &:after {
+    clear: $navigation-background-after-clear;
+  }
+}

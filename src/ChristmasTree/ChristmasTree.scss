@@ -1,0 +1,319 @@
+.lib-christmas-tree {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  width: 200px;
+  height: 320px;
+
+  &__container {
+    position: relative;
+  }
+
+  &__sock {
+    position: absolute;
+    top: 80px;
+    left: 10px;
+    z-index: 1;
+    transform: rotate(10deg);
+
+    &:hover {
+      animation: 1.9s deco linear infinite;
+    }
+
+    &_two {
+      position: absolute;
+      top: 143px;
+      left: -40px;
+      z-index: 1;
+      transform: rotate(-10deg);
+    }
+  }
+
+  &__top {
+    position: absolute;
+    width: 15px;
+    height: 35px;
+    border-radius: 5px;
+    background: #e54b4b;
+  }
+
+  &__foot {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 25px;
+    height: 15px;
+    border-radius: 30px;
+    background: #e54b4b;
+
+    &_two {
+      position: absolute;
+      top: 20px;
+      left: -10px;
+      width: 25px;
+      height: 15px;
+      border-radius: 30px;
+      background: #e54b4b;
+    }
+  }
+
+  &__base {
+    position: absolute;
+    top: 304px;
+    left: -45px;
+    width: 210px;
+    height: 10px;
+    border-radius: 100%;
+    background: #ccc;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: -25px;
+      left: 83px;
+      width: 20px;
+      height: 20px;
+      background: #84714f;
+    }
+  }
+
+  &__layer {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #499f68;
+    border-left: 50px solid transparent;
+
+    &_two {
+      position: absolute;
+      top: 30px;
+      left: -10px;
+      border-right: 60px solid transparent;
+      border-bottom: 120px solid #499f68;
+      border-left: 60px solid transparent;
+    }
+
+    &_tree {
+      position: absolute;
+      top: 50px;
+      left: -30px;
+      border-right: 80px solid transparent;
+      border-bottom: 160px solid #499f68;
+      border-left: 80px solid transparent;
+    }
+
+    &_four {
+      position: absolute;
+      top: 80px;
+      left: -50px;
+      border-right: 100px solid transparent;
+      border-bottom: 200px solid #499f68;
+      border-left: 100px solid transparent;
+    }
+  }
+
+
+  &__bauble {
+    position: absolute;
+    z-index: 1;
+    width: 13px;
+    height: 13px;
+    border-radius: 100%;
+    background: #ffe066;
+
+    &_one {
+      top: 65px;
+    }
+
+    &_two {
+      top: 105px;
+      left: -30px;
+    }
+
+    &_tree {
+      top: 110px;
+      left: 15px;
+    }
+
+    &_four {
+      top: 163px;
+      left: -30px;
+    }
+  }
+
+  &:hover {
+    .lib-christmas-tree {
+      &__bauble {
+        box-shadow: 1px 1px 10px #ccc, -2px 1px 10px #ccc, 0 -1px 10px #ccc;
+      }
+    }
+  }
+
+  &__deco {
+    position: absolute;
+    top: 130px;
+    left: 30px;
+    width: 50px;
+    height: 20px;
+    background: #ef476f;
+    transform: rotate(0deg);
+  }
+
+  &__line {
+    position: absolute;
+    top: 70px;
+    left: -43px;
+    z-index: 1;
+    width: 70px;
+    height: 0;
+    border: 1px dashed #fff;
+    background: #ffe066;
+    transform: rotate(-30deg);
+
+    &_two {
+      top: 93px;
+      left: -50px;
+      width: 85px;
+    }
+
+    &_tree {
+      top: 123px;
+      left: -60px;
+      width: 106px;
+    }
+
+    &_four {
+      top: 153px;
+      left: -80px;
+      width: 136px;
+    }
+  }
+
+  &__pressie {
+    position: absolute;
+    top: 250px;
+    left: 120px;
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    background: #f45b69;
+
+    &:hover {
+      animation: 0.5s move linear infinite;
+    }
+  }
+
+  &__cover {
+    position: absolute;
+    left: -3px;
+    width: 66px;
+    height: 10px;
+    border-bottom: 1px solid #aaa;
+    background: #f45b69;
+  }
+
+  &__wrap {
+    position: absolute;
+    left: 25px;
+    width: 10px;
+    height: 60px;
+    background: #59c3c3;
+  }
+
+  &__robbon {
+    position: absolute;
+    top: -30px;
+    left: 10px;
+    width: 12px;
+    height: 25px;
+    border: 3px solid #59c3c3;
+    border-radius: 0 80% 20% 80%;
+    background: #fff;
+    transform: rotate(-10deg);
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 20px;
+      width: 12px;
+      height: 25px;
+      border: 3px solid #59c3c3;
+      border-radius: 0 80% 20% 80%;
+      background: #fff;
+      transform: rotate(60deg);
+    }
+  }
+
+  &__light {
+    box-shadow: 1px 1px 10px #ccc, -2px 1px 10px #ccc, 0 -1px 10px #ccc;
+  }
+
+  &__star {
+    position: absolute;
+    top: -40px;
+    left: -49px;
+    z-index: 1;
+    display: block;
+    width: 0;
+    height: 0;
+    color: red;
+    border-right: 100px solid transparent;
+    border-bottom: 70px  solid #ffe066;
+    border-left: 100px solid transparent;
+    transform: rotate(35deg) scale(.2);
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: -45px;
+      left: -65px;
+      display: block;
+      width: 0;
+      height: 0;
+      border-right: 30px solid transparent;
+      border-bottom: 80px solid #ffe066;
+      border-left: 30px solid transparent;
+      transform: rotate(-35deg);
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 3px;
+      left: -105px;
+      display: block;
+      width: 0;
+      height: 0;
+      color: red;
+      border-right: 100px solid transparent;
+      border-bottom: 70px solid #ffe066;
+      border-left: 100px solid transparent;
+      transform: rotate(-70deg);
+    }
+
+    &_two {
+      position: absolute;
+      top: 102px;
+      left: -60px;
+      transform: rotate(23deg) scale(.1);
+    }
+  }
+}
+
+@keyframes move {
+  0% { transform: rotate(10deg); }
+  50% { transform: rotate(-30deg); }
+  100% { transform: rotate(10deg); }
+}
+
+@keyframes deco {
+  0% { transform: rotate(5deg); }
+  50% { transform: rotate(-10deg); }
+  100% { transform: rotate(5deg); }
+}
+
+//  .tree {
+//    position: absolute;
+//  }

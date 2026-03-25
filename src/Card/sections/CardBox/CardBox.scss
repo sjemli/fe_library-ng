@@ -1,0 +1,38 @@
+@import '../../constants';
+@import '../../mixins';
+
+$block-name: 'lib-card-box';
+
+$card-box-max-height: (500px - $card-base-padding) !default;
+
+.#{$block-name} {
+  @include color-modifiers;
+
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  &:not(&_no-max-height) {
+    .#{$block-name}__content {
+      max-height: $card-box-max-height;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: ($card-base-padding / 2);
+  }
+
+  &_no-padding {
+    .#{$block-name}__content {
+      padding: 0;
+    }
+  }
+
+  &_row {
+    flex-direction: row;
+  }
+}

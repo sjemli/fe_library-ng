@@ -1,0 +1,8 @@
+$block-name: 'lib-events-widget-content';
+
+.#{$block-name} {
+  &__createdBy,
+  &__type {
+    vertical-align: middle;
+  }
+}

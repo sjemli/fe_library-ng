@@ -1,0 +1,18 @@
+@import './constants';
+
+@mixin modal-box-container {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: initial;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  margin: 0 -($ldb-lib-modal-box-gap / 2);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+@mixin modal-box-heading {
+  padding: 0;
+  margin-bottom: $size-m;
+}

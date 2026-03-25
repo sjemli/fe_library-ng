@@ -1,0 +1,20 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-grid-graph-dot-border-border: $primary-color !default;
+$lib-grid-graph-dot-border-border-size: 1 !default;
+$lib-grid-graph-dot-border-fill: $light-color !default;
+
+$lib-grid-graph-dot-fill: $primary-color !default;
+
+.lib-grid-graph-dot {
+  &__border-circle {
+    stroke: $lib-grid-graph-dot-border-border;
+    stroke-width: $lib-grid-graph-dot-border-border-size;
+    fill: $lib-grid-graph-dot-border-fill;
+  }
+
+  &__inner-circle {
+    stroke-width: 0;
+    fill: $lib-grid-graph-dot-fill;
+  }
+}

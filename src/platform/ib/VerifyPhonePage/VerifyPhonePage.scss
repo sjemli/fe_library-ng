@@ -1,0 +1,24 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$base-classname: 'ldb-auth-verify-phone';
+
+$ldb-auth-verify-phone-submit-margin: $sign-up-submit-margin !default;
+
+.#{$base_classname} {
+  @include login-box;
+
+  &__resend-button {
+    margin: -#{$size-m} 0 0 -#{$size-m};
+  }
+
+  &__sign-up-alert {
+    margin-bottom: $size-l;
+  }
+
+  &__button {
+    &_submit {
+      margin: $ldb-auth-verify-phone-submit-margin;
+    }
+  }
+}

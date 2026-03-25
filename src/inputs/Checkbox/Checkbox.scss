@@ -1,0 +1,212 @@
+@import '@leveris/library-checkbox/_constants.scss';
+
+.#{$inputs-checkbox-base-name} {
+  &__group {
+    margin-bottom: $inputs-checkbox-group-margin-bottom;
+  }
+
+  &__label-container {
+    position: relative;
+    display: $inputs-checkbox-label-container-display;
+    align-items: $inputs-checkbox-label-container-align-items;
+    padding: $inputs-checkbox-label-container-padding-vertical 0;
+    margin-bottom: $inputs-checkbox-label-container-margin-bottom;
+  }
+
+  &__label {
+    display: $inputs-checkbox-label-display;
+    flex: 1;
+    padding-left: $size-s;
+    font-family: $inputs-checkbox-label-font;
+    font-size: $inputs-checkbox-label-font-size;
+    font-weight: $inputs-checkbox-label-font-weight;
+    color: $inputs-checkbox-label-color;
+    line-height: $inputs-checkbox-label-line-height;
+
+    &::before {
+      content: ' ';
+      position: relative;
+      left: -$size-s;
+      display: $inputs-checkbox-display-inline;
+      box-sizing: $inputs-checkbox-box-sizing;
+      width: $inputs-checkbox-width + 2 * $inputs-checkbox-border-size;
+      height: $inputs-checkbox-height + 2 * $inputs-checkbox-border-size;
+      vertical-align: middle;
+      border: $inputs-checkbox-border;
+      border-radius: $inputs-checkbox-border-radius;
+      background-color: $light-color;
+      cursor: pointer;
+    }
+  }
+
+  &__input {
+    position: absolute;
+    top: $inputs-checkbox-offset-top;
+    left: $inputs-checkbox-offset-left;
+    display: $inputs-checkbox-display;
+    opacity: 0;
+    box-sizing: $inputs-checkbox-box-sizing;
+    width: 0;
+    height: 0;
+    padding: $inputs-checkbox-padding;
+    color: $inputs-checkbox-color;
+    vertical-align: 0;
+    border: $inputs-checkbox-border;
+    border-radius: $inputs-checkbox-border-radius;
+    outline: $inputs-checkbox-outline;
+  }
+
+  &__validation-container {
+    min-height: $inputs-checkbox-validation-container-min-height;
+
+    .validation-message {
+      margin-top: $inputs-checkbox-validation-message-margin-top;
+    }
+  }
+}
+
+.#{$inputs-checkbox-base-name}__input:focus + .#{$inputs-checkbox-base-name}__label::before {
+  border: $inputs-checkbox-focus-border;
+  box-shadow: $inputs-checkbox-focus-shadow;
+}
+
+.#{$inputs-checkbox-base-name}__input:hover + .#{$inputs-checkbox-base-name}__label::before {
+  border: $inputs-checkbox-focus-border;
+  box-shadow: $inputs-checkbox-focus-shadow;
+}
+
+.#{$inputs-checkbox-base-name}__input:checked + .#{$inputs-checkbox-base-name}__label::before {
+  content: ' ';
+  text-align: center;
+  background: $light-color url('./assets/checkbox-tick.svg') no-repeat center;
+}
+
+.#{$inputs-checkbox-base-name}__input:disabled + .#{$inputs_checkbox-base-name}__label::before {
+  color: $inputs-checkbox-disabled-color;
+  border: $inputs-checkbox-disabled-border;
+  background-color: $inputs-checkbox-disabled-background;
+  cursor: $inputs-checkbox-disabled-cursor;
+}
+
+.#{$inputs-checkbox-base-name}__input:disabled:hover + .#{$inputs-checkbox-base-name}__label::before {
+  border: $inputs-checkbox-disabled-border;
+  box-shadow: none;
+}
+
+.#{$inputs-checkbox-base-name}__input:disabled:checked + .#{$inputs_checkbox-base-name}__label::before {
+  background: $inputs-checkbox-disabled-checked-background;
+}
+
+.#{$inputs-checkbox-base-name}__input:disabled + .#{$inputs-checkbox-base-name}__label {
+  color: $inputs-checkbox-disabled-color;
+}
+
+.has-error {
+  .#{$inputs-checkbox-base-name}__label {
+    &::before {
+      border: $inputs-checkbox-has-error-border;
+      box-shadow: $inputs-checkbox-has-error-shadow;
+    }
+
+    &:focus {
+      border: $inputs-checkbox-focus-border;
+      box-shadow: $inputs-checkbox-focus-shadow;
+    }
+  }
+}
+
+.inputs_small {
+  .#{$inputs-checkbox-base-name}__input {
+    padding: $inputs-checkbox-small-padding;
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-checkbox-base-name}__group {
+    margin-bottom: $inputs-checkbox-group-inline-margin-bottom;
+  }
+
+  .#{$inputs-checkbox-base-name}__label-container {
+    display: $inputs-checkbox-label-container-inline-display;
+    padding: $inputs-checkbox-label-container-inline-padding;
+  }
+
+  .#{$inputs-checkbox-base-name}__label {
+    display: $inputs-checkbox-label-inline-display;
+    flex: $inputs-checkbox-label-inline-flex;
+    padding-left: $inputs-checkbox-label-inline-padding-left;
+    margin-right: $inputs-checkbox-label-inline-margin-right;
+    line-height: $inputs-checkbox-label-inline-line-height;
+    vertical-align: $inputs-checkbox-label-inline-vertical-align;
+    text-align: $inputs-checkbox-label-inline-text-align;
+  }
+
+  .#{$inputs-checkbox-base-name}__input {
+    display: $inputs-checkbox-display-inline;
+    width: $inputs-checkbox-inline-width;
+    margin-top: $inputs-checkbox-inline-margin-top;
+
+    &::before {
+      margin-top: $inputs-checkbox-input-before-margin-top;
+    }
+  }
+
+  .input_s {
+    .#{$inputs-checkbox-base-name}__input {
+      width: $inputs-checkbox-inline-small-width;
+    }
+  }
+
+  .input_m {
+    .#{$inputs-checkbox-base-name}__input {
+      width: $inputs-checkbox-inline-medium-width;
+    }
+  }
+
+  .input_l {
+    .#{$inputs-checkbox-base-name}__input {
+      width: $inputs-checkbox-inline-large-width;
+    }
+  }
+
+  .#{$inputs-checkbox-base-name}__validation-container {
+    position: $inputs-checkbox-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-checkbox-inline-validation-container-display;
+    max-width: $inputs-checkbox-inline-validation-container-max-width;
+    min-height: $inputs-checkbox-inline-validation-container-min-height;
+    margin-top: $inputs-checkbox-inline-validation-container-margin-top;
+    margin-left: $inputs-checkbox-inline-validation-container-margin-left;
+    border-radius: $inputs-checkbox-inline-validation-container-border-radius;
+    box-shadow: $inputs-checkbox-inline-validation-container-box-shadow;
+    background-color: $inputs-checkbox-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-checkbox-inline-validation-message-margin;
+    }
+  }
+}
+
+.input_s {
+  .#{$inputs-checkbox-base-name}__input {
+    width: $inputs-checkbox-small-width;
+  }
+}
+
+.input_m {
+  .#{$inputs-checkbox-base-name}__input {
+    width: $inputs-checkbox-medium-width;
+  }
+}
+
+.input_l {
+  .#{$inputs-checkbox-base-name}__input {
+    width: $inputs-checkbox-large-width;
+  }
+}
+
+.inputs_table {
+  .#{$inputs-checkbox-base-name}__group {
+    margin-bottom: $inputs-checkbox-group-table-margin-bottom;
+  }
+}

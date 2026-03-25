@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="22px" viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 47 (45396) - http://www.bohemiancoding.com/sketch -->
+    <title>Icon / position Copy 4</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Styleguide" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Colateral-states" transform="translate(-595.000000, -753.000000)">
+            <g id="Icon-/-insurance" transform="translate(590.000000, 748.000000)">
+                <rect id="Rectangle-Copy" x="0" y="0" width="32" height="32"></rect>
+                <path d="M16,26 C21.5228475,26 26,21.5228475 26,16 C26,10.4771525 21.5228475,6 16,6 C10.4771525,6 6,10.4771525 6,16 C6,21.5228475 10.4771525,26 16,26 Z M16,21 C13.2385763,21 11,18.7614237 11,16 C11,13.2385763 13.2385763,11 16,11 C18.7614237,11 21,13.2385763 21,16 C21,18.7614237 18.7614237,21 16,21 Z" id="Combined-Shape" stroke="#757575" stroke-width="2"></path>
+                <path d="M13.571344,11.6284192 L11,7 L16,6 L21,7 L18.428656,11.6284192 C17.7095698,11.2280715 16.8814194,11 16,11 C15.1185806,11 14.2904302,11.2280715 13.571344,11.6284192 L13.571344,11.6284192 Z" id="Combined-Shape" fill="#757575" fill-rule="evenodd"></path>
+                <path d="M18.428656,20.3715808 L21,25 L16,26 L11,25 L13.571344,20.3715808 C14.2904302,20.7719285 15.1185806,21 16,21 C16.8814194,21 17.7095698,20.7719285 18.428656,20.3715808 L18.428656,20.3715808 Z" id="Combined-Shape" fill="#757575" fill-rule="evenodd"></path>
+                <path d="M20.3715808,13.571344 L25,11 L26,16 L25,21 L20.3715808,18.428656 C20.7719285,17.7095698 21,16.8814194 21,16 C21,15.1185806 20.7719285,14.2904302 20.3715808,13.571344 L20.3715808,13.571344 Z" id="Combined-Shape" fill="#757575" fill-rule="evenodd"></path>
+                <path d="M11.6284192,18.428656 L7,21 L6,16 L7,11 L11.6284192,13.571344 C11.2280715,14.2904302 11,15.1185806 11,16 C11,16.8814194 11.2280715,17.7095698 11.6284192,18.428656 L11.6284192,18.428656 Z" id="Combined-Shape" fill="#757575" fill-rule="evenodd"></path>
+            </g>
+        </g>
+    </g>
+</svg>

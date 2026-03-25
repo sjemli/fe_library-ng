@@ -1,0 +1,1 @@
+# Money Model library component

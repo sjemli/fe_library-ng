@@ -1,0 +1,9 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'footer-buttons';
+
+.#{$block-name} {
+  &__cancel {
+    margin-left: $size-m;
+  }
+}

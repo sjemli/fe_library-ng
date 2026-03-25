@@ -1,0 +1,70 @@
+@import './icons';
+@import './constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+@mixin lib-icon-hover-background-image($icon-name, $hover-icons-map: $lib-hover-icons) {
+  @if map-has-key($hover-icons-map, $icon-name) {
+    background-image: map-get($hover-icons-map, $icon-name);
+  }
+}
+
+@mixin lib-hover-icon($icon-name, $hover-icons-map: $lib-hover-icons) {
+  .#{$lib-icon}_#{$icon-name} {
+    @include lib-icon-hover-background-image($icon-name, $hover-icons-map);
+  }
+}
+
+@mixin lib-icon($icon-name, $icons-map: $lib-icons, $hover-icons-map: $lib-hover-icons) {
+  .#{$lib-icon}_#{$icon-name} {
+    background-image: map-get($icons-map, $icon-name);
+
+    &:hover.#{$lib-icon}_hover {
+      @include lib-icon-hover-background-image($icon-name, $hover-icons-map);
+    }
+  }
+}
+
+@mixin lib-icons($icons-map: $lib-icons, $hover-icons-map: $lib-hover-icons) {
+  @each $name, $value in $icons-map {
+    @include lib-icon($name, $icons-map, $hover-icons-map);
+  }
+}
+
+@mixin lib-hover-icons($hover-icons-map: $lib-hover-icons) {
+  @each $name, $value in $hover-icons-map {
+    @include lib-hover-icon($name, $hover-icons-map);
+  }
+}
+
+@mixin lib-icon-sizes() {
+  &_xsmall {
+    @include square($lib-icon-size-xsmall-square);
+  }
+
+  &_small {
+    @include square($lib-icon-size-small-square);
+  }
+
+  &_medium {
+    @include square($lib-icon-size-medium-square);
+  }
+
+  &_large {
+    @include square($lib-icon-size-large-square);
+  }
+}
+
+@mixin lib-icon-mask($icon-name, $icons-map: $lib-icons) {
+  .#{$lib-icon}__mask_#{$icon-name} {
+    mask: map-get($icons-map, $icon-name);
+    mask-position: center;
+    mask-repeat: no-repeat;
+    background-color: black;
+  }
+}
+
+@mixin lib-icon-masks($icons-map: $lib-icons) {
+  @each $name, $value in $icons-map {
+    @include lib-icon-mask($name, $icons-map);
+  }
+}

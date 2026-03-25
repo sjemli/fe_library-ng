@@ -1,0 +1,51 @@
+@import '~@leveris/library-input/_mixins.scss';
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'lib-time-picker';
+$time-picker-panel-offtop: 47px !important;
+
+.#{$block-name} {
+  position: relative;
+
+  .rc-time-picker {
+    min-width: 100%;
+  }
+
+  .rc-time-picker-input, .rc-time-picker-panel-input {
+    @include input;
+    background-image: url(~@leveris/library-common/assets/icons/dropdown-arrow-down-blue.svg);
+    background-position: calc(100% - 14px) center;
+    background-repeat: no-repeat;
+  }
+
+  .rc-time-picker-clear {
+    display: none;
+  }
+
+  .rc-time-picker-panel-input-wrap {
+    padding: 0;
+  }
+
+  /*.rc-time-picker-panel-input {
+    @include input;
+    background-image: url(~@leveris/library-common/assets/icons/dropdown-arrow-down-blue.svg);
+    background-position: calc(100% - 14px) center;
+    background-repeat: no-repeat;
+  }*/
+
+  .rc-time-picker-panel-combobox {
+    display: flex;
+  }
+
+  .rc-time-picker-panel-select {
+    float: none;
+    flex-grow: 1;
+  }
+
+  .rc-time-picker-panel {
+    position: relative;
+    top: $time-picker-panel-offtop;
+    min-width: 100%;
+  }
+}
+

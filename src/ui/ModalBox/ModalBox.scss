@@ -1,0 +1,52 @@
+@import './mixins';
+@import './constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$ldb-lib-modal-box-base-name: 'ldb-lib-modal-box';
+$ldb-lib-modal-box-container-base-name: 'ldb-lib-modal-box-container';
+
+.#{$ldb-lib-modal-box-base-name} {
+  max-width: 100%;
+  margin: $ldb-lib-modal-box-gap / 2;
+
+  &_small {
+    flex-basis: $ldb-lib-modal-box-small-size;
+  }
+
+  &_medium {
+    flex-basis: $ldb-lib-modal-box-medium-size;
+  }
+
+  &_large {
+    flex-basis: $ldb-lib-modal-box-large-size;
+
+    .#{$ldb-lib-modal-box-base-name}__heading {
+      text-align: center;
+    }
+  }
+
+  &_xlarge {
+    flex-basis: $ldb-lib-modal-box-xlarge-size;
+
+    .#{$ldb-lib-modal-box-base-name}__heading {
+      text-align: center;
+    }
+  }
+
+  &_no-padding {
+    margin: 0;
+  }
+
+  &__heading {
+    @include modal-box-heading;
+  }
+}
+
+.#{$ldb-lib-modal-box-container-base-name} {
+  @include modal-box-container;
+
+  @include screen-max(xsmall) {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}

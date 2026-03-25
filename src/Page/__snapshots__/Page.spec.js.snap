@@ -1,0 +1,111 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Page /> render() should be rendered loading status 1`] = `
+<LoadStatus
+  error={false}
+  loading={true}
+  pageStatus={true}
+  refreshLinkMessage={
+    <FormattedMessage
+      defaultMessage="Please, try again"
+      description="Please try again message on load status"
+      id="library.loadStatus.pleaseTryAgain"
+      values={Object {}}
+    />
+  }
+  searchStatus={false}
+  widgetStatus={false}
+>
+  <Component />
+</LoadStatus>
+`;
+
+exports[`<Page /> render() should be rendered with error 1`] = `
+<LoadStatus
+  error={true}
+  loading={false}
+  pageStatus={true}
+  refreshLinkMessage={
+    <FormattedMessage
+      defaultMessage="Please, try again"
+      description="Please try again message on load status"
+      id="library.loadStatus.pleaseTryAgain"
+      values={Object {}}
+    />
+  }
+  searchStatus={false}
+  widgetStatus={false}
+>
+  <Component />
+</LoadStatus>
+`;
+
+exports[`<Page /> render() should be rendered with error and with refresh button 1`] = `
+<LoadStatus
+  error={true}
+  loading={false}
+  onRefresh={[MockFunction]}
+  pageStatus={true}
+  refreshLinkMessage={
+    <FormattedMessage
+      defaultMessage="Please, try again"
+      description="Please try again message on load status"
+      id="library.loadStatus.pleaseTryAgain"
+      values={Object {}}
+    />
+  }
+  searchStatus={false}
+  widgetStatus={false}
+>
+  <Component />
+</LoadStatus>
+`;
+
+exports[`<Page /> render() should be rendered with heading and subheading 1`] = `
+<div
+  className="page"
+>
+  <div
+    className="page__heading-row page__heading-row_sub-heading"
+  >
+    <div
+      className="page__heading"
+    >
+      Test heading
+    </div>
+  </div>
+  <div
+    className="page__sub-heading"
+  >
+    Test subheading
+  </div>
+  <div
+    className="page__content-area"
+  >
+    <div
+      className="page__content"
+    />
+  </div>
+</div>
+`;
+
+exports[`<Page /> render() should be rendered without props 1`] = `
+<div
+  className="page"
+>
+  <div
+    className="page__heading-row"
+  >
+    <div
+      className="page__heading"
+    />
+  </div>
+  <div
+    className="page__content-area"
+  >
+    <div
+      className="page__content"
+    />
+  </div>
+</div>
+`;

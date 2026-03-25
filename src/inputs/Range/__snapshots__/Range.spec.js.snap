@@ -1,0 +1,112 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Range /> component should be rendered with props 1`] = `
+<InputLayout
+  afterAddon=""
+  baseClassName="lib-range input"
+  beforeAddon=""
+  formProps={Object {}}
+  groupClassName="range-error"
+  id="9d17-d162-93f3-0835"
+  initialValue={
+    Object {
+      "someKeyOne": 1,
+      "someKeyTwo": 2,
+    }
+  }
+  label={
+    <span>
+      Label
+    </span>
+  }
+  labelClassName=""
+  modifiers={
+    Array [
+      "input_s",
+    ]
+  }
+  noValidation={false}
+  options={
+    Array [
+      Object {
+        "fieldType": "number",
+        "valueKey": "someKeyOne",
+      },
+      Object {
+        "fieldType": "number",
+        "valueKey": "someKeyTwo",
+      },
+    ]
+  }
+  secondaryLabel={
+    <span>
+      Secondar label
+    </span>
+  }
+  secondaryLabelClassName=""
+  validationClassName=""
+>
+  <RangeInputs
+    disabled={false}
+    formProps={Object {}}
+    initialValue={
+      Object {
+        "someKeyOne": 1,
+        "someKeyTwo": 2,
+      }
+    }
+    inputClassName=""
+    label={
+      <span>
+        Label
+      </span>
+    }
+    modifiers={
+      Array [
+        "input_s",
+      ]
+    }
+    options={
+      Array [
+        Object {
+          "fieldType": "number",
+          "valueKey": "someKeyOne",
+        },
+        Object {
+          "fieldType": "number",
+          "valueKey": "someKeyTwo",
+        },
+      ]
+    }
+    secondaryLabel={
+      <span>
+        Secondar label
+      </span>
+    }
+  />
+</InputLayout>
+`;
+
+exports[`<Range /> component should be rendered without props 1`] = `
+<InputLayout
+  afterAddon=""
+  baseClassName="lib-range input"
+  beforeAddon=""
+  formProps={Object {}}
+  groupClassName="range-error"
+  label=""
+  labelClassName=""
+  modifiers=""
+  noValidation={false}
+  secondaryLabel=""
+  secondaryLabelClassName=""
+  validationClassName=""
+>
+  <RangeInputs
+    disabled={false}
+    formProps={Object {}}
+    inputClassName=""
+    options={Array []}
+  />
+</InputLayout>
+`;

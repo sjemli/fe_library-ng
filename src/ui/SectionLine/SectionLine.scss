@@ -1,0 +1,45 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'ldb-lib-ui-section-line';
+
+$ldb-lib-ui-section-line-label-font-size: $font-size-s !default;
+
+$ldb-lib-ui-section-line-padding-offset: ($ldb-lib-ui-section-line-label-font-size / 2) !default;
+$ldb-lib-ui-section-line-padding-top: $size-xl + $ldb-lib-ui-section-line-padding-offset !default;
+$ldb-lib-ui-section-line-padding-bottom: $size-l + $ldb-lib-ui-section-line-padding-offset !default;
+$ldb-lib-ui-section-line-position: relative !default;
+
+$ldb-lib-ui-section-line-label-top-offset: ($ldb-lib-ui-section-line-padding-top - $ldb-lib-ui-section-line-padding-bottom) / 2 !default;
+$ldb-lib-ui-section-line-label-top: calc(50% + #{$ldb-lib-ui-section-line-label-top-offset}) !default;
+$ldb-lib-ui-section-line-label-left: 50% !default;
+$ldb-lib-ui-section-line-label-transform: translate(-50%, -50%) !default;
+$ldb-lib-ui-section-line-label-padding: 0 $size-xl !default;
+$ldb-lib-ui-section-line-label-text-transform: uppercase !default;
+$ldb-lib-ui-section-line-label-line-height: 24px !default;
+$ldb-lib-ui-section-line-label-color: $grey-color-4 !default;
+$ldb-lib-ui-section-line-label-position: absolute !default;
+$ldb-lib-ui-section-line-label-background-color-light: $background-color-2 !default;
+$ldb-lib-ui-section-line-label-background-color-default: $background-color !default;
+
+.#{$block-name} {
+  position: $ldb-lib-ui-section-line-position;
+  padding-top: $ldb-lib-ui-section-line-padding-top;
+  padding-bottom: $ldb-lib-ui-section-line-padding-bottom;
+
+  &__label {
+    position: $ldb-lib-ui-section-line-label-position;
+    top: $ldb-lib-ui-section-line-label-top;
+    left: $ldb-lib-ui-section-line-label-left;
+    padding: $ldb-lib-ui-section-line-label-padding;
+    font-size: $ldb-lib-ui-section-line-label-font-size;
+    color: $ldb-lib-ui-section-line-label-color;
+    line-height: $ldb-lib-ui-section-line-label-line-height;
+    text-transform: $ldb-lib-ui-section-line-label-text-transform;
+    background-color: $ldb-lib-ui-section-line-label-background-color-default;
+    transform: $ldb-lib-ui-section-line-label-transform;
+
+    &_light {
+      background-color: $ldb-lib-ui-section-line-label-background-color-light;
+    }
+  }
+}

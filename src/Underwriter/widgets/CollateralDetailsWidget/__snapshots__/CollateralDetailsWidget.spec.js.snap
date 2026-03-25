@@ -1,0 +1,352 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CollateralDetailsWidget /> render() should be rendered collateral details widget with dinamic title 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="uw-application-collateral-details-widget"
+  error={false}
+  hideBorderLine={false}
+  loading={false}
+  modifiers={
+    Array [
+      "width-3",
+      "scrollable",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  title={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="{collateralName}"
+      description="Underwriting application collateral details widget title"
+      id="uw.applicationDetails.widget.collateral.details.widgetTitle"
+      values={
+        Object {
+          "collateralName": "Collateral 1",
+        }
+      }
+    />
+  }
+  withHeadingBackground={false}
+>
+  <GeneratedLeaders
+    className="uw-application-collateral-details-widget__leaders"
+    item={
+      Immutable.Map {
+        "countryCode": "ALB",
+        "propertyStatus": "EXISTING",
+        "city": "Albania",
+        "name": "Collateral 1",
+        "propertyType": "AGR_BUILD_LAND",
+        "value": 10000,
+        "type": "PROPERTY",
+        "description": "Test",
+        "currencyCode": "EUR",
+      }
+    }
+    leadersGroups={
+      Array [
+        Array [
+          Object {
+            "id": "type",
+            "prop": "type",
+          },
+          Object {
+            "formatterParams": Array [
+              Array [
+                "currencyCode",
+              ],
+              Array [
+                undefined,
+              ],
+              true,
+            ],
+            "id": "value",
+            "prop": "value",
+            "type": "currency",
+          },
+          Object {
+            "id": "propertyType",
+            "prop": "propertyType",
+          },
+          Object {
+            "id": "propertyStatus",
+            "prop": "propertyStatus",
+          },
+          Object {
+            "id": "countryCode",
+            "prop": "countryCode",
+          },
+          Object {
+            "id": "city",
+            "prop": "city",
+          },
+          Object {
+            "id": "description",
+            "prop": "description",
+          },
+        ],
+      ]
+    }
+    messages={
+      Object {
+        "leader-city": Object {
+          "defaultMessage": "City",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.city",
+        },
+        "leader-countryCode": Object {
+          "defaultMessage": "Country",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.country",
+        },
+        "leader-description": Object {
+          "defaultMessage": "Description",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.description",
+        },
+        "leader-expiryDate": Object {
+          "defaultMessage": "Expiry date",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.expiryDate",
+        },
+        "leader-insuranceCompanyCode": Object {
+          "defaultMessage": "Insurance company",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.insuranceCompany",
+        },
+        "leader-name": Object {
+          "defaultMessage": "Name",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.name",
+        },
+        "leader-policyNumber": Object {
+          "defaultMessage": "Policy number",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.policyNumber",
+        },
+        "leader-policyType": Object {
+          "defaultMessage": "Policy type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.policyType",
+        },
+        "leader-premium": Object {
+          "defaultMessage": "Premium ammount",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.premiumAmmount",
+        },
+        "leader-propertyStatus": Object {
+          "defaultMessage": "Property status",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.propertyStatus",
+        },
+        "leader-propertyType": Object {
+          "defaultMessage": "Property type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.propertyType",
+        },
+        "leader-termInMonths": Object {
+          "defaultMessage": "Policy term in months",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.term",
+        },
+        "leader-type": Object {
+          "defaultMessage": "Type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.type",
+        },
+        "leader-value": Object {
+          "defaultMessage": "Value",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.value",
+        },
+        "widgetStaticTitle": Object {
+          "defaultMessage": "Collateral",
+          "description": "Underwriting application collateral details widget static title",
+          "id": "uw.applicationDetails.widget.collateral.details.widgetStaticTitle",
+        },
+        "widgetTitle": Object {
+          "defaultMessage": "{collateralName}",
+          "description": "Underwriting application collateral details widget title",
+          "id": "uw.applicationDetails.widget.collateral.details.widgetTitle",
+        },
+      }
+    }
+  />
+</Widget>
+`;
+
+exports[`<CollateralDetailsWidget /> render() should be rendered collateral details widget with static title 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="uw-application-collateral-details-widget"
+  error={false}
+  hideBorderLine={false}
+  loading={false}
+  modifiers={
+    Array [
+      "width-3",
+      "scrollable",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  title={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="Collateral"
+      description="Underwriting application collateral details widget static title"
+      id="uw.applicationDetails.widget.collateral.details.widgetStaticTitle"
+    />
+  }
+  withHeadingBackground={false}
+>
+  <GeneratedLeaders
+    className="uw-application-collateral-details-widget__leaders"
+    item={
+      Immutable.Map {
+        "countryCode": "ALB",
+        "propertyStatus": "EXISTING",
+        "city": "Albania",
+        "name": "Collateral 1",
+        "propertyType": "AGR_BUILD_LAND",
+        "value": 10000,
+        "type": "PROPERTY",
+        "description": "Test",
+        "currencyCode": "EUR",
+      }
+    }
+    leadersGroups={
+      Array [
+        Array [
+          Object {
+            "id": "name",
+            "prop": "name",
+          },
+          Object {
+            "id": "type",
+            "prop": "type",
+          },
+          Object {
+            "formatterParams": Array [
+              Array [
+                "currencyCode",
+              ],
+              Array [
+                undefined,
+              ],
+              true,
+            ],
+            "id": "value",
+            "prop": "value",
+            "type": "currency",
+          },
+          Object {
+            "id": "propertyType",
+            "prop": "propertyType",
+          },
+          Object {
+            "id": "propertyStatus",
+            "prop": "propertyStatus",
+          },
+          Object {
+            "id": "countryCode",
+            "prop": "countryCode",
+          },
+          Object {
+            "id": "city",
+            "prop": "city",
+          },
+          Object {
+            "id": "description",
+            "prop": "description",
+          },
+        ],
+      ]
+    }
+    messages={
+      Object {
+        "leader-city": Object {
+          "defaultMessage": "City",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.city",
+        },
+        "leader-countryCode": Object {
+          "defaultMessage": "Country",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.country",
+        },
+        "leader-description": Object {
+          "defaultMessage": "Description",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.description",
+        },
+        "leader-expiryDate": Object {
+          "defaultMessage": "Expiry date",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.expiryDate",
+        },
+        "leader-insuranceCompanyCode": Object {
+          "defaultMessage": "Insurance company",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.insuranceCompany",
+        },
+        "leader-name": Object {
+          "defaultMessage": "Name",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.name",
+        },
+        "leader-policyNumber": Object {
+          "defaultMessage": "Policy number",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.policyNumber",
+        },
+        "leader-policyType": Object {
+          "defaultMessage": "Policy type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.policyType",
+        },
+        "leader-premium": Object {
+          "defaultMessage": "Premium ammount",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.premiumAmmount",
+        },
+        "leader-propertyStatus": Object {
+          "defaultMessage": "Property status",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.propertyStatus",
+        },
+        "leader-propertyType": Object {
+          "defaultMessage": "Property type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.propertyType",
+        },
+        "leader-termInMonths": Object {
+          "defaultMessage": "Policy term in months",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.term",
+        },
+        "leader-type": Object {
+          "defaultMessage": "Type",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.type",
+        },
+        "leader-value": Object {
+          "defaultMessage": "Value",
+          "description": "Underwriting application collateral details leader label",
+          "id": "uw.collateralDetails.widget.leader.value",
+        },
+        "widgetStaticTitle": Object {
+          "defaultMessage": "Collateral",
+          "description": "Underwriting application collateral details widget static title",
+          "id": "uw.applicationDetails.widget.collateral.details.widgetStaticTitle",
+        },
+        "widgetTitle": Object {
+          "defaultMessage": "{collateralName}",
+          "description": "Underwriting application collateral details widget title",
+          "id": "uw.applicationDetails.widget.collateral.details.widgetTitle",
+        },
+      }
+    }
+  />
+</Widget>
+`;

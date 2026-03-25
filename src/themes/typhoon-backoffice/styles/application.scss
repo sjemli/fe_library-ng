@@ -1,0 +1,25 @@
+@forward '~@leveris/theme-leveris/styles/index';
+@use '~@leveris/theme-leveris/styles/index' as theme;
+
+// override login logo (on the right side)
+$logo-background-image: url(~@leveris/theme-typhoon-backoffice/assets/public-layout-logo.svg);
+$ldb-public-layout-logo-width: 200px;
+$ldb-public-layout-logo-height-small: 170px;
+
+// override error page logo
+$error-page-logo-background-image: url(~@leveris/theme-typhoon-backoffice/assets/public-layout-logo.svg);
+
+// override backoffice logo
+.navigation-logo {
+  background-image: url(~@leveris/theme-typhoon-backoffice/assets/public-layout-logo.svg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin: 15px 16px 0 16px;
+  height: 30px;
+  width: 30px;
+}
+
+.navigation-logo__image {
+  width: 0;
+  height: 0;
+}

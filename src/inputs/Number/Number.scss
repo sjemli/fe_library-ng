@@ -1,0 +1,35 @@
+@import '~@leveris/library-common/styles/_constants.scss';
+@import '~@leveris/library-input/_constants.scss';
+
+$inputs-input-base-name: "inputs-number" !default;
+
+$inputs-number-symbol-margin-right: $size-s !default;
+$inputs-number-symbol-width: $size-xl !default;
+
+$inputs-number-text-align: left !default;
+$inputs-number-padding-right: $inputs-number-symbol-width + $size-s;
+
+$inputs-number-symbol-position: relative !default;
+$inputs-number-symbol-margin-left: -$inputs-number-symbol-width - $inputs-number-symbol-margin-right !default;
+$inputs-number-symbol-text-align: right !default;
+$inputs-number-symbol-display: inline-block !default;
+
+.#{$inputs-input-base-name} {
+
+  &__input {
+    text-align: $inputs-number-text-align;
+
+    &_has-symbol {
+      padding-right: $inputs-number-padding-right;
+    }
+  }
+
+  &__symbol {
+    position: $inputs-number-symbol-position;
+    margin-left: $inputs-number-symbol-margin-left;
+    text-align: $inputs-number-symbol-text-align;
+    width: $inputs-number-symbol-width;
+    margin-right: $inputs-number-symbol-margin-right;
+    display: $inputs-number-symbol-display;
+  }
+}

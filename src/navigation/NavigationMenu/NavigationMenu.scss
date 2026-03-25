@@ -1,0 +1,49 @@
+@import '~@leveris/library-common/styles/constants';
+
+$navigation-menu-font: $default-font-family !default;
+$navigation-menu-item-display: inline-block !default;
+
+$navigation-menu-item-color: $light-color !default;
+$navigation-menu-item-font-size: $font-size-s !default;
+$navigation-menu-item-font-weight: $font-weight-bold !default;
+$navigation-menu-item-align: center !default;
+$navigation-menu-item-line-height: $size-l !default;
+$navigation-menu-item-padding: $size-sm $size-m !default;
+
+$navigation-menu-item-active-hover-focus-background-color: rgba(7, 7, 7, 0.1) !default;
+$navigation-menu-pill-margin-left: $size-s !default;
+$navigation-menu-pill-background-color: $alert-color !default;
+$navigation-menu-pill-color: $light-color !default;
+$navigation-menu-pill-border: none !default;
+
+$navigation-menu-base-name: "navigation-menu";
+
+.#{$navigation-menu-base-name} {
+  font-family: $navigation-menu-font;
+
+  &__item {
+    display: $navigation-menu-item-display;
+    color: $navigation-menu-item-color;
+    font-size: $navigation-menu-item-font-size;
+    font-weight: $navigation-menu-item-font-weight;
+    line-height: $navigation-menu-item-line-height;
+    text-align: $navigation-menu-item-align;
+    padding: $navigation-menu-item-padding;
+
+    &_active, &:hover, &:focus {
+      background-color: $navigation-menu-item-active-hover-focus-background-color;
+      color: $navigation-menu-item-color;
+      outline: 0;
+      appearance: none;
+      box-shadow: none;
+    }
+  }
+
+  .pill {
+    margin-left: $navigation-menu-pill-margin-left;
+    background-color: $navigation-menu-pill-background-color;
+    color: $navigation-menu-pill-color;
+    border: $navigation-menu-pill-border;
+    box-sizing: border-box;
+  }
+}

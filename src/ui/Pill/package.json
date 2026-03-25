@@ -1,0 +1,39 @@
+{
+  "name": "@leveris/library-ui-pill",
+  "version": "1.8.0",
+  "description": "UI Pill",
+  "main": "index.js",
+  "repository": "ssh://git@git.finfactory.com/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "MIT",
+  "root": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "dependencies": {
+    "@leveris/library-utils": "^2.8.0"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "latest",
+    "@leveris/library-dll": "latest",
+    "@leveris/stylelint-config": "latest"
+  },
+  "resolutions": {
+    "@leveris/library-dll": "3.4.0",
+    "@babel/runtime": "~7.12.0"
+  }
+}

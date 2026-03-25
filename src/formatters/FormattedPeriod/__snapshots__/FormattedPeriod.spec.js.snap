@@ -1,0 +1,108 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-formatted-period render should be rendered with required props only 1`] = `<span />`;
+
+exports[`@leveris/library-formatted-period render should show 1 year and 3 months in h1 1`] = `
+<h1>
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# year} other {# years}}"
+    description="Years plural"
+    id="library.common.yearsValue"
+    key="periodend-years"
+    values={
+      Object {
+        "value": 1,
+      }
+    }
+  />
+   
+  <FormattedMessage
+    defaultMessage="and"
+    description="and"
+    id="common.and"
+    key="periodend-and"
+    values={Object {}}
+  />
+   
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# month} other {# months}}"
+    description="Months plural"
+    id="library.common.monthsValue"
+    key="periodend-months"
+    values={
+      Object {
+        "value": 3,
+      }
+    }
+  />
+</h1>
+`;
+
+exports[`@leveris/library-formatted-period render should show 1 year and 3 months in span 1`] = `
+<span>
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# year} other {# years}}"
+    description="Years plural"
+    id="library.common.yearsValue"
+    key="periodend-years"
+    values={
+      Object {
+        "value": 1,
+      }
+    }
+  />
+   
+  <FormattedMessage
+    defaultMessage="and"
+    description="and"
+    id="common.and"
+    key="periodend-and"
+    values={Object {}}
+  />
+   
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# month} other {# months}}"
+    description="Months plural"
+    id="library.common.monthsValue"
+    key="periodend-months"
+    values={
+      Object {
+        "value": 3,
+      }
+    }
+  />
+</span>
+`;
+
+exports[`@leveris/library-formatted-period render should show 1 year in span 1`] = `
+<span>
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# year} other {# years}}"
+    description="Years plural"
+    id="library.common.yearsValue"
+    key="periodend-years"
+    values={
+      Object {
+        "value": 1,
+      }
+    }
+  />
+</span>
+`;
+
+exports[`@leveris/library-formatted-period render should show 8 months in span 1`] = `
+<span>
+   
+  <FormattedMessage
+    defaultMessage="{value, plural, one {# month} other {# months}}"
+    description="Months plural"
+    id="library.common.monthsValue"
+    key="periodend-months"
+    values={
+      Object {
+        "value": 8,
+      }
+    }
+  />
+</span>
+`;

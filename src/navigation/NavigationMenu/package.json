@@ -1,0 +1,31 @@
+{
+  "name": "@leveris/library-navigation-menu",
+  "version": "1.4.0",
+  "description": "Navigation menu component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "^1.16.0",
+    "@leveris/library-dll": "^2.3.1",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.12.0",
+    "@leveris/library-utils": "^2.4.0"
+  }
+}

@@ -1,0 +1,26 @@
+$ldb-public-layout-container-margin-top: 0;
+$ldb-public-layout-container-margin-bottom: 0;
+
+$ldb-public-layout-logo-container-background: transparent url(~@leveris/theme-leveris/assets/public-background.svg) no-repeat right bottom;
+$ldb-public-layout-logo-container-background-size: cover;
+$ldb-public-layout-logo-container-height: 96px;
+$ldb-public-layout-logo-width: 200px;
+$ldb-public-layout-logo-height: 32px;
+
+// small+ screens
+$ldb-public-layout-container-flex-direction-small: row-reverse;
+$ldb-public-layout-logo-container-height-small: 100vh;
+$ldb-public-layout-logo-height-small: 96px;
+
+$login-logo-margin: 0 auto;
+
+$login-box-height-small: auto;
+$login-box-min-width: min(50%, 550px);
+$login-box-max-width: min(550px, 100vw);
+$login-box-margin: 0 auto;
+$login-box-margin-small: $login-box-margin;
+$login-box-border-radius: 0;
+$login-box-shadow: none;
+$login-box-padding: $size-3xl $size-2-xs;
+$login-box-padding-small: $login-box-padding;
+$login-box-background-color: #ffffff;

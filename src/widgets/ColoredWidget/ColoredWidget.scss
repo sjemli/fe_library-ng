@@ -1,0 +1,23 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-colored-widget-colors: (
+  "grey": $color-grey-box,
+  "black": $color-black-box,
+  "purple": $color-purple-box,
+  "red": $color-red-box,
+  "orange": $color-orange-box,
+  "lime": $color-lime-box,
+  "green": $color-green-box,
+  "cyan": $color-cyan-box,
+  "indigo": $color-indigo-box,
+);
+
+$block-name: 'lib-colored-widget';
+
+.#{$block-name} {
+  @each $color-name, $color in $lib-colored-widget-colors {
+    &_#{$color-name} {
+      background-color: $color;
+    }
+  }
+}

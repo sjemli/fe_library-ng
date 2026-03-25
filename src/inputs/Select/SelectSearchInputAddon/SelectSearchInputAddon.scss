@@ -1,0 +1,20 @@
+@import '~@leveris/library-common/styles/constants';
+
+.lib-select-select-search-input-addon {
+  padding: 0 $size-sm;
+
+  &__actions {
+    display: inline-block;
+  }
+
+  &__clear {
+    min-width: auto;
+    padding: 0;
+  }
+
+  &__select-all,
+  &__clear {
+    height: $size-l;
+    margin: $size-s;
+  }
+}

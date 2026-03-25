@@ -1,0 +1,5 @@
+@mixin line() {
+  border: $line-border;
+  border-bottom: $line-border-bottom;
+  margin: $line-margin;
+}

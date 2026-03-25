@@ -1,0 +1,12 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$base_classname: 'mobile-login';
+
+.#{$base_classname} {
+  @include login-box;
+
+  &__footer_create-account {
+    margin-top: $size-xl;
+  }
+}

@@ -1,0 +1,16 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$block-name: 'ldb-ib-login-page';
+
+$ldb-ib-login-page-margin: $login-box-margin !default;
+$ldb-ib-login-page-footer-padding-top: $size-xl !default;
+
+
+.#{$block-name} {
+  margin: $ldb-ib-login-page-margin;
+
+  &__footer {
+    padding-top: $ldb-ib-login-page-footer-padding-top;
+  }
+}

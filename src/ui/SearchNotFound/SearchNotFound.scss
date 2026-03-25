@@ -1,0 +1,30 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$search-not-found-font-size: $font-size-m !default;
+$search-not-found-line-height: $size-l !default;
+$search-not-found-font-weight: $font-weight-semibold !default;
+
+$baseClassName: "search-not-found";
+
+.#{$baseClassName} {
+  padding: $size-m;
+
+  &__icon {
+    width: 46px;
+    height: 25px;
+    margin: 0 auto;
+    background-image: url(~@leveris/library-common/assets/sad-emoji.svg);
+    background-size: cover;
+  }
+
+  &__text {
+    margin-top: $size-m;
+    font-size: $search-not-found-font-size;
+    font-weight: $search-not-found-font-weight;
+    color: $grey-color-10;
+    line-height: $search-not-found-line-height;
+    text-align: center;
+  }
+}
+

@@ -1,0 +1,104 @@
+@import '../styles/constants';
+@import '../styles/mixins';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: "public-layout";
+
+$ldb-public-layout-overflow: $login-overflow !default;
+$ldb-public-layout-width: $login-width !default;
+$ldb-public-layout-min-height: $login-min-height !default;
+
+$ldb-public-layout-container-margin-top: $login-container-margin-top !default;
+$ldb-public-layout-container-margin-bottom: $login-container-margin-bottom !default;
+
+$ldb-public-layout-logo-width: $login-logo-width !default;
+$ldb-public-layout-logo-height: $login-logo-height !default;
+$ldb-public-layout-logo-margin: $login-logo-margin !default;
+$ldb-public-layout-container-flex-direction: column !default;
+
+$ldb-login-box-wrap-padding: $login-box-wrap-padding !default;
+$ldb-login-box-min-height: 380px !default;
+$ldb-public-layout-message-margin-bottom: $login-form-message-margin-bottom !default;
+
+$ldb-public-layout-logo-container-background: none !default;
+$ldb-public-layout-logo-container-height: auto !default;
+$ldb-public-layout-logo-container-background-size: initial !default;
+
+// small+ screens
+$ldb-public-layout-container-flex-direction-small: $ldb-public-layout-container-flex-direction !default;
+$ldb-public-layout-logo-container-height-small: $ldb-public-layout-logo-container-height !default;
+$ldb-public-layout-logo-width-small: $ldb-public-layout-logo-width !default;
+$ldb-public-layout-logo-height-small: $ldb-public-layout-logo-height !default;
+$ldb-public-layout-logo-margin-small: $ldb-public-layout-logo-margin !default;
+
+.#{$block-name} {
+  @include project-background;
+
+  width: $ldb-public-layout-width;
+  min-height: $ldb-public-layout-min-height;
+  overflow: $ldb-public-layout-overflow;
+
+  &__container {
+    display: flex;
+    flex-direction: $ldb-public-layout-container-flex-direction;
+    margin-top: $ldb-public-layout-container-margin-top;
+    margin-bottom: $ldb-public-layout-container-margin-bottom;
+  }
+
+  &__logo-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: $ldb-public-layout-logo-container-height;
+    background: $ldb-public-layout-logo-container-background;
+    background-size: $ldb-public-layout-logo-container-background-size;
+  }
+
+  &__logo {
+    @include logo-background;
+
+    width: $ldb-public-layout-logo-width;
+    height: $ldb-public-layout-logo-height;
+    margin: $ldb-public-layout-logo-margin;
+
+    @include screen(small) {
+      width: $ldb-public-layout-logo-width-small;
+      height: $ldb-public-layout-logo-height-small;
+      margin: $ldb-public-layout-logo-margin-small;
+    }
+  }
+
+  &__box {
+    @include login-box;
+
+    position: relative;
+    z-index: ldb-map-get($z-index, base);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: $ldb-login-box-min-height;
+
+    .form-message {
+      margin-bottom: $ldb-public-layout-message-margin-bottom;
+    }
+  }
+
+  @include screen(small) {
+    &__container {
+      flex-direction: $ldb-public-layout-container-flex-direction-small;
+    }
+
+    &__logo-container {
+      height: $ldb-public-layout-logo-container-height-small;
+    }
+  }
+
+  &__footer {
+    position: absolute;
+    bottom: 0;
+    padding: $size-l 0;
+  }
+}

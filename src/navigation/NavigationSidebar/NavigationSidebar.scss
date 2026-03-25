@@ -1,0 +1,129 @@
+@use '~@leveris/library-common/styles/mixins/media-queries' as mixins;
+@use './constants';
+
+$baseName: 'lib-navigation-sidebar';
+
+.#{$baseName} {
+  box-sizing: border-box;
+  height: constants.$navigation-sidebar-navigation-height;
+  background-color: constants.$navigation-sidebar-navigation-background-color;
+
+  &::before {
+    border: constants.$navigation-sidebar-navigation-border;
+  }
+
+  @include mixins.screen(small) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: constants.$navigation-sidebar-z-index;
+    display: block;
+    width: constants.$navigation-sidebar-width;
+    height: 100%;
+    overflow-x: hidden;
+    background-color: constants.$navigation-sidebar-navigation-background-color;
+    box-shadow: constants.$navigation-sidebar-navigation-box-shaddow-small;
+    box-sizing: border-box;
+  }
+
+  &__nav {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    border-bottom: constants.$navigation-sidebar-navigation-border;
+    height: constants.$navigation-sidebar-navigation-height;
+    background-color: constants.$navigation-sidebar-navigation-background-color;
+  }
+
+  &__nav-content {
+    &_left {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    &_app-menu {
+      @include mixins.screen(small) {
+        display: none;
+      }
+    }
+
+    &_hidden {
+      display: none;
+    }
+
+    &_user-menu {
+      width: constants.$navigation-sidebar-navigation-user-menu-width;
+    }
+  }
+
+  &__logo {
+    padding: constants.$navigation-sidebar-logo-padding;
+
+    @include mixins.screen(small) {
+      padding-left: constants.$navigation-sidebar-logo-padding-left-small;
+    }
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-transform: uppercase;
+  }
+
+  &__sidebar-menu {
+    background-color: constants.$navigation-sidebar-navigation-background-color;
+    position: fixed;
+    overflow: auto;
+    top: calc(#{constants.$navigation-sidebar-navigation-height} + #{constants.$navigation-sidebar-navigation-border-width});
+    bottom: 0;
+    left: 0;
+    right: 0;
+    min-height: calc(100vh - #{constants.$navigation-sidebar-navigation-height});
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: constants.$navigation-sidebar-width;
+    padding: 0;
+    box-shadow: constants.$navigation-sidebar-navigation-box-shaddow-small;
+    z-index: constants.$navigation-sidebar-z-index;
+
+    &_hidden, &_closed {
+      display: none;
+    }
+
+    @include mixins.screen(small) {
+      display: block;
+
+      &_closed {
+        display: block;
+      }
+    }
+  }
+
+  &__page-content {
+    @include mixins.screen(small) {
+      margin-left: constants.$navigation-sidebar-width;
+    }
+
+    &_sidebar-hidden {
+      margin-left: 0;
+    }
+  }
+
+  &__sidebar {
+    display: none;
+
+    @include mixins.screen(small) {
+      display: block;
+    }
+  }
+}
+
+body.no-scroll {
+  overflow: hidden;
+
+  @include mixins.screen(small) {
+    overflow: initial;
+  }
+}

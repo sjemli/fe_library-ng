@@ -1,0 +1,122 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/background';
+@import '~@leveris/library-common/styles/mixins/media-queries';
+
+$error-page-logo-top-padding-small: 0 !default;
+$error-page-logo-top-padding: 0 !default;
+$error-page-logo-width: 150px !default;
+$error-page-logo-height: $size-2xl !default;
+
+$error-page-logo-background-image: $logo-background-image !default;
+$error-page-logo-background-position: $logo-background-position !default;
+$error-page-logo-background-size: $logo-background-size !default;
+$error-page-logo-background-repeat: $logo-background-repeat !default;
+
+$error-page-title-margin-bottom: $size-s !default;
+$error-page-title-font-size: $size-m !default;
+$error-page-title-line-height: $size-l !default;
+$error-page-desc-font-size: $font-size-2xl !default;
+$error-page-desc-margin-bottom: 0 !default;
+
+$ldb-lib-error-page-base-name: "ldb-lib-error-page";
+$ldb-lib-error-page-z-index: get($z-index, error-page) !default;
+
+$error-page-background: $business-color-3 none !default;
+
+.#{$ldb-lib-error-page-base-name} {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $ldb-lib-error-page-z-index;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: $error-page-logo-top-padding-small $page-padding-horizontal $size-xl;
+  background: $error-page-background;
+
+  @include screen(small) {
+    padding-top: $error-page-logo-top-padding;
+  }
+
+  &__logo {
+    width: $error-page-logo-width;
+    height: $error-page-logo-height;
+    margin: 0 auto;
+    background-image: $error-page-logo-background-image;
+    background-position: $error-page-logo-background-position;
+    background-size: $error-page-logo-background-size;
+    background-repeat: $error-page-logo-background-repeat;
+  }
+
+  &__error {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: min(500px, 90vw);
+    margin: auto;
+  }
+
+  &__error-image {
+    width: 134px;
+    height: 134px;
+    margin-bottom: $size-m;
+    background-repeat: no-repeat;
+
+    @include screen(small) {
+      flex-basis: 200px;
+      width: 200px;
+      height: 200px;
+      margin: 0 $size-3xl;
+    }
+
+    @include screen(medium) {
+      margin-right: (2 * $size-3xl);
+      margin-left: 0;
+    }
+  }
+
+  &__error-text {
+    display: block;
+    padding: 0 $size-l;
+    color: $light-color;
+
+    @include screen(small) {
+      padding: 0;
+    }
+  }
+
+  &__error-title {
+    margin-bottom: $error-page-title-margin-bottom;
+    font-family: $font-family-heading;
+    font-size: $error-page-title-font-size;
+    line-height: $error-page-title-line-height;
+  }
+
+  &__error-desc {
+    padding: 0;
+    margin-bottom: $error-page-desc-margin-bottom;
+    font-size: $error-page-desc-font-size;
+    color: $text-color-inverse;
+  }
+
+  &__error-button {
+    text-align: center;
+  }
+
+  &__error-additional {
+    margin-top: $size-m;
+    margin-bottom: $size-l;
+    font-size: $font-size-m;
+    line-height: $size-l;
+    text-align: center;
+
+    @include screen(small) {
+      text-align: left;
+    }
+  }
+}

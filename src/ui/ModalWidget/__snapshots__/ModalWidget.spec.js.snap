@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ModalWidget /> render should be render with changed className 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="ldb-lib-modal-widget test-class"
+  error={false}
+  hideBorderLine={false}
+  showTitleIcon={false}
+  showTooltip={false}
+  title=""
+  withHeadingBackground={false}
+/>
+`;
+
+exports[`<ModalWidget /> render should be render with changed modifier 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="ldb-lib-modal-widget ldb-lib-modal-widget_width-xlarge"
+  error={false}
+  hideBorderLine={false}
+  modifiers={Array []}
+  showTitleIcon={false}
+  showTooltip={false}
+  title=""
+  withHeadingBackground={false}
+/>
+`;
+
+exports[`<ModalWidget /> render should be render with required props only 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="ldb-lib-modal-widget"
+  error={false}
+  hideBorderLine={false}
+  showTitleIcon={false}
+  showTooltip={false}
+  title=""
+  withHeadingBackground={false}
+/>
+`;

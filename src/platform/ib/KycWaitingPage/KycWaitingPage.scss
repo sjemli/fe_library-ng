@@ -1,0 +1,33 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/platform-backoffice/styles/mixins';
+
+$base-classname: 'ldb-kyc-waiting';
+$section-margin-top: calc(2 * #{$size-xl});
+$pending-section-height: 120px !default;
+$waiting-page-min-height: 300px !default;
+
+.#{$base-classname} {
+  @include login-box;
+  background-color: $light-color;
+  padding: $size-l;
+  border-radius: 2px;
+  min-height: 300px;
+
+  &__pending {
+    height: $pending-section-height;
+  }
+
+  &__message {
+    width: 100%;
+    text-align: center;
+    margin-top: $section-margin-top;
+
+    &_title {
+      font-weight: $font-weight-bolder;
+    }
+
+    &_text {
+      padding-bottom: $size-xl;
+    }
+  }
+}

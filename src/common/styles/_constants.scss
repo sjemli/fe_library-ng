@@ -1,0 +1,357 @@
+@import 'breakpoints';
+@import 'functions';
+
+/*
+-------- colors -------
+*/
+$light-color: #fff !default;
+
+$color-grey: #757575 !default;
+$color-black: #222222 !default;
+$color-purple: #8e24aa !default;
+$color-red: #ff1100 !default;
+$color-orange: #fb8c00 !default;
+$color-lime: #c0ca33 !default;
+$color-green: #43a047 !default;
+$color-cyan: #00acc1 !default;
+$color-indigo: #3949ab !default;
+
+$color-grey-hover: #bdbdbd !default;
+$color-black-hover: #464646 !default;
+$color-purple-hover: #ab47bc !default;
+$color-red-hover: #ff483b !default;
+$color-orange-hover: #ffa726 !default;
+$color-lime-hover: #d4e157 !default;
+$color-green-hover: #66bb6a !default;
+$color-cyan-hover: #26c6da !default;
+$color-indigo-hover: #5c6bc0 !default;
+
+$color-grey-box: #d1d1d1 !default;
+$color-black-box: #a7a7a7 !default;
+$color-purple-box: #d1c4e9 !default;
+$color-red-box: #ffb1ac !default;
+$color-orange-box: #ffab91 !default;
+$color-lime-box: #e6ee9c !default;
+$color-green-box: #a5d6a7 !default;
+$color-cyan-box: #b2ebf2 !default;
+$color-indigo-box: #9fa8da !default;
+
+$grey-color-1: #444 !default;
+$grey-color-2: #333 !default;
+$grey-color-3: #222 !default;
+$grey-color-4: #bbb !default;
+$grey-color-5: #ccc !default;
+$grey-color-6: #d8d8d8 !default;
+$grey-color-7: #e8e8e8 !default;
+$grey-color-8: #eee !default;
+$grey-color-9: #384149 !default;
+$grey-color-10: #888 !default;
+$grey-color-11: #e0e0e0 !default;
+$grey-color-12: #d6ebfd !default;
+
+$business-color-1: #077abc !default;
+$business-color-2: #1888cf !default;
+$business-color-3: #2b87d7 !default;
+$business-color-4: #9cccf6 !default;
+$business-color-5: #1c8cec !default;
+$business-color-6: $color-cyan !default;
+
+$background-color: #f6f6f6 !default;
+$background-color-2: $light-color !default;
+$success-color: $color-green !default;
+$warning-color: $color-orange !default;
+$danger-color: $color-red !default;
+$info-color: #bdbdbd !default;
+$primary-color: #43b1dd !default;
+$alert-color: $color-red !default;
+$alert-color-2: $color-red-hover !default;
+$separator-color: $grey-color-5 !default;
+$link-color: $business-color-3 !default;
+$shadow-color: rgba(0,0,0,0.16) !default;
+$shadow-color-dark: rgba(0,0,0,0.22) !default;
+$shadow-color-focus: rgba(43,135,215,0.5) !default;
+$shadow-color-alert: rgba(229,13,80,0.50) !default;
+
+/*
+-------- sizes -------
+*/
+$size-xs: 4px !default;
+$size-s: 8px !default;
+$size-sm: 12px !default;
+$size-m: 16px !default;
+$size-ml: 20px !default;
+$size-l: 24px !default;
+$size-xl: 32px !default;
+$size-2xl: 40px !default;
+$size-3xl: 48px !default;
+
+$size-2-xs: 80px !default;
+$size-2-s: 160px !default;
+$size-2-m: 240px !default;
+$size-2-l: 320px !default;
+$size-2-xl: 480px !default;
+
+/*
+-------- text -------
+*/
+$default-font-family: "Roboto", Arial, Helvetica, sans-serif !default;
+$font-family-heading: $default-font-family !default;
+$font-family-body: $default-font-family !default;
+$font-size-base: 14px !default;
+$line-height-increment: 6px !default;
+$font-line-height-base: $size-ml !default;
+
+$font-size-4xl: 56px !default;
+$font-size-3xl: 40px !default;
+$font-size-2xl: 32px !default;
+$font-size-xl: 20px !default;
+$font-size-l: 16px !default;
+$font-size-m: 14px !default;
+$font-size-s: 12px !default;
+$font-size-xs: 10px !default;
+$font-size-2xs: 9px !default;
+
+$text-color-success: $success-color !default;
+$text-color-warning: $warning-color !default;
+$text-color-danger: $danger-color !default;
+$text-color-info: $grey-color-1 !default;
+$text-color-primary: $primary-color !default;
+$text-color-alert: $alert-color !default;
+$text-color-default: $grey-color-1 !default;
+$text-color-inverse: $light-color !default;
+$text-color-secondary: $grey-color-2 !default;
+$text-color-disabled: $grey-color-10 !default;
+
+$font-weight-light: 300 !default; // do not use
+$font-weight-normal: 400 !default;
+$font-weight-medium: 500 !default;
+$font-weight-semibold: 500 !default;
+$font-weight-bold: 700 !default; // not used
+$font-weight-bolder: 900 !default; // do not use
+
+$heading-weight: $font-weight-bold !default;
+$heading-letter-spacing: normal !default;
+$heading-color: $color-black !default;
+
+/*
+-------- tables -------
+*/
+$table-background-color: $light-color !default;
+$table-background-hover-color: $grey-color-7 !default;
+
+$table-expanded-background-color: $grey-color-8 !default;
+
+/*
+-------- z-indexes -------
+*/
+
+$z-index: (
+  base: 1,
+  shape: 2,
+  stepper: 2,
+  scroll-gradient: 2,
+  radio-check: 5,
+  input-validation-inline: 15,
+  radio-label: 9,
+  widget-heading: 10,
+  widget-footer: 9,
+  guidepost: 20,
+  tooltip: 100,
+  inputs-autocomplete-menu: 111,
+  task-pannel: 800,
+  modal: 1050,
+  navigation-sidebar: 900,
+  dropdown: 1000,
+  split-button: 1000,
+  calendar-picker: 2000,
+  select: 3000,
+  tooltip-overlay: 9000,
+  error-page: 10000,
+);
+
+/*
+-------- box-shadows ------
+*/
+$box-shadow-normal: 0 3px 8px 0 $shadow-color !default;
+$box-shadow-error: 0 0 6px 0 $shadow-color-alert, inset 0 1px 4px 0 $shadow-color-dark !default;
+$box-shadow-focus:
+  inset 0 0 0 1px $business-color-5,
+  inset 0 1px 4px 1px $shadow-color-dark,
+  0 0 6px 0 $shadow-color-focus !default;
+
+/*
+-------- borders ------
+*/
+$border-width-normal: 1px !default;
+$border-width-error: 2px !default;
+$border-radius-normal: 1px !default;
+
+/*
+-------- general ------
+*/
+$page-padding-horizontal: ($breakpoint-page-horizontal-padding-percent * 1%) !default;
+$content-horizontal-padding: $page-padding-horizontal !default;
+
+$icon-size: $size-xl !default;
+
+/*
+-------- inputs -------
+*/
+$inputs-font: $default-font-family !default;
+$inputs-font-weight: $font-weight-semibold !default;
+$inputs-font-size: $font-size-m !default;
+$inputs-border-size: 1px !default;
+$inputs-border: $inputs-border-size solid $grey-color-5 !default;
+$inputs-color: $grey-color-2 !default;
+
+$inputs-border-radius: $border-radius-normal !default;
+$inputs-box-sizing: border-box !default;
+$inputs-inline-margin-top: 0 !default;
+$inputs-display: block !default;
+$inputs-display-inline: inline-block !default;
+
+$inputs-padding-vertical: 8px !default;
+$inputs-padding-horizontal: 16px !default;
+$inputs-padding: $inputs-padding-vertical $inputs-padding-horizontal !default;
+$inputs-height: $size-2xl !default;
+$inputs-width: 100% !default;
+$inputs-small-padding: 4px 14px 4px 10px !default;
+$inputs-small-height: $size-xl !default;
+$inputs-inline-width: auto !default;
+
+$inputs-small-width: 80px !default;
+$inputs-medium-width: 160px !default;
+$inputs-large-width: 320px !default;
+$inputs-xlarge-width: 480px !default;
+$inputs-full-width: 100% !default;
+
+$inputs-placeholder-color: $grey-color-1 !default;
+$inputs-placeholder-font-weight: $font-weight-normal !default;
+$inputs-placeholder-font-style: italic !default;
+
+$inputs-has-error-border-width: 2px !default;
+$inputs-has-error-border-color: $alert-color !default;
+$inputs-has-error-border: $inputs-has-error-border-width solid $inputs-has-error-border-color !default;
+$inputs-has-error-shadow: $box-shadow-error !default;
+
+$inputs-label-container-margin-bottom: $size-xs !default;
+
+$inputs-label-display: block !default;
+$inputs-label-color: inherit !default;
+$inputs-label-font: $default-font-family !default;
+$inputs-label-font-size: $font-size-m !default;
+$inputs-label-font-weight: $font-weight-bold !default;
+$inputs-label-line-height: $size-l !default;
+$inputs-label-display-inline: inline-block !default;
+$inputs-label-inline-text-align: right !default;
+$inputs-label-inline-width: 110px !default;
+$inputs-label-inline-margin-right: $size-m !default;
+$inputs-label-inline-vertical-align: middle !default;
+$inputs-label-inline-line-height: $font-size-l !default;
+
+$inputs-secondary-label-display: block !default;
+$inputs-secondary-label-font: $default-font-family !default;
+$inputs-secondary-label-font-size: $font-size-m !default;
+$inputs-secondary-label-font-weight: $font-weight-normal !default;
+$inputs-secondary-label-line-height: $size-ml !default;
+
+$inputs-inline-small-width: $inputs-small-width !default;
+$inputs-inline-medium-width: $inputs-medium-width !default;
+$inputs-inline-large-width: $inputs-large-width !default;
+$inputs-inline-xlarge-width: $inputs-xlarge-width !default;
+$inputs-inline-full-width: $inputs-full-width !default;
+
+$inputs-inline-validation-container-z-index: ldb-map-get($z-index, input-validation-inline) !default;
+$inputs-inline-validation-container-position: absolute !default;
+$inputs-inline-validation-container-display: inline-block !default;
+$inputs-inline-validation-container-background-color: $light-color !default;
+$inputs-inline-validation-container-border-radius: $border-radius-normal !default;
+$inputs-inline-validation-container-box-shadow: $box-shadow-normal !default;
+$inputs-inline-validation-container-margin-left: $size-s !default;
+$inputs-inline-validation-container-margin-top: $size-xs !default;
+$inputs-inline-validation-container-min-height: $size-xl !default;
+$inputs-inline-validation-container-max-width: 300px !default;
+$inputs-inline-validation-message-margin: 6px $size-m !default;
+
+$inputs-focus-border: $inputs-border-size solid $business-color-5 !default;
+$inputs-focus-shadow: $box-shadow-focus !default;
+$inputs-disabled-color: $grey-color-10 !default;
+$inputs-disabled-background: $grey-color-7 !default;
+
+$inputs-group-margin-bottom: $size-sm !default;
+$inputs-group-inline-margin-bottom: $size-s !default;
+$inputs-group-table-margin-bottom: 0 !default;
+$inputs-group-table-height: $size-xl !default;
+
+$inputs-validation-container-min-height: $size-ml !default;
+$inputs-validation-message-margin-top: $size-xs !default;
+
+$inputs-password-hide-background-image: url(~@leveris/library-common/assets/icons/eye-mask.svg) !default;
+$inputs-password-hide-hover-background-image: url(~@leveris/library-common/assets/icons/eye-mask-hover.svg) !default;
+$inputs-password-show-background-image: url(~@leveris/library-common/assets/icons/eye-unmask.svg) !default;
+$inputs-password-show-hover-background-image: url(~@leveris/library-common/assets/icons/eye-unmask-hover.svg) !default;
+
+/*
+-------- line ------
+*/
+
+$line-border: none !default;
+$line-border-size: 1px !default;
+$line-border-bottom: $line-border-size solid $grey-color-5 !default;
+$line-margin: 0 !default;
+
+/* Legacy code for css grid */
+$container-grid-template-columns: repeat(auto-fill, minmax($container-column-width, 1fr)) !default;
+$container-grid-row-gap: 16px !default;
+
+/*
+---------- project app backgrounds ------
+*/
+$logo-background-image: url(~@leveris/library-common/assets/leveris-logo-light.svg) !default;
+$logo-background-repeat: no-repeat !default;
+$logo-background-size: contain !default;
+$logo-background-position: center center !default;
+
+$project-background-image: url(~@leveris/library-common/assets/leveris-background-image.png) !default;
+$project-background-color: $business-color-2 !default;
+$project-background-repeat: no-repeat !default;
+$project-background-size: cover !default;
+$project-background-attachment: fixed !default;
+$project-background-position: center center !default;
+
+/*
+-------- page widths ---------
+*/
+
+$page-widths: (
+  xsmall: 100%,
+  small: 100%,
+  medium: 100%,
+  large: $container-width-large,
+  xlarge: $container-width-xlarge,
+);
+
+$login-overflow: auto !default;
+$login-width: 100% !default;
+$login-min-height: 100vh !default;
+$login-logo-width: 150px !default;
+$login-logo-height: $size-2xl !default;
+$login-logo-margin: 0 auto 50px !default;
+$login-container-margin-top: 100px !default;
+$login-container-margin-bottom: 100px !default;
+$login-box-wrap-padding: 0 3% !default;
+$login-box-max-width: 500px !default;
+$login-box-padding-small: $size-l $size-ml !default;
+$login-box-padding: $size-l $size-2xl $size-2xl !default;
+$login-box-margin: 0 auto !default;
+$login-box-background-color: $light-color !default;
+$login-box-border-radius: $border-radius-normal !default;
+$login-box-shadow: $box-shadow-normal !default;
+$login-form-message-margin-bottom: $size-l !default;
+$login-link-forgotten-password-font-size: $font-size-s !default;
+$login-link-forgotten-password-text-transform: uppercase !default;
+$login-link-forgotten-password-margin-bottom: $size-2xl !default;
+$login-box-min-width: 0 !default;
+$login-box-margin-small: $login-box-margin !default;
+$login-box-height: auto !default;
+$login-box-height-small: $login-box-height !default;

@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<NotFoundPage /> render() should be rendered 1`] = `
+<Connect(ErrorPage)
+  description={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="This page does not exist or the link is invalid."
+      description="Not found error page description"
+      id="ldb.bo.library.notFoundPage.description"
+    />
+  }
+  title={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="Unexpected error 404"
+      description="Not found error page title"
+      id="ldb.bo.library.notFoundPage.title"
+    />
+  }
+/>
+`;

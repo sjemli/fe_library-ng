@@ -1,0 +1,288 @@
+@import "./constants";
+
+$inputs-multiselect-outline: none !default;
+
+.#{$inputs-multiselect-base-name} {
+  &__group {
+    margin-bottom: $inputs-multiselect-group-margin-bottom;
+
+    &.input_table {
+      margin-bottom: $inputs-multiselect-group-table-margin-bottom;
+
+      .#{$inputs-multiselect-base-name}__input {
+        height: $inputs-multiselect-small-height;
+        min-height: $inputs-multiselect-small-min-height;
+        padding: $size-xs 30px $size-xs 10px;
+      }
+    }
+
+    &_disabled {
+      .#{$inputs-multiselect-base-name}__input {
+        color: $inputs-multiselect-disabled-color;
+        border: $inputs-multiselect-disabled-border;
+        background-color: $inputs-multiselect-disabled-background;
+      }
+    }
+  }
+
+  &__label-container {
+    margin-bottom: $inputs-multiselect-label-container-margin-bottom;
+  }
+
+  &__label {
+    display: $inputs-multiselect-label-display;
+    font-family: $inputs-multiselect-label-font;
+    font-size: $inputs-multiselect-label-font-size;
+    font-weight: $inputs-multiselect-label-font-weight;
+    line-height: $inputs-multiselect-label-line-height;
+  }
+
+  &__secondary-label {
+    display: $inputs-multiselect-secondary-label-display;
+    font-family: $inputs-multiselect-secondary-label-font;
+    font-size: $inputs-multiselect-secondary-label-font-size;
+    font-weight: $inputs-multiselect-secondary-label-font-weight;
+    line-height: $inputs-multiselect-secondary-label-line-height;
+  }
+
+  &__dropdown {
+    position: $inputs-multiselect-dropdown-position;
+    top: $inputs-multiselect-dropdown-top;
+    left: $inputs-multiselect-dropdown-left;
+    z-index: $inputs-multiselect-dropdown-z-index;
+    min-width: $inputs-multiselect-width;
+    max-height: $inputs-multiselect-dropdown-max-height;
+    overflow-y: auto;
+    padding-bottom: $inputs-multiselect-dropdown-gradient-for-scroll;
+    padding-left: $inputs-multiselect-dropdown-padding-left;
+    border-radius: $inputs-multiselect-dropdown-border-radius;
+    box-shadow: $inputs-multiselect-dropdown-shadow;
+    background-color: $inputs-multiselect-dropdown-background-color;
+
+    .checkbox {
+      &__group {
+        position: $inputs-multiselect-checkbox-group-position;
+        height: $inputs-multiselect-checkbox-group-height;
+        margin-bottom: $inputs-multiselect-checkbox-group-margin-bottom;
+      }
+
+      &__label-container {
+        margin-right: $size-m;
+        white-space: nowrap;
+      }
+
+      &__input {
+        position: absolute;
+        top: $size-sm;
+        left: $size-m;
+      }
+
+      &__label {
+        width: unset;
+        padding-left: 0;
+      }
+    }
+  }
+
+  &__checkbox-validation-container {
+    display: none;
+  }
+
+  &__input {
+    position: relative;
+    display: $inputs-multiselect-display;
+    box-sizing: $inputs-multiselect-box-sizing;
+    width: $inputs-multiselect-width;
+    min-height: $inputs-multiselect-min-height;
+    padding: $inputs-multiselect-padding;
+    margin-top: $size-xs;
+    font-family: $inputs-multiselect-font;
+    font-size: $inputs-multiselect-font-size;
+    font-weight: $inputs-multiselect-font-weight;
+    color: $inputs-multiselect-color;
+    border: $inputs-multiselect-border;
+    border-radius: $inputs-multiselect-border-radius;
+    outline: $inputs-multiselect-outline;
+    background: url('~@leveris/library-common/assets/icons/dropdown-arrow-down-blue.svg') no-repeat;
+    background-position: calc(100% - #{$size-m}) center;
+    background-color: $inputs-multiselect-background-color;
+
+    &::placeholder {
+      font-weight: $inputs-multiselect-placeholder-font-weight;
+      font-style: $inputs-multiselect-placeholder-font-style;
+      color: $inputs-multiselect-placeholder-color;
+    }
+
+    &:focus {
+      border: $inputs-multiselect-focus-border;
+      box-shadow: $inputs-multiselect-focus-shadow;
+    }
+
+    &:disabled {
+      color: $inputs-multiselect-disabled-color;
+      border: $inputs-multiselect-disabled-border;
+      background: url('~@leveris/library-common/assets/icons/dropdown-arrow-down-grey.svg') no-repeat;
+      background-color: $inputs-multiselect-disabled-background;
+    }
+  }
+
+  &__validation-container {
+    min-height: $inputs-multiselect-validation-container-min-height;
+
+    .validation-message {
+      margin-top: $inputs-multiselect-validation-message-margin-top;
+    }
+  }
+
+  &__text {
+    &_input {
+      display: inline-block;
+      margin-left: $size-s;
+      border: 0;
+      outline: none;
+
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+
+  &__selected-values {
+    display: inline-block;
+  }
+  
+  &__null-option {
+    font-weight: $font-weight-normal;
+    line-height: $size-l;
+  }
+}
+
+.has-error {
+  .#{$inputs-multiselect-base-name}__input {
+    border: $inputs-multiselect-has-error-border;
+    box-shadow: $inputs-multiselect-has-error-shadow;
+
+    &:focus {
+      border: $inputs-multiselect-focus-border;
+      box-shadow: $inputs-multiselect-focus-shadow;
+    }
+  }
+}
+
+.inputs_small {
+  .#{$inputs-multiselect-base-name}__input {
+    min-height: $inputs-multiselect-small-min-height;
+    padding: $inputs-multiselect-padding;
+    margin-top: $size-xs;
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-multiselect-base-name}__group {
+    margin-bottom: $inputs-multiselect-group-inline-margin-bottom;
+
+    &.input_table {
+      margin-bottom: $inputs-multiselect-group-table-margin-bottom;
+    }
+  }
+
+  .#{$inputs-multiselect-base-name}__label-container {
+    display: $inputs-multiselect-label-display-inline;
+    width: $inputs-multiselect-inline-label-container-width;
+    margin-top: $size-sm;
+    margin-right: $inputs-multiselect-label-inline-margin-right;
+    vertical-align: top;
+    text-align: $inputs-multiselect-label-inline-text-align;
+  }
+
+  .#{$inputs-multiselect-base-name}__label {
+    line-height: $inputs-multiselect-label-inline-line-height;
+  }
+
+  .#{$inputs-multiselect-base-name}__input {
+    display: $inputs-multiselect-display-inline;
+    width: $inputs-multiselect-inline-width;
+    margin-top: 0;
+  }
+
+  .input_s {
+    .#{$inputs-multiselect-base-name}__input {
+      width: $inputs-multiselect-inline-small-width;
+    }
+  }
+
+  .input_m {
+    .#{$inputs-multiselect-base-name}__input {
+      width: $inputs-multiselect-inline-medium-width;
+    }
+  }
+
+  .input_l {
+    .#{$inputs-multiselect-base-name}__input {
+      width: $inputs-multiselect-inline-large-width;
+    }
+  }
+
+  .input_full {
+    .#{$inputs-multiselect-base-name}__input {
+      width: $inputs-multiselect-inline-full-width;
+    }
+  }
+
+  .#{$inputs-multiselect-base-name}__validation-container {
+    position: $inputs-multiselect-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-multiselect-inline-validation-container-display;
+    max-width: $inputs-multiselect-inline-validation-container-max-width;
+    min-height: $inputs-multiselect-inline-validation-container-min-height;
+    margin-top: $inputs-multiselect-inline-validation-container-margin-top;
+    margin-left: $inputs-multiselect-inline-validation-container-margin-left;
+    border-radius: $inputs-multiselect-inline-validation-container-border-radius;
+    box-shadow: $inputs-multiselect-inline-validation-container-box-shadow;
+    background-color: $inputs-multiselect-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-multiselect-inline-validation-message-margin;
+    }
+  }
+}
+
+.input_s {
+  .#{$inputs-multiselect-base-name}__input {
+    width: $inputs-multiselect-small-width;
+  }
+}
+
+.input_m {
+  .#{$inputs-multiselect-base-name}__input {
+    width: $inputs-multiselect-medium-width;
+  }
+}
+
+.input_l {
+  .#{$inputs-multiselect-base-name}__input {
+    width: $inputs-multiselect-large-width;
+  }
+}
+
+.inputs_table {
+  .#{$inputs-multiselect-base-name}__group {
+    margin-bottom: $inputs-multiselect-group-table-margin-bottom;
+  }
+}
+
+// Required / optional
+$inputs-multiselect-requirement-font-size: $font-size-xs !default;
+$inputs-multiselect-requirement-font-weight: $font-weight-bold !default;
+$inputs-multiselect-requirement-color: $color-orange !default;
+$inputs-multiselect-requirement-text-transform: uppercase !default;
+
+
+.#{$inputs-multiselect-base-name}__requirement {
+  display: block;
+  font-size: $inputs-multiselect-requirement-font-size;
+  font-weight: $inputs-multiselect-requirement-font-weight;
+  color: $inputs-multiselect-requirement-color;
+  line-height: 1;
+  text-transform: $inputs-multiselect-requirement-text-transform;
+}

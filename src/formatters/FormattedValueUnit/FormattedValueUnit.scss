@@ -1,0 +1,132 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import "~@leveris/library-formatted-text/_constants.scss";
+@import "~@leveris/library-formatted-text/_mixins.scss";
+
+$formatted-value-unit-base-class-name: "lib-formatted-value-unit" !default;
+$formatted-value-unit-color: $grey-color-3 !default;
+$formatted-value-unit-color-success: $color-green !default;
+$formatted-value-unit-color-danger: $color-red !default;
+$formatted-value-unit-color-info: $grey-color-10 !default;
+$formatted-value-unit-white-space: nowrap !default;
+
+// m
+$formatted-value-unit-m-font-size: $formatted-text-m-font-size !default;
+$formatted-value-unit-m-font-weight: $formatted-text-m-font-weight !default;
+$formatted-value-unit-m-line-height: $formatted-text-m-line-height !default;
+$formatted-value-unit-m-symbol-font-size: $font-size-m !default;
+$formatted-value-unit-m-symbol-font-weight: $font-weight-normal !default;
+$formatted-value-unit-m-symbol-color: $grey-color-1 !default;
+
+// xl
+$formatted-value-unit-xl-font-size: $formatted-text-xl-font-size !default;
+$formatted-value-unit-xl-font-weight: $formatted-text-xl-font-weight !default;
+$formatted-value-unit-xl-line-height: $formatted-text-xl-line-height !default;
+$formatted-value-unit-xl-symbol-font-size: $font-size-xl !default;
+$formatted-value-unit-xl-symbol-font-weight: $font-weight-normal !default;
+$formatted-value-unit-xl-symbol-color: $grey-color-10 !default;
+
+// xxl
+$formatted-value-unit-xxl-font-size: $formatted-text-xxl-font-size !default;
+$formatted-value-unit-xxl-font-weight: $formatted-text-xxl-font-weight !default;
+$formatted-value-unit-xxl-line-height: $formatted-text-xxl-line-height !default;
+$formatted-value-unit-xxl-symbol-font-size: $font-size-xl !default;
+$formatted-value-unit-xxl-symbol-font-weight: $font-weight-normal !default;
+$formatted-value-unit-xxl-symbol-color: $grey-color-10 !default;
+$formatted-value-unit-xxl-symbol-line-height: normal !default;
+
+.#{$formatted-value-unit-base-class-name} {
+  color: $formatted-value-unit-color;
+  white-space: $formatted-value-unit-white-space;
+
+  &_m {
+    font-size: $formatted-value-unit-m-font-size;
+    font-weight: $formatted-value-unit-m-font-weight;
+    line-height: $formatted-value-unit-m-line-height;
+  }
+
+  &_xl {
+    font-size: $formatted-value-unit-xl-font-size;
+    font-weight: $formatted-value-unit-xl-font-weight;
+    line-height: $formatted-value-unit-xl-line-height;
+  }
+
+  &_xxl {
+    font-size: $formatted-value-unit-xxl-font-size;
+    font-weight: $formatted-value-unit-xxl-font-weight;
+    line-height: $formatted-value-unit-xxl-line-height;
+  }
+
+  &__symbol, &__decimal {
+    .#{$formatted-value-unit-base-class-name}_m & {
+      font-size: $formatted-value-unit-m-symbol-font-size;
+      font-weight: $formatted-value-unit-m-symbol-font-weight;
+      color: $formatted-value-unit-m-symbol-color;
+    }
+
+    .#{$formatted-value-unit-base-class-name}_xl & {
+      font-size: $formatted-value-unit-xl-symbol-font-size;
+      font-weight: $formatted-value-unit-xl-symbol-font-weight;
+      color: $formatted-value-unit-xl-symbol-color;
+    }
+
+    .#{$formatted-value-unit-base-class-name}_xxl & {
+      font-size: $formatted-value-unit-xxl-symbol-font-size;
+      font-weight: $formatted-value-unit-xxl-symbol-font-weight;
+      color: $formatted-value-unit-xxl-symbol-color;
+      line-height: $formatted-value-unit-xxl-symbol-line-height;
+    }
+  }
+
+  &__decimal_significant {
+    .#{$formatted-value-unit-base-class-name}_m & {
+      font-size: $formatted-value-unit-m-font-size;
+      font-weight: $formatted-value-unit-m-font-weight;
+      color: $formatted-value-unit-color;
+    }
+
+    .#{$formatted-value-unit-base-class-name}_xl & {
+      font-size: $formatted-value-unit-xl-font-size;
+      font-weight: $formatted-value-unit-xl-font-weight;
+      color: $formatted-value-unit-color;
+    }
+
+    .#{$formatted-value-unit-base-class-name}_xxl & {
+      font-size: $formatted-value-unit-xxl-font-size;
+      font-weight: $formatted-value-unit-xxl-font-weight;
+      color: $formatted-value-unit-color;
+    }
+  }
+
+  &_success {
+    .#{$formatted-value-unit-base-class-name}__integer,
+    .#{$formatted-value-unit-base-class-name}__decimal,
+    .#{$formatted-value-unit-base-class-name}__minus,
+    .#{$formatted-value-unit-base-class-name}__symbol {
+        color: $formatted-value-unit-color-success;
+     }
+   }
+
+   &_danger {
+    .#{$formatted-value-unit-base-class-name}__integer,
+    .#{$formatted-value-unit-base-class-name}__decimal,
+    .#{$formatted-value-unit-base-class-name}__minus,
+    .#{$formatted-value-unit-base-class-name}__symbol {
+        color: $formatted-value-unit-color-danger;
+     }
+   }
+
+   &_info {
+    .#{$formatted-value-unit-base-class-name}__integer,
+    .#{$formatted-value-unit-base-class-name}__decimal,
+    .#{$formatted-value-unit-base-class-name}__minus,
+    .#{$formatted-value-unit-base-class-name}__symbol {
+        color: $formatted-value-unit-color-info;
+     }
+   }
+
+  &__symbol {
+    &::before {
+      content: " ";
+    }
+  }
+}

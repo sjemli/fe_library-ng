@@ -1,0 +1,8 @@
+$base-class: "email-link";
+
+.#{$base-class} {
+  cursor: pointer;
+  white-space: pre-wrap;
+  word-break: break-all;
+  overflow-wrap: break-word;
+}

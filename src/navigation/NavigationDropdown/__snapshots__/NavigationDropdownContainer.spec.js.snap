@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<NavigationDropdownContainer /> render() Dropdown container with only required props 1`] = `
+<NavigationDropdown
+  closeDropdownMenu={[Function]}
+  hiddenXs={false}
+  isOpen={false}
+  menuClassName=""
+  menuItems={Array []}
+  menuTitle=""
+  openDropdownMenu={[Function]}
+  position=""
+  showMenuTitle={false}
+  titleClassName=""
+/>
+`;
+
+exports[`<NavigationDropdownContainer /> render() Dropdown with props - closed 1`] = `
+<NavigationDropdown
+  activeItem="home"
+  className="test-class-name"
+  closeDropdownMenu={[Function]}
+  hiddenXs={true}
+  isOpen={false}
+  menuClassName="test-menu-class-name"
+  menuItems={
+    Array [
+      Object {
+        "id": "home",
+        "link": "dashboard",
+        "priority": 50,
+        "url": "/operator",
+      },
+      Object {
+        "id": "loans",
+        "link": "dashboard",
+        "priority": 100,
+        "url": "/operator/loans",
+      },
+    ]
+  }
+  menuTitle="test-menu"
+  openDropdownMenu={[Function]}
+  position="left"
+  showMenuTitle={false}
+  titleClassName=""
+/>
+`;
+
+exports[`<NavigationDropdownContainer /> render() Dropdown with props - open 1`] = `
+<NavigationDropdown
+  activeItem="home"
+  className="test-class-name"
+  closeDropdownMenu={[Function]}
+  hiddenXs={true}
+  isOpen={true}
+  menuClassName="test-menu-class-name"
+  menuItems={
+    Array [
+      Object {
+        "id": "home",
+        "link": "dashboard",
+        "priority": 50,
+        "url": "/operator",
+      },
+      Object {
+        "id": "loans",
+        "link": "dashboard",
+        "priority": 100,
+        "url": "/operator/loans",
+      },
+    ]
+  }
+  menuTitle="test-menu"
+  openDropdownMenu={[Function]}
+  position="left"
+  showMenuTitle={false}
+  titleClassName=""
+/>
+`;

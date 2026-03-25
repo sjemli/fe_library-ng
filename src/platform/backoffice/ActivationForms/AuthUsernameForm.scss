@@ -1,0 +1,32 @@
+@use '~@leveris/library-common/styles/constants';
+@use '~@leveris/platform-backoffice/styles/mixins';
+
+$block-name: 'ldb-auth-username-form';
+
+.#{$block-name} {
+  &__title {
+    margin-bottom: constants.$size-s;
+  }
+
+  &__instructions {
+    margin-bottom: constants.$size-xl;
+  }
+
+  &__login-steps {
+    margin-bottom: constants.$size-l;
+  }
+
+  &__footer {
+    margin-top: constants.$size-2xl;
+
+    @include mixins.responsive-buttons-container;
+
+    & > button:first-of-type {
+      margin-bottom: constants.$size-s;
+
+      @include mixins.screen(xsmall) {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

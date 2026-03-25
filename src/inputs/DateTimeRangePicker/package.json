@@ -1,0 +1,34 @@
+{
+  "name": "@leveris/library-date-time-range-picker",
+  "version": "2.1.0",
+  "description": "Date time range picker library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "^1.0.0",
+    "@leveris/library-dll": "^2.7.0",
+    "@leveris/stylelint-config": "^1.1.0"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^1.55.0",
+    "@leveris/library-date-range-picker": "^2.0.0",
+    "@leveris/library-date-time-picker": "^2.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Confirm /> render should render only with required props 1`] = `
+<Connect(Modal)
+  className="lib-confirm"
+  dismissButton={true}
+  id="test-confirmation-modal"
+  size="big"
+>
+  <InjectIntl(FooterButtons)
+    className="lib-confirm__buttons"
+  />
+</Connect(Modal)>
+`;
+
+exports[`<Confirm /> render should render with others props 1`] = `
+<Connect(Modal)
+  className="lib-confirm"
+  dismissButton={false}
+  id="test-confirmation-modal"
+  size="big"
+/>
+`;

@@ -1,0 +1,43 @@
+$page-heading-row-padding: 0 24px !default;
+$page-heading-row-small-screen-padding: 0 24px !default;
+$page-heading-row-large-screen-padding: 0 24px !default;
+
+$page-heading-text-padding: 0 !default;
+$page-heading-text-color: $light-color !default;
+$page-heading-font-family: $font-leveris-heading !default;
+
+$page-sub-heading-margin-bottom: 32px !default;
+$page-sub-heading-height: auto !default;
+$page-sub-heading-padding: 0 24px !default;
+$page-sub-heading-small-screen-padding: 0 24px !default;
+$page-sub-heading-large-screen-padding: 0 24px !default;
+$page-sub-heading-color: $light-color !default;
+
+$page-heading-box-sizing: content-box;
+
+$page-content-area-width: 100% !default;
+$page-content-area-padding: 24px !default;
+$page-content-area-small-screen-padding: $content-horizontal-padding !default;
+$page-content-area-background-color: $color-leveris-grayscale-1 !default;
+$page-content-area-box-sizing: border-box !default;
+
+$ldb-bo-content-large-screen-max-width: 100% !default;
+$ldb-bo-content-xlarge-screen-max-width: 100% !default;
+
+$ldb-bo-content-horizontal-padding: 0 !default;
+$ldb-bo-content-margin: 0 !default;
+
+$ldb-bo-breadcrumbs-padding-top: $size-l !default;
+$ldb-bo-breadcrumbs-padding-bottom: $size-s !default;
+$ldb-bo-breadcrumbs-padding: $ldb-bo-breadcrumbs-padding-top 24px $ldb-bo-breadcrumbs-padding-bottom 24px !default;
+$ldb-bo-breadcrumbs-small-screen-padding: $ldb-bo-breadcrumbs-padding !default;
+$ldb-bo-breadcrumbs-large-screen-padding: $ldb-bo-breadcrumbs-small-screen-padding !default;
+
+$ldb-bo-footer-height: 220px !default;
+$ldb-bo-footer-background-color: $color-grey-box !default;
+
+$ldb-bo-page-heading-padding-top: 0;
+$ldb-bo-page-heading-margin-bottom: 32px;
+
+$page-sidebar-position-top: 0;
+$page-sidebar-content-position: relative;

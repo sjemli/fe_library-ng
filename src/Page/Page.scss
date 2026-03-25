@@ -1,0 +1,118 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '~@leveris/library-common/styles/helpers';
+@import '~@leveris/library-navigation/constants';
+@import 'constants';
+@import 'mixins';
+
+$block-name: 'page';
+
+.#{$block-name} {
+  @extend %flex-container;
+
+  flex-flow: row wrap;
+  align-items: flex-start;
+  width: $page-width;
+
+  &__heading-row {
+    display: inline-flex;
+    justify-content: space-between;
+    box-sizing: $page-heading-box-sizing;
+    width: $page-heading-row-width;
+    padding: $page-heading-row-padding;
+
+    @include page-heading();
+    @include responsive-container();
+
+    @include screen(small) {
+      padding: $page-heading-row-small-screen-padding;
+    }
+
+    @include screen(large) {
+      padding: $page-heading-row-large-screen-padding;
+    }
+
+    &_sub-heading {
+      margin-bottom: $page-heading-row-sub-heading-margin-bottom;
+    }
+  }
+
+  &__heading {
+    margin-right: $page-heading-margin-right;
+    color: $page-sub-heading-color;
+  }
+
+  &__buttons {
+    align-self: $page-buttons-align-self;
+    width: $page-buttons-width;
+    text-align: $page-buttons-text-align;
+  }
+
+  &__sub-heading {
+    box-sizing: $page-heading-box-sizing;
+    width: $page-heading-row-width;
+    height: $page-sub-heading-height;
+    padding: $page-sub-heading-padding;
+    margin-bottom: $page-sub-heading-margin-bottom;
+    color: $page-sub-heading-color;
+
+    @include screen(small) {
+      padding: $page-sub-heading-small-screen-padding;
+    }
+
+    @include screen(large) {
+      padding: $page-sub-heading-large-screen-padding;
+    }
+
+    h3 {
+      @include page-heading-text;
+    }
+
+    @include responsive-container();
+  }
+
+  &__content-area {
+    position: relative;
+    box-sizing: $page-content-area-box-sizing;
+    width: $page-content-area-width;
+    padding: $page-content-area-padding;
+    background-color: $page-content-area-background-color;
+
+    @include screen(small) {
+      padding: $page-content-area-small-screen-padding;
+    }
+  }
+
+  &__content {
+    box-sizing: $page-content-box-sizing;
+    width: $page-content-width;
+    padding: $page-content-padding;
+    margin-top: $page-content-margin-top;
+    box-shadow: $page-content-box-shadow;
+    background-color: $page-content-background-color;
+
+    @include responsive-container();
+
+    &_no-frame {
+      padding: $page-content-no-frame-padding;
+      box-shadow: $page-content-no-frame-box-shadow;
+      background-color: $page-content-no-frame-background-color;
+    }
+  }
+
+  /* Modifiers */
+
+  /*
+    Sidebar – modifier hasSidebar
+    Sets space for sidebar, so it doesn't overflow into page's content
+  */
+  &_has-sidebar {
+    @include screen($page-sidebar-breakpoint-m) {
+      box-sizing: border-box;
+      padding-right: $page-has-sidebar-padding-right-m;
+    }
+
+    @include screen($page-sidebar-breakpoint-l) {
+      padding-right: $page-has-sidebar-padding-right-l;
+    }
+  }
+}

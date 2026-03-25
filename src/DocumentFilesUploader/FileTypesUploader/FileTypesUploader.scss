@@ -1,0 +1,17 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: lib-file-types-uploader-form;
+
+.#{$base-name} {
+  &__back-anchor {
+    margin-bottom: $size-l;
+  }
+
+  &__multiupload-group {
+    margin-bottom: $size-l;
+  }
+
+  &__submit-button {
+    margin-top: $size-xl;
+  }
+}

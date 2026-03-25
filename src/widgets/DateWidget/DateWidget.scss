@@ -1,0 +1,25 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: dashboard-date;
+
+.#{$base-name} {
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+  }
+
+  &__date {
+    font-size: 112px;
+    font-weight: $font-weight-bold;
+    line-height: 112px;
+    letter-spacing: -6px;
+  }
+
+  &__month-year {
+    font-weight: $font-weight-semibold;
+  }
+}

@@ -1,0 +1,86 @@
+@import '~@leveris/library-common/styles/constants';
+
+$widget-block-name: 'ldb-lib-widget' !default;
+
+$widget-position: relative !default;
+$widget-display: flex !default;
+$widget-flex-direction: column !default;
+$widget-box-sizing: border-box !default;
+$widget-margin: ($container-grid-row-gap / 2) ($container-grid-column-gap / 2) !default;
+$widget-border-radius: 1px !default;
+$widget-box-shadow: 0 3px 8px 0 rgba(0,0,0,.16) !default;
+$widget-background-color: $light-color !default;
+
+$widget-heading-position: relative !default;
+$widget-heading-z-index: z-index(widget-heading) !default;
+$widget-heading-display: flex !default;
+$widget-heading-flex-wrap: wrap !default;
+$widget-heading-align-items: center !default;
+$widget-heading-justify-content: space-between !default;
+$widget-heading-height: 48px !default;
+$widget-heading-padding-top: 0 !default;
+$widget-heading-padding-left: $size-m !default;
+$widget-heading-padding-right: $size-m !default;
+$widget-heading-padding-bottom: 0 !default;
+$widget-heading-background-color: rgba(255,255,255,.7) !default;
+
+$widget-line-flex-basis: 100% !default;
+
+$widget-content-flex: 1 !default;
+$widget-content-position: relative !default;
+$widget-content-box-sizing: border-box !default;
+$widget-content-padding-top: $size-m !default;
+$widget-content-padding-left: $size-l !default;
+$widget-content-padding-right: $size-l !default;
+$widget-content-padding-bottom: $size-l !default;
+
+$widget-content-heading-height-width-line: $widget-heading-height + 1px;
+
+$widget-footer-position: absolute !default;
+$widget-footer-right: 0 !default;
+$widget-footer-bottom: 0 !default;
+$widget-footer-left: 0 !default;
+$widget-footer-z-index: z-index(widget-footer) !default;
+$widget-footer-padding-top: $size-l !default;
+$widget-footer-padding-left: $size-l !default;
+$widget-footer-padding-right: $size-l !default;
+$widget-footer-padding-bottom: $size-l !default;
+
+$widget-height-initial: 400px !default;
+$widget-height-0: ($widget-height-initial - $container-grid-row-gap) / 2 !default;
+$widget-height-1: $widget-height-initial !default;
+$widget-height-2: (2 * $widget-height-initial) + ($container-grid-row-gap) !default;
+$widget-height-3: (3 * $widget-height-initial) + (2 * $container-grid-row-gap) !default;
+
+$widget-width-3: columns(3) !default;
+$widget-width-6: columns(6) !default;
+$widget-width-9: columns(9) !default;
+$widget-width-12: columns(12) !default;
+$widget-width-15: columns(15) !default;
+$widget-width-16: columns(16) !default;
+
+$widget-title-flex: 1 !default;
+$widget-title-font-size: $font-size-xl !default;
+
+$widget-title-icon-container-width: $size-xl !default;
+$widget-title-icon-container-height: $size-xl !default;
+$widget-title-icon-container-text-align: center !default;
+$widget-title-icon-container-margin-top: $size-s !default;
+
+$widget-title-icon-width: 15px !default;
+$widget-title-icon-height: 21px !default;
+$widget-title-icon-display: inline-block !default;
+$widget-title-icon-vertical-align: middle !default;
+$widget-title-icon-background: url(./assets/widget-arrow-right-black.svg) no-repeat !default;
+
+$widget-tooltip-position: absolute !default;
+$widget-tooltip-margin-top: $size-l !default;
+$widget-tooltip-border-radius: 1px !default;
+$widget-tooltip-background-color: $color-grey;
+$widget-tooltip-color: $text-color-inverse;
+$widget-tooltip-padding: $size-xs $size-s;
+$widget-tooltip-box-shadow: $inputs-inline-validation-container-box-shadow;
+$widget-tooltip-z-index: z-index(tooltip) !default;
+
+$widget-scrollable-from: $breakpoints(small);
+$widget-scrollable-height: $size-l;

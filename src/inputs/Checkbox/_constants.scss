@@ -1,0 +1,89 @@
+@import "@leveris/library-common/styles/_constants.scss";
+
+$inputs-checkbox-base-name: "checkbox";
+
+$inputs-checkbox-small-width: $inputs-small-width !default;
+$inputs-checkbox-medium-width: $inputs-medium-width !default;
+$inputs-checkbox-large-width: $inputs-large-width !default;
+
+$inputs-checkbox-has-error-border: $inputs-has-error-border !default;
+$inputs-checkbox-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-checkbox-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+
+$inputs-checkbox-label-display: $inputs-label-display !default;
+$inputs-checkbox-label-color: $inputs-label-color !default;
+$inputs-checkbox-label-display-inline: $inputs-label-display-inline !default;
+$inputs-checkbox-label-font: $inputs-label-font !default;
+$inputs-checkbox-label-font-size: $inputs-label-font-size !default;
+$inputs-checkbox-label-font-weight: $font-weight-semibold !default;
+$inputs-checkbox-label-line-height: $size-m !default;
+$inputs-checkbox-label-inline-text-align: left !default;
+$inputs-checkbox-label-inline-line-height: 40px !default;
+$inputs-checkbox-label-inline-flex: 0 !default;
+$inputs-checkbox-label-inline-display: inline-block !default;
+$inputs-checkbox-label-inline-vertical-align: middle !default;
+$inputs-checkbox-label-inline-width: $inputs-label-inline-width !default;
+$inputs-checkbox-label-inline-margin-right: $inputs-label-inline-margin-right !default;
+$inputs-checkbox-label-inline-padding-left: calc(#{$inputs-inline-small-width} + #{$inputs-checkbox-label-inline-margin-right} / 2) !default;
+$inputs-checkbox-label-container-inline-display: block !default;
+$inputs-checkbox-label-container-inline-padding: 0 !default;
+
+$inputs-checkbox-input-before-margin-top: -6px !default;
+
+$inputs-checkbox-inline-small-width: $inputs-inline-small-width !default;
+$inputs-checkbox-inline-medium-width: $inputs-inline-medium-width !default;
+$inputs-checkbox-inline-large-width: $inputs-inline-large-width !default;
+
+$inputs-checkbox-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-checkbox-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+$inputs-checkbox-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+$inputs-checkbox-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-checkbox-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-checkbox-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-checkbox-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-checkbox-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-checkbox-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-checkbox-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+$inputs-checkbox-display: $inputs-display !default;
+$inputs-checkbox-display-inline: $inputs-display-inline !default;
+$inputs-checkbox-box-sizing: $inputs-box-sizing !default;
+$inputs-checkbox-border-size: 1px !default;
+$inputs-checkbox-border: $inputs-checkbox-border-size solid $grey-color-6 !default;
+$inputs-checkbox-border-radius: 1px !default;
+
+$inputs-checkbox-height: 18px !default;
+$inputs-checkbox-width: 18px !default;
+$inputs-checkbox-padding: $inputs-padding !default;
+$inputs-checkbox-small-padding: $inputs-small-padding !default;
+$inputs-checkbox-small-height: $inputs-small-height !default;
+$inputs-checkbox-inline-margin-top: $inputs-inline-margin-top !default;
+$inputs-checkbox-inline-width: $inputs-inline-width !default;
+
+$inputs-checkbox-color: $inputs-color !default;
+
+$inputs-checkbox-focus-border: $inputs-focus-border !default;
+$inputs-checkbox-focus-shadow: $inputs-focus-shadow !default;
+
+$inputs-checkbox-disabled-color: $inputs-disabled-color !default;
+$inputs-checkbox-disabled-background: $inputs-disabled-background !default;
+$inputs-checkbox-disabled-border: 1px solid $inputs-disabled-background !default;
+$inputs-checkbox-disabled-cursor: default !default;
+
+$inputs-checkbox-disabled-checked-background: $inputs-disabled-background url('./assets/checkbox-tick-disabled.svg') no-repeat center !default;
+
+$inputs-checkbox-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-checkbox-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+$inputs-checkbox-group-table-margin-bottom: $inputs-group-table-margin-bottom !default;
+
+$inputs-checkbox-validation-container-min-height: $inputs-validation-container-min-height !default;
+$inputs-checkbox-validation-message-margin-top: $inputs-validation-message-margin-top !default;
+
+$inputs-checkbox-label-container-display: inline-flex !default;
+$inputs-checkbox-label-container-align-items: center !default;
+$inputs-checkbox-label-container-padding-vertical: 10px !default;
+$inputs-checkbox-outline: none !default;
+
+$inputs-checkbox-offset-top: 14px;
+$inputs-checkbox-offset-left: 10px;

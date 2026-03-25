@@ -1,0 +1,1 @@
+export { getModal } from './selectors'

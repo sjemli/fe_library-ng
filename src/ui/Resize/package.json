@@ -1,0 +1,30 @@
+{
+  "name": "@leveris/library-resize",
+  "version": "1.1.0",
+  "description": "Resize library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "prop-types": "^15.6.2",
+    "react": "^16.4.1",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-utils": "^1.0.0"
+  }
+}

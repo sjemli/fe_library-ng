@@ -1,0 +1,9 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: lib-document-type-select-form;
+
+.#{$base-name} {
+  &__select {
+    margin-top: $size-xl;
+  }
+}

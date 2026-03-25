@@ -1,0 +1,79 @@
+
+$blockName: "lib-stepper-sidebar-step";
+
+$stepper-sidebar-check-background: url(~@leveris/library-common/assets/icons/check-white.svg) !default;
+$stepper-sidebar-active-background-color: $primary-color !default;
+$stepper-sidebar-previous-color: $business-color-5 !default;
+$stepper-sidebar-inactive-background-color: #f8f8f8 !default;
+$stepper-sidebar-inactive-color: #9c9c9c !default;
+$stepper-sidebar-description-color: #9c9c9c !default;
+$stepper-sidebar-active-color: #ffffff !default;
+$stepper-sidebar-active-step-color: $primary-color !default;
+
+.#{$blockName} {
+  &__step {
+    counter-increment: step;
+    margin-bottom: 16px;
+
+    &::before {
+      content: counter(step);
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      margin-right: 10px;
+      margin-left: -30px;
+      color: $stepper-sidebar-active-color;
+      line-height: 24px;
+      text-align: center;
+      border-radius: 50%;
+      background-color: $stepper-sidebar-active-background-color;
+    }
+
+    &_next {
+      &::before {
+        color: $stepper-sidebar-inactive-color;
+        background-color: $stepper-sidebar-inactive-background-color;
+      }
+    }
+
+    &_active {
+      &::before {
+        font-weight: $font-weight-semibold;
+        color: $stepper-sidebar-active-color;
+      }
+    }
+
+    &_previous {
+      &::before {
+        content: "";
+        vertical-align: middle;
+        background-image: $stepper-sidebar-check-background;
+        background-position: center;
+        background-size: 18px;
+        background-repeat: no-repeat;
+        background-color: $stepper-sidebar-previous-color;
+      }
+    }
+  }
+
+  &__link {
+    font-weight: $font-weight-semibold;
+    color: $stepper-sidebar-inactive-color;
+
+    &_active {
+      color: $stepper-sidebar-active-step-color;
+
+      &:hover {
+        color: $stepper-sidebar-active-step-color;
+      }
+    }
+
+    &_previous {
+      color: $stepper-sidebar-previous-color;
+    }
+  }
+
+  &__description {
+    color: $stepper-sidebar-description-color;
+  }
+}

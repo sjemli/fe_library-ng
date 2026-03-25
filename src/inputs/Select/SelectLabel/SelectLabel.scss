@@ -1,0 +1,39 @@
+@import '~@leveris/library-common/styles/constants';
+@import '../constants';
+
+// Required / optional
+$inputs-select-requirement-font-size: $font-size-xs !default;
+$inputs-select-requirement-font-weight: $font-weight-bold !default;
+$inputs-select-requirement-color: $color-orange !default;
+$inputs-select-requirement-text-transform: uppercase !default;
+
+$base-name: 'lib-select-select-label';
+
+.#{$base-name} {
+  &__label-container {
+    display: block;
+    margin-bottom: $inputs-select-label-margin-bottom;
+    font-weight: $inputs-select-label-font-weight;
+    line-height: $inputs-select-label-line-height;
+    margin-right: $inputs-select-label-inline-margin-right;
+  }
+
+  &__requirement {
+    display: block;
+    font-size: $inputs-select-requirement-font-size;
+    font-weight: $inputs-select-requirement-font-weight;
+    color: $inputs-select-requirement-color;
+    line-height: 1;
+    text-transform: $inputs-select-requirement-text-transform;
+  }
+}
+
+.inputs_inline {
+  .#{$base-name}__label-container {
+    display: inline-block;
+    width: $inputs-select-inline-label-container-width;
+    text-align: $inputs-select-label-inline-text-align;
+    line-height: $inputs-label-inline-line-height;
+    vertical-align: middle;
+  }
+}

@@ -1,0 +1,89 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'pill';
+
+.#{$base-name} {
+  display: inline-block;
+  height: $size-m;
+  padding: 0 $size-s;
+  margin-right: $size-xs;
+  font-size: $font-size-2xs;
+  font-weight: $font-weight-bolder;
+  color: $text-color-inverse;
+  line-height: $size-m;
+  text-align: center;
+  text-transform: uppercase;
+  border-radius: $size-s;
+  background-color: $business-color-6;
+
+  &_size-s {
+    height: $size-m;
+    font-size: $font-size-2xs;
+    line-height: $size-m;
+    border-radius: $size-s;
+  }
+
+  &_size-m {
+    height: $size-l;
+    font-size: $font-size-s;
+    line-height: $size-l;
+    border-radius: $size-sm;
+  }
+
+  &_size-l {
+    height: $size-xl;
+    font-size: $font-size-xl;
+    line-height: $size-xl;
+    border-radius: $size-m;
+  }
+
+  &_color-success {
+    background-color: $success-color;
+  }
+
+  &_color-warning {
+    background-color: $warning-color;
+  }
+
+  &_color-alert {
+    background-color: $alert-color;
+  }
+
+  &_color-black {
+    background-color: $color-black;
+  }
+
+  &_color-purple {
+    background-color: $color-purple;
+  }
+
+  &_color-indigo {
+    background-color: $color-indigo;
+  }
+
+  &_color-lime {
+    background-color: $color-lime;
+  }
+
+  &_color-cyan {
+    background-color: $color-cyan;
+  }
+
+  &_color-grey {
+    background-color: $color-grey;
+  }
+
+  &_color-orange {
+    background-color: $color-orange;
+  }
+
+  &_color-disabled {
+    background-color: $grey-color-4;
+  }
+
+  &_ellipsis {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}

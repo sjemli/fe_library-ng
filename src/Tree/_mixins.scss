@@ -1,0 +1,52 @@
+@use '~@leveris/library-common/styles/constants' as comConstants;
+@use './constants';
+
+$tree-item-background-color-hover: rgba(0, 0, 0, 0.02) !default;
+$tree-item-background-color-active: rgba(0, 0, 0, 0.04) !default;
+$tree-item-background-color-focus: #fff !default;
+$tree-item-color-focus: #0377bb !default;
+$tree-item-box-shaddow-focus: 0 0 8px rgba(35, 151, 218, 0.3) !default;
+$tree-item-first-level-font-size: 18px !default;
+
+@mixin hover {
+  background-color: $tree-item-background-color-hover;
+}
+
+@mixin active {
+  background-color: $tree-item-background-color-active;
+}
+
+@mixin focus {
+  color: $tree-item-color-focus;
+  text-shadow: none;
+  box-shadow: $tree-item-box-shaddow-focus;
+  outline: none;
+  background-color: $tree-item-background-color-focus;
+}
+
+@mixin reset-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+@mixin first-level-item-styles {
+  font-size: comConstants.$font-size-m;
+  line-height: $tree-item-first-level-font-size;
+}
+
+@mixin item-styles {
+  font-size: comConstants.$font-size-s;
+  line-height: comConstants.$font-size-m;
+}
+
+@mixin tree-item {
+  display: flex;
+  align-items: center;
+  border-left: constants.$lib-tree-item-border-left;
+  background-position-x: 10px;
+  background-position-y: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  letter-spacing: 1px;
+}

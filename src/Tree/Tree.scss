@@ -1,0 +1,7 @@
+@use './mixins';
+
+$baseName: 'lib-tree';
+
+.#{$baseName} {
+  @include mixins.reset-list;
+}

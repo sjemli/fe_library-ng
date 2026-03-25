@@ -1,0 +1,96 @@
+@import "@leveris/library-common/styles/_constants.scss";
+@import "./constants";
+
+$inputs-multiupload-base-name: "lib-filemultiupload" !default;
+
+.#{$inputs-multiupload-base-name} {
+  &__group {
+    margin-bottom: $inputs-multiupload-group-margin-bottom;
+
+    &.input_s {
+      width: $inputs-multiupload-small-width;
+    }
+
+    &.input_m {
+      width: $inputs-multiupload-medium-width;
+    }
+
+    &.input_l {
+      width: $inputs-multiupload-large-width;
+    }
+
+    &.input_xl {
+      width: $inputs-multiupload-xlarge-width;
+    }
+
+    &.input_full {
+      width: $inputs-multiupload-full-width;
+    }
+  }
+
+  &__label-container {
+    display: $inputs-multiupload-label-container-display;
+    margin-bottom: $inputs-multiupload-label-container-margin-bottom;
+  }
+
+  &__label {
+    display: $inputs-multiupload-label-display;
+    font-family: $inputs-multiupload-label-font;
+    font-size: $inputs-multiupload-label-font-size;
+    font-weight: $inputs-multiupload-label-font-weight;
+    color: $inputs-multiupload-label-color;
+    line-height: $inputs-multiupload-label-line-height;
+    margin-bottom: $inputs-multiupload-label-margin-bottom;
+  }
+
+  &__upload {
+    display: $inputs-multiupload-upload-display;
+    margin-top: $inputs-multiupload-validation-container-margin-bottom;
+  }
+
+  &__validation-container {
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-multiupload-validation-container-display;
+    max-width: $inputs-multiupload-validation-container-max-width;
+    min-height: $inputs-multiupload-validation-container-min-height;
+    margin-top: $inputs-multiupload-validation-container-margin-top;
+    border-radius: $inputs-multiupload-validation-container-border-radius;
+    box-shadow: $inputs-multiupload-validation-container-box-shadow;
+    background-color: $inputs-multiupload-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-multiupload-validation-message-margin;
+    }
+  }
+
+  &__description {
+    margin-left: $inputs-multiupload-description-margin-left;
+  }
+}
+
+.inputs_small {
+  .#{$inputs-multiupload-base-name}__input {
+    height: $inputs-multiupload-small-height;
+    padding: $inputs-multiupload-small-padding;
+  }
+}
+
+.input_no-margin {
+  margin: 0;
+}
+
+// Required / optional
+$input-requirement-font-size: $font-size-xs !default;
+$input-requirement-font-weight: $font-weight-bold !default;
+$input-requirement-color: $color-orange !default;
+$input-requirement-text-transform: uppercase !default;
+
+
+.#{$inputs-multiupload-base-name}__requirement {
+  display: block;
+  font-size: $input-requirement-font-size;
+  font-weight: $input-requirement-font-weight;
+  color: $input-requirement-color;
+  line-height: 1;
+  text-transform: $input-requirement-text-transform;
+}

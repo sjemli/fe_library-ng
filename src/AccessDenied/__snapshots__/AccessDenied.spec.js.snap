@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccessDenied /> render() should be rendered 1`] = `
+<Connect(ErrorPage)
+  description={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="Additional privileges are needed in order to visit this page. Ask a superior."
+      description="No rights"
+      id="ldb.bo.library.accessDenied.description"
+    />
+  }
+  title={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="Unexpected error 403"
+      description="No rights"
+      id="ldb.bo.library.accessDenied.title"
+    />
+  }
+/>
+`;

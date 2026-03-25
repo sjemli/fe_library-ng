@@ -1,0 +1,1 @@
+# Formatted email library component

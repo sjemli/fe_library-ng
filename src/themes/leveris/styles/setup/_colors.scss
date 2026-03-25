@@ -1,0 +1,92 @@
+
+
+// Reset existing
+$light-color: #fff;
+
+$color-grey: $color-leveris-grayscale-6;
+$color-black: $color-leveris-black;
+$color-purple: $color-leveris-purple-6;
+$color-red: $color-leveris-red-6;
+$color-orange: $color-leveris-orange-6;
+$color-lime: $color-leveris-yellow-6;
+$color-green: $color-leveris-green-6;
+$color-cyan: $color-leveris-teal-6;
+$color-indigo: $color-leveris-sea-6;
+$color-onyx: $color-leveris-onyx;
+
+$color-grey-hover: $color-leveris-grayscale-5;
+$color-black-hover: $color-grey-hover; // $color-leveris-grayscale-8
+$color-purple-hover: $color-leveris-purple-5;
+$color-red-hover: $color-leveris-red-5;
+$color-orange-hover: $color-leveris-orange-5;
+$color-lime-hover: $color-leveris-yellow-5;
+$color-green-hover: $color-leveris-green-5;
+$color-cyan-hover: $color-leveris-teal-5;
+$color-indigo-hover: $color-leveris-sea-5;
+
+$color-grey-box: $color-leveris-grayscale-1;
+$color-black-box: $color-grey-box;
+$color-purple-box: $color-leveris-purple-1;
+$color-red-box: $color-leveris-red-1;
+$color-orange-box: $color-leveris-orange-1;
+$color-lime-box: $color-leveris-yellow-1;
+$color-green-box: $color-leveris-green-1;
+$color-cyan-box: $color-leveris-teal-1;
+$color-indigo-box: $color-leveris-sea-1;
+
+$grey-color-1: $color-black;
+$grey-color-2: $color-black;
+$grey-color-3: $color-black;
+$grey-color-4: $color-grey;
+$grey-color-5: $color-leveris-grayscale-3; // separators (table)
+$grey-color-6: $grey-color-5;
+$grey-color-7: $color-leveris-grayscale-2;
+$grey-color-8: $grey-color-7;
+$grey-color-9: $color-black; // deprecated
+$grey-color-10: $grey-color-5;
+$grey-color-11: $color-grey-box;
+
+$color-dark-disable-button: $color-leveris-grayscale-4;
+$color-dark-secondary-color: $color-leveris-maya-3;
+$color-secondary-focus-color-border: $color-leveris-maya-5;
+$color-secondary-dark-focus-color: $color-leveris-maya-2;
+$color-button-alert-link-dark-color: $color-leveris-red-3;
+$color-button-alert-link-dark-focus-color: $color-leveris-red-2;
+$color-leader-label: $color-leveris-grayscale-7;
+$color-tabs-active-badge-background: $color-leveris-grayscale-6;
+
+$business-color-2: $color-onyx; // deprecated
+$business-color-3: $color-leveris-maya-6;
+$business-color-4: $business-color-3;
+$business-color-5: $color-leveris-maya-5; // primary button:hover
+$business-color-6: $color-cyan;
+
+$background-color: $color-grey-box;
+$background-color-2: $light-color;
+$success-color: $color-green;
+$warning-color: $color-orange;
+$danger-color: $color-red;
+$info-color: $color-leveris-grayscale-4;
+$primary-color: $color-leveris-maya-6;
+$alert-color: $color-red;
+$alert-color-2: $color-red-hover;
+$link-color: $primary-color;
+$shadow-color: rgba(0,0,0,0.16);
+$shadow-color-dark: rgba(0,0,0,0.22);
+$shadow-color-focus: rgba(43,135,215,0.5);
+$shadow-color-alert: rgba(229,13,80,0.50);
+
+$text-color-success: $success-color;
+$text-color-warning: $warning-color;
+$text-color-danger: $danger-color;
+$text-color-info: $grey-color-1;
+$text-color-primary: $primary-color;
+$text-color-alert: $alert-color;
+$text-color-default: $grey-color-1;
+$text-color-inverse: $light-color;
+$text-color-secondary: $grey-color-2;
+$text-color-disabled: $grey-color-10;
+
+// Temporary color fixes
+$project-background-color: $color-leveris-maya-6; // public layout bg overlay color
+

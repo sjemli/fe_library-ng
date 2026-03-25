@@ -1,0 +1,64 @@
+@use '~@leveris/library-common/styles/constants' as comConstants;
+@use './constants';
+
+$baseName: 'lib-navigation-sidebar-dropdown-menu';
+
+.#{$baseName} {
+  &__link {
+    font-family: comConstants.$font-family-heading;
+    padding: constants.$navigation-sidebar-dropdown-menu-link-padding;
+    color: constants.$navigation-sidebar-dropdown-menu-link-color;
+    background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color;
+    font-weight: constants.$navigation-sidebar-user-menu-additional-content-font-weight;
+    text-transform: initial;
+
+    &_active {
+      background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color-active;
+      color: constants.$navigation-sidebar-dropdown-menu-link-color-active;
+    }
+  }
+
+  &__item {
+    &:first-child {
+      border-radius: 0;
+    }
+
+    &:after {
+      content: none;
+    }
+
+    &:hover {
+      background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color-hover;
+    }
+
+    &:focus-within {
+      box-shadow: constants.$navigation-sidebar-dropdown-menu-link-box-shaddow-focus;
+      background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color-focus;
+      color: constants.$navigation-sidebar-dropdown-menu-link-color-focus;
+      text-shadow: none;
+      z-index: constants.$navigation-sidebar-user-menu-item-z-index;
+    }
+
+    & .#{$baseName}__link {
+      &:hover {
+        background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color-hover;
+        color: constants.$navigation-sidebar-dropdown-menu-link-color-hover;
+      }
+
+      &:active {
+        color: constants.$navigation-sidebar-dropdown-menu-link-color-active;
+      }
+
+      &:focus {
+        text-shadow: none;
+      }
+
+      &_active {
+        &:hover {
+          background-color: constants.$navigation-sidebar-dropdown-menu-link-background-color-active;
+          color: constants.$navigation-sidebar-dropdown-menu-link-color-active;
+        }
+      }
+    }
+  }
+}

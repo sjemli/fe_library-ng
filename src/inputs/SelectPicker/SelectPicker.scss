@@ -1,0 +1,14 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'lib-select-picker';
+
+.#{$block-name} {
+  &__radio {
+    height: auto;
+  }
+
+  &__radio-label-container {
+    padding-left: $size-m;
+    word-break: break-word;
+  }
+}

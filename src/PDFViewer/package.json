@@ -1,0 +1,41 @@
+{
+  "name": "@leveris/library-pdf-viewer",
+  "version": "1.1.0",
+  "description": "PDF viewer component",
+  "main": "index.js",
+  "repository": "ssh://git@git.finfactory.com/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENSED",
+  "root": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test APP_CONTEXT=BO jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "dependencies": {
+    "@leveris/library-formatted-message": "^1.2.1",
+    "@leveris/library-load-status": "^1.5.0",
+    "@leveris/library-ui-empty-list": "^1.2.1",
+    "@leveris/library-utils": "^1.23.0",
+    "react-pdf": "^4.0.5"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.12.0",
+    "@leveris/jest-config": "^3.6.0",
+    "@leveris/library-dll": "^2.7.0",
+    "@leveris/library-download": "^2.1.0",
+    "@leveris/platform-api": "^1.13.0",
+    "@leveris/stylelint-config": "^1.3.0"
+  }
+}

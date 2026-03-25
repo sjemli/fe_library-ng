@@ -1,0 +1,188 @@
+@import './constants';
+
+.#{$inputs-select-base-name} {
+  &__group {
+    margin-bottom: $inputs-select-group-margin-bottom;
+
+    .inputs_inline &.input_full{
+      display: flex;
+    }
+
+    &.input_table {
+      margin-bottom: $inputs-select-group-table-margin-bottom;
+
+      .#{$inputs-select-base-name}__input {
+        height: $inputs-select-small-height;
+        padding: $size-xs $size-xl $size-xs $size-s;
+        width: $size-2-s;
+      }
+
+      &.input_s {
+        .#{$inputs-select-base-name}__input {
+          width: $inputs-select-small-width;
+        }
+      }
+      &.input_m {
+        .#{$inputs-select-base-name}__input {
+          width: $inputs-select-medium-width;
+        }
+      }
+
+      &.input_l {
+        .#{$inputs-select-base-name}__input {
+          width: $inputs-select-large-width;
+        }
+      }
+
+      &.input_full {
+        .#{$inputs-select-base-name}__input {
+          flex: 1;
+        }
+      }
+    }
+  }
+
+  &__label {
+    display: inline-block;
+    font-weight: $inputs-select-label-font-weight;
+    line-height: $inputs-select-label-line-height;
+  }
+
+  &__secondary-label {
+    display: block;
+    margin-bottom: $inputs-select-label-margin-bottom;
+    font-weight: $font-weight-normal;
+  }
+
+  &__input {
+    &:active,
+    &:focus {
+      box-sizing: border-box;
+      border: $inputs-select-input-focus-border;
+      box-shadow: $inputs-select-input-focus-box-shadow;
+    }
+
+    &:disabled {
+      border: $inputs-select-input-disabled-border;
+      background: $inputs-select-input-disabled-background;
+      background-color: $inputs-select-input-disabled-background-color;
+      background-position: $inputs-select-input-disabled-background-position;
+    }
+  }
+
+  &__validation-container {
+    min-height: $inputs-select-validation-container-min-height;
+
+    &-message {
+      margin-top: $inputs-select-validation-message-margin-top;
+    }
+  }
+}
+
+.has-error {
+  .#{$inputs-select-base-name}__input {
+    border: $inputs-select-has-error-border;
+    box-shadow: $inputs-select-has-error-shadow;
+
+    &:focus {
+      border: $inputs-select-input-focus-border;
+      box-shadow: $inputs-select-input-focus-box-shadow;
+    }
+  }
+}
+
+.inputs_small {
+  .#{$inputs-select-base-name}__input {
+    height: $inputs-select-small-height;
+    margin-top: $size-xs;
+  }
+}
+
+.input_s {
+  .#{$inputs-select-base-name}__input {
+    width: $inputs-select-small-width;
+  }
+}
+
+.input_m {
+  .#{$inputs-select-base-name}__input {
+    width: $inputs-select-medium-width;
+  }
+}
+
+.input_l {
+  .#{$inputs-select-base-name}__input {
+    width: $inputs-select-large-width;
+  }
+}
+
+.input_full {
+  .#{$inputs-select-base-name}__input {
+    width: $inputs-select-full-width;
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-select-base-name} {
+    &__group {
+      margin-bottom: $inputs-select-group-inline-margin-bottom;
+
+      &.input_table {
+        margin-bottom: $inputs-select-group-table-margin-bottom;
+      }
+    }
+
+    &__label {
+      display: $inputs-select-label-display-inline;
+      text-align: $inputs-select-label-inline-text-align;
+      line-height: $inputs-label-inline-line-height;
+    }
+
+    &__input {
+      display: $inputs-select-input-display-inline;
+      margin-top: 0;
+    }
+  }
+
+  .#{$inputs-select-base-name}__validation-container {
+    position: $inputs-select-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-select-inline-validation-container-display;
+    max-width: $inputs-select-inline-validation-container-max-width;
+    min-height: $inputs-select-inline-validation-container-min-height;
+    margin-top: $inputs-select-inline-validation-container-margin-top;
+    margin-left: $inputs-select-inline-validation-container-margin-left;
+    border-radius: $inputs-select-inline-validation-container-border-radius;
+    box-shadow: $inputs-select-inline-validation-container-box-shadow;
+    background-color: $inputs-select-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-select-inline-validation-message-margin;
+    }
+  }
+}
+
+
+.inputs_table {
+  .#{$inputs-select-base-name}__group {
+    margin-bottom: $inputs-select-group-table-margin-bottom;
+  }
+}
+
+.input_table {
+  .#{$inputs-select-base-name}__validation-container {
+    position: $inputs-select-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-select-inline-validation-container-display;
+    max-width: $inputs-select-inline-validation-container-max-width;
+    min-height: $inputs-select-inline-validation-container-min-height;
+    margin-left: $inputs-select-inline-validation-container-margin-left;
+    border-radius: $inputs-select-inline-validation-container-border-radius;
+    box-shadow: $inputs-select-inline-validation-container-box-shadow;
+    background-color: $inputs-select-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-select-inline-validation-message-margin;
+    }
+  }
+}

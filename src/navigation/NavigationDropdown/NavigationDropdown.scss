@@ -1,0 +1,206 @@
+@import "~@leveris/library-common/styles/mixins/_mixins.scss";
+@import "~@leveris/library-navigation/_constants.scss";
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$navigation-dropdown-base-name: "navigation-dropdown";
+
+
+$navigation-dropdown-color: $light-color !default;
+$navigation-dropdown-caret-size: $navigation-dropdown-menu-caret-size !default;
+$navigation-dropdown-padding-vertical: $size-sm !default;
+$navigation-dropdown-padding-horizontal: $size-m !default;
+$navigation-dropdown-padding-vertical-additional-content: $size-xs !default;
+
+$navigation-dropdown-display: inline-block !default;
+$navigation-dropdown-relative: relative !default;
+$navigation-dropdown-outline: none !default;
+
+$navigation-dropdown-caret-position: relative !default;
+$navigation-dropdown-caret-cursor: pointer !default;
+
+$navigation-dropdown-caret-before-content: '' !default;
+$navigation-dropdown-caret-before-position: absolute !default;
+$navigation-dropdown-caret-before-top: 25% !default;
+$navigation-dropdown-caret-before-left: calc(#{$navigation-dropdown-caret-size} * 2) !default;
+$navigation-dropdown-caret-before-border-top: $navigation-dropdown-caret-size solid $navigation-dropdown-color !default;
+$navigation-dropdown-caret-before-border-left: $navigation-dropdown-caret-size solid transparent !default;
+$navigation-dropdown-caret-before-border-right: $navigation-dropdown-caret-size solid transparent !default;
+
+$navigation-dropdown-caret-open-before-border-top: none !default;
+$navigation-dropdown-caret-open-before-border-bottom: $navigation-dropdown-caret-size solid $navigation-dropdown-color !default;
+$navigation-dropdown-caret-width: 5px !default;
+$navigation-dropdown-caret-height: 12px !default;
+
+$navigation-dropdown-link-background: $business-color-2 !default;
+$navigation-dropdown-link-color: $light-color !default;
+$navigation-dropdown-link-display: flex !default;
+$navigation-dropdown-link-justify-content: center !default;
+$navigation-dropdown-link-align-items: center !default;
+$navigation-dropdown-link-box-sizing: border-box !default;
+$navigation-dropdown-link-padding: $navigation-dropdown-padding-vertical $navigation-dropdown-padding-horizontal !default;
+$navigation-dropdown-link-padding-right: calc(#{$navigation-dropdown-padding-horizontal} + #{$size-m}) !default;
+$navigation-dropdown-link-line-height: $size-l !default;
+$navigation-dropdown-link-font-family: $default-font-family !default;
+$navigation-dropdown-link-font-size: $font-size-s !default;
+$navigation-dropdown-link-font-weight: $font-weight-bold !default;
+$navigation-dropdown-link-text-align: right !default;
+$navigation-dropdown-link-hover-background: rgba(7,7,7,0.1) !default;
+$navigation-dropdown-link-hover-color: $navigation-dropdown-color !default;
+$navigation-dropdown-link-disabled-background: $grey-color-4 !default;
+$navigation-dropdown-link-disabled-color: $grey-color-7 !default;
+$navigation-dropdown-link-active-color: $navigation-dropdown-color !default;
+$navigation-dropdown-link-active-background: rgba(7,7,7,0.1) !default;
+$navigation-dropdown-link-focus-color: $navigation-dropdown-color !default;
+$navigation-dropdown-link-focus-box-shadow: none !default;
+
+$navigation-dropdown-title-text-transform: uppercase !default;
+
+$navigation-dropdown-additional-content-line-height: $size-m;
+$navigation-dropdown-additional-content-font-weight: $font-weight-normal;
+
+$navigation-dropdown-menu-display: none !default;
+$navigation-dropdown-menu-z-index: ldb-map-get($z-index, dropdown) !default;
+$navigation-dropdown-menu-position: absolute !default;
+$navigation-dropdown-menu-min-width: 100% !default;
+$navigation-dropdown-menu-padding: 0 !default;
+$navigation-dropdown-menu-margin: 0 !default;
+$navigation-dropdown-menu-list-style: none !default;
+$navigation-dropdown-menu-border-radius: $inputs-border-radius !default;
+$navigation-dropdown-menu-background-color: $light-color !default;
+$navigation-dropdown-menu-box-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+
+$navigation-dropdown-open-display: block !default;
+
+$navigation-dropdown-arrow-mask-image: none !default;
+$navigation-dropdown-arrow-width: 0 !default;
+$navigation-dropdown-arrow-height: 0 !default;
+$navigation-dropdown-arrow-background-color: inherit !default;
+$navigation-dropdown-arrow-hover-margin-top: none !default;
+$navigation-dropdown-link-focus-text-shadow: none !default;
+
+// Dropdown styles
+.#{$navigation-dropdown-base-name} {
+  display: $navigation-dropdown-display;
+  position: $navigation-dropdown-relative;
+  outline: $navigation-dropdown-outline;
+
+  &__caret {
+    position: $navigation-dropdown-caret-position;
+    cursor: $navigation-dropdown-caret-cursor;
+    width: $navigation-dropdown-caret-width;
+    height: $navigation-dropdown-caret-height;
+
+    &:before {
+      @include icon-dropdown-arrow($navigation-dropdown-arrow-background-color);
+      mask-image: $navigation-dropdown-arrow-mask-image;
+      width: $navigation-dropdown-arrow-width;
+      height: $navigation-dropdown-arrow-height;
+
+      content: $navigation-dropdown-caret-before-content;
+      position: $navigation-dropdown-caret-before-position;
+      top: $navigation-dropdown-caret-before-top;
+      left: $navigation-dropdown-caret-before-left;
+      border-top: $navigation-dropdown-caret-before-border-top;
+      border-left: $navigation-dropdown-caret-before-border-left;
+      border-right: $navigation-dropdown-caret-before-border-right;
+    }
+
+    &_open {
+      margin-top: $navigation-dropdown-arrow-hover-margin-top;
+
+      &:before {
+        border-top: $navigation-dropdown-caret-open-before-border-top;
+        border-bottom: $navigation-dropdown-caret-open-before-border-bottom;
+      }
+    }
+  }
+
+  &__link {
+    background-color: $navigation-dropdown-link-background;
+    color: $navigation-dropdown-link-color;
+    display: $navigation-dropdown-link-display;
+    justify-content: $navigation-dropdown-link-justify-content;
+    align-items: $navigation-dropdown-link-align-items;
+    box-sizing: $navigation-dropdown-link-box-sizing;
+    padding: $navigation-dropdown-link-padding;
+    padding-right: $navigation-dropdown-link-padding-right;
+    line-height: $navigation-dropdown-link-line-height;
+    font-family: $navigation-dropdown-link-font-family;
+    font-size: $navigation-dropdown-link-font-size;
+    font-weight: $navigation-dropdown-link-font-weight;
+    text-align: $navigation-dropdown-link-text-align;
+
+    &_additional-content {
+      padding: $navigation-dropdown-padding-vertical-additional-content $navigation-dropdown-padding-horizontal;
+      padding-right: $navigation-dropdown-link-padding-right;
+    }
+
+    &:hover {
+      background-color: $navigation-dropdown-link-hover-background;
+      color: $navigation-dropdown-link-hover-color;
+
+      .#{$navigation-dropdown-base-name}__caret {
+          margin-top: $navigation-dropdown-arrow-hover-margin-top;
+      }
+    }
+
+    &:disabled {
+      background-color: $navigation-dropdown-link-disabled-background;
+      color: $navigation-dropdown-link-disabled-color;
+    }
+
+    &:active {
+      color: $navigation-dropdown-link-active-color;
+      background-color: $navigation-dropdown-link-active-background;
+    }
+
+    &:focus {
+      color: $navigation-dropdown-link-focus-color;
+      box-shadow: $navigation-dropdown-link-focus-box-shadow;
+      text-shadow: $navigation-dropdown-link-focus-text-shadow;
+    }
+  }
+
+  &__title {
+    text-transform: $navigation-dropdown-title-text-transform;
+  }
+
+  &__content {
+    flex: 1;
+  }
+
+  &__additional-content {
+    line-height: $navigation-dropdown-additional-content-line-height;
+    font-weight: $navigation-dropdown-additional-content-font-weight;
+  }
+
+  &__menu {
+    display: $navigation-dropdown-menu-display;
+    z-index: $navigation-dropdown-menu-z-index;
+    position: $navigation-dropdown-menu-position;
+    margin: $navigation-dropdown-menu-margin;
+    border-radius: $navigation-dropdown-menu-border-radius;
+    background-color: $navigation-dropdown-menu-background-color;
+    box-shadow: $navigation-dropdown-menu-box-shadow;
+    min-width: $navigation-dropdown-menu-min-width;
+    padding: $navigation-dropdown-menu-padding;
+    list-style: $navigation-dropdown-menu-list-style;
+
+    &_open {
+      display: $navigation-dropdown-open-display;
+    }
+
+    .#{$navigation-dropdown-base-name}_right & {
+      right: 0;
+    }
+
+    .#{$navigation-dropdown-base-name}_left & {
+      left: 0;
+    }
+  }
+  &_hidden-xs {
+    @include screen-max(xsmall) {
+      display: none;
+    }
+  }
+}

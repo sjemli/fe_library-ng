@@ -1,0 +1,23 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: modal-footer-buttons;
+
+$modal-footer-buttons-width: 100% !default;
+$modal-footer-buttons-padding-top: $size-2xl !default;
+$modal-footer-buttons-padding-bottom: $size-2xl !default;
+$modal-footer-buttons-before-left: 120px !default;
+$modal-footer-buttons-before-right: 120px !default;
+$modal-footer-buttons-text-align: center !default;
+$modal-footer-buttons-buttons-margin-top: $size-2xl !default;
+$modal-footer-buttons-buttons-border-top: 1px dashed $grey-color-5 !default;
+
+.#{$base-name} {
+  width: $modal-footer-buttons-width;
+  padding-top: $modal-footer-buttons-padding-top;
+  padding-bottom: $modal-footer-buttons-padding-bottom;
+  text-align: $modal-footer-buttons-text-align;
+
+  .inputs__button {
+    margin-top: $modal-footer-buttons-buttons-margin-top;
+  }
+}

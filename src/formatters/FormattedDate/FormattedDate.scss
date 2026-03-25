@@ -1,0 +1,17 @@
+@import "~@leveris/library-formatted-text/_mixins.scss";
+
+$block-name: "lib-formatted-date";
+
+.#{$block-name} {
+  &_m {
+    @include formatted-text-m();
+  }
+
+  &_xl {
+    @include formatted-text-xl();
+  }
+
+  &_xxl {
+    @include formatted-text-xxl();
+  }
+}

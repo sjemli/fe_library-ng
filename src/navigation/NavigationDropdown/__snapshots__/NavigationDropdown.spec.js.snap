@@ -1,0 +1,159 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<NavigationDropdown /> render() Dropdown with only required props - closed 1`] = `
+<div
+  className="navigation-dropdown"
+  onBlur={[Function]}
+  tabIndex="1"
+>
+  <a
+    className="navigation-dropdown__link"
+    href="#"
+    onClick={[Function]}
+  >
+    <div
+      className="navigation-dropdown__content"
+    >
+      <div
+        className="navigation-dropdown__title"
+      />
+    </div>
+    <div
+      className="navigation-dropdown__caret"
+    />
+  </a>
+  <ul
+    className="navigation-dropdown__menu"
+  />
+</div>
+`;
+
+exports[`<NavigationDropdown /> render() Dropdown with only required props - open 1`] = `
+<div
+  className="navigation-dropdown"
+  onBlur={[Function]}
+  tabIndex="1"
+>
+  <a
+    className="navigation-dropdown__link"
+    href="#"
+    onClick={[Function]}
+  >
+    <div
+      className="navigation-dropdown__content"
+    >
+      <div
+        className="navigation-dropdown__title"
+      />
+    </div>
+    <div
+      className="navigation-dropdown__caret navigation-dropdown__caret_open"
+    />
+  </a>
+  <ul
+    className="navigation-dropdown__menu navigation-dropdown__menu_open"
+  />
+</div>
+`;
+
+exports[`<NavigationDropdown /> render() Dropdown with props - closed 1`] = `
+<div
+  className="navigation-dropdown navigation-dropdown_left navigation-dropdown_hidden-xs"
+  onBlur={[Function]}
+  tabIndex="1"
+>
+  <a
+    className="navigation-dropdown__link"
+    href="#"
+    onClick={[Function]}
+  >
+    <div
+      className="navigation-dropdown__content"
+    >
+      <div
+        className="navigation-dropdown__title"
+      />
+    </div>
+    <div
+      className="navigation-dropdown__caret"
+    />
+  </a>
+  <ul
+    className="navigation-dropdown__menu test-class-name"
+  >
+    <NavigationMenuItem
+      active={false}
+      className="navigation-dropdown__item navigation-dropdown__item_home"
+      disabled={false}
+      hasResponsiveDropdownStyles={false}
+      hasSubItems={false}
+      href="/operator"
+      key="navigation-menu-item-home"
+      onClick={[Function]}
+      separator={false}
+    />
+    <NavigationMenuItem
+      active={false}
+      className="navigation-dropdown__item navigation-dropdown__item_loans"
+      disabled={false}
+      hasResponsiveDropdownStyles={false}
+      hasSubItems={false}
+      href="/operator/loans"
+      key="navigation-menu-item-loans"
+      onClick={[Function]}
+      separator={false}
+    />
+  </ul>
+</div>
+`;
+
+exports[`<NavigationDropdown /> render() Dropdown with props - open 1`] = `
+<div
+  className="navigation-dropdown navigation-dropdown_left navigation-dropdown_hidden-xs"
+  onBlur={[Function]}
+  tabIndex="1"
+>
+  <a
+    className="navigation-dropdown__link"
+    href="#"
+    onClick={[Function]}
+  >
+    <div
+      className="navigation-dropdown__content"
+    >
+      <div
+        className="navigation-dropdown__title"
+      />
+    </div>
+    <div
+      className="navigation-dropdown__caret navigation-dropdown__caret_open"
+    />
+  </a>
+  <ul
+    className="navigation-dropdown__menu navigation-dropdown__menu_open test-class-name"
+  >
+    <NavigationMenuItem
+      active={false}
+      className="navigation-dropdown__item navigation-dropdown__item_home"
+      disabled={false}
+      hasResponsiveDropdownStyles={false}
+      hasSubItems={false}
+      href="/operator"
+      key="navigation-menu-item-home"
+      onClick={[Function]}
+      separator={false}
+    />
+    <NavigationMenuItem
+      active={false}
+      className="navigation-dropdown__item navigation-dropdown__item_loans"
+      disabled={false}
+      hasResponsiveDropdownStyles={false}
+      hasSubItems={false}
+      href="/operator/loans"
+      key="navigation-menu-item-loans"
+      onClick={[Function]}
+      separator={false}
+    />
+  </ul>
+</div>
+`;

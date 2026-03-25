@@ -1,0 +1,17 @@
+@import "./mixins";
+
+$block-name: "lib-formatted-text";
+
+.#{$block-name} {
+  &_m {
+    @include formatted-text-m();
+  }
+
+  &_xl {
+    @include formatted-text-xl();
+  }
+
+  &_xxl {
+    @include formatted-text-xxl();
+  }
+}

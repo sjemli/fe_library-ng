@@ -1,0 +1,12 @@
+@import './constants';
+
+.lib-grid-graph-line-corner {
+  &_gray {
+    fill: $lib-grid-graph-line-background-gray;
+  }
+
+  &_blue {
+    fill: $lib-grid-graph-line-background-blue;
+  }
+}
+

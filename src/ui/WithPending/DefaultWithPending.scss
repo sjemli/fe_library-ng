@@ -1,0 +1,18 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'lib-with-pending-default';
+
+.#{$base-name} {
+  position: relative;
+
+  &__content {
+    opacity: 0.2;
+  }
+
+  &__pending {
+    position: absolute;
+    width: 100%;
+    margin: 0 auto;
+    z-index: z-index(tooltip);
+  }
+}

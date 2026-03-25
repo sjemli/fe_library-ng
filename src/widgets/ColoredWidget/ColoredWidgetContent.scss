@@ -1,0 +1,36 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-widget/constants';
+
+$block-name: 'lib-colored-widget-content';
+
+$lib-colored-widget-content-display: flex !default;
+$lib-colored-widget-content-flex-direction: column !default;
+$lib-colored-widget-content-height: 100% !default;
+
+$lib-colored-widget-content-top-container-box-sizing: border-box !default;
+$lib-colored-widget-content-top-container-height: 140px !default;
+
+$lib-colored-widget-content-bottom-container-flex: 1 !default;
+
+.#{$block-name} {
+  display: $lib-colored-widget-content-display;
+  flex-direction: $lib-colored-widget-content-flex-direction;
+  height: $lib-colored-widget-content-height;
+
+  &__top-container {
+    box-sizing: $lib-colored-widget-content-top-container-box-sizing;
+    height: $lib-colored-widget-content-top-container-height;
+    padding-top: $widget-content-padding-top;
+    padding-right: $widget-content-padding-right;
+    padding-bottom: $widget-content-padding-bottom;
+    padding-left: $widget-content-padding-left;
+  }
+
+  &__bottom-container {
+    flex: $lib-colored-widget-content-bottom-container-flex;
+    padding-top: $widget-content-padding-top;
+    padding-right: $widget-content-padding-right;
+    padding-left: $widget-content-padding-left;
+    background-color: $widget-background-color;
+  }
+}

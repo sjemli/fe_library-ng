@@ -1,0 +1,98 @@
+@import '~@leveris/library-common/styles/constants';
+@import '../constants';
+
+$select-select-input-display-inline: inline-block !default;
+$select-select-input-color: $inputs-color !default;
+$select-select-input-padding: 10px $size-xl 10px $size-s !default;
+$select-select-input-border: $inputs-border !default;
+$select-select-input-border-radius: $inputs-border-radius !default;
+$select-select-input-background-color: $background-color-2 !default;
+$select-select-input-background: url(~@leveris/library-common/assets/icons/dropdown-arrow-down-blue.svg) no-repeat !default;
+$select-select-input-inline-width: $inputs-inline-width !default;
+$inputs-select-input-disabled-color: $grey-color-5 !default;
+
+.lib-select-select-input {
+  display: inline-block;
+  vertical-align: middle;
+
+  .input_full & {
+    display: block;
+  }
+
+  .inputs_inline .input_full & {
+    flex: 1;
+  }
+
+  &__selection {
+    position: relative;
+    display: $select-select-input-display-inline;
+    padding: $select-select-input-padding;
+    font-size: $font-size-m;
+    font-weight: $font-weight-normal;
+    color: $select-select-input-color;
+    text-align: left;
+    text-decoration: none;
+    border: $select-select-input-border;
+    border-radius: $select-select-input-border-radius;
+    width: $inputs-medium-width;
+    min-width: auto;
+
+    &:hover, &:active, &:focus {
+      border: $inputs-select-input-focus-border;
+      box-shadow: $inputs-select-input-focus-box-shadow;
+      color: $select-select-input-color;
+
+      &:disabled {
+        border: none;
+        box-shadow: none;
+        color: $inputs-select-input-disabled-color;
+      }
+    }
+
+    &_open {
+      border: $inputs-select-input-focus-border;
+      box-shadow: $inputs-select-input-focus-box-shadow;
+
+      .has-error & {
+        border: $inputs-select-input-focus-border;
+        box-shadow: $inputs-select-input-focus-box-shadow;
+      }
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: $size-m;
+      display: block;
+      width: 8px;
+      height: 6px;
+      background: $select-select-input-background;
+      background-color: $select-select-input-background-color;
+      transform: translate(0%, -50%) rotate(0deg);
+    }
+
+    &_disabled {
+      &::after {
+        background: $inputs-select-input-disabled-background;
+        background-color: $inputs-select-input-disabled-background-color;
+      }
+    }
+  }
+
+  &__selected {
+    overflow: hidden;
+    text-transform: none;
+    height: $size-m;
+    white-space: nowrap;
+
+    &_null-option {
+      font-style: $inputs-placeholder-font-style;
+      padding-right: 3px; // fix for cutting off italic text
+    }
+
+    &_capitalize:first-letter {
+      text-transform: capitalize;
+    }
+  }
+}

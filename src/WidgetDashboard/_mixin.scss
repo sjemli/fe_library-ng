@@ -1,0 +1,13 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/helpers';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import './constants';
+
+@mixin widget-dashboard() {
+  @extend %flex-container;
+
+  margin-top: -($container-grid-row-gap / 2);
+  margin-right: -($container-grid-column-gap / 2);
+  margin-bottom: -($container-grid-row-gap / 2);
+  margin-left: -($container-grid-column-gap / 2);
+}

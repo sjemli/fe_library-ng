@@ -1,0 +1,1 @@
+# Footer buttons library component

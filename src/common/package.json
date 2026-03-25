@@ -1,0 +1,30 @@
+{
+  "name": "@leveris/library-common",
+  "version": "2.23.0",
+  "description": "Common staff from library",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/library-dll": "^4.0.0"
+  },
+  "dependencies": {
+    "compass-mixins": "^0.12.10",
+    "typeface-roboto-multilang": "^1.0.0"
+  }
+}

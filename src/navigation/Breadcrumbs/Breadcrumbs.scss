@@ -1,0 +1,64 @@
+@import '~@leveris/library-common/styles/constants';
+
+$navigationBreadcrumbs: "navigation-breadcrumbs";
+
+$navigation-breadcrumbs-font-size: $font-size-s !default;
+$navigation-breadcrumbs-text-transform: uppercase !default;
+$navigation-breadcrumbs-font-weight: inherit !default;
+$navigation-breadcrumbs-line-height: 24px !default;
+$navigation-breadcrumbs-line-padding: 0 !default;
+$navigation-breadcrumbs-line-margin: 0 !default;
+
+$navigation-breadcrumbs-item-color: $link-color !default;
+$navigation-breadcrumbs-item-color-focus: $business-color-5 !default;
+$navigation-breadcrumbs-item-color-hover: $business-color-5 !default;
+$navigation-breadcrumbs-item-color-active: $business-color-5 !default;
+
+$navigation-breadcrumbs-after-content: '' !default;
+$navigation-breadcrumbs-after-padding: 0 $size-m !default;
+$navigation-breadcrumbs-after-background: url(~@leveris/library-common/assets/icons/breadcrumbs-arrow-right.svg) no-repeat !default;
+$navigation-breadcrumbs-after-color: inherit !default;
+
+.#{$navigationBreadcrumbs} {
+  padding: $navigation-breadcrumbs-line-padding;
+  margin: $navigation-breadcrumbs-line-margin;
+  font-size: $navigation-breadcrumbs-font-size;
+  font-weight: $navigation-breadcrumbs-font-weight;
+  line-height: $navigation-breadcrumbs-line-height;
+  text-transform: $navigation-breadcrumbs-text-transform;
+  list-style: none;
+
+  &__item {
+    display: inline-block;
+
+    a {
+      color: $navigation-breadcrumbs-item-color;
+      line-height: $navigation-breadcrumbs-line-height;
+
+
+      &:focus {
+        color: $navigation-breadcrumbs-item-color-focus;
+      }
+
+      &:hover {
+        color: $navigation-breadcrumbs-item-color-hover;
+      }
+
+      &:active {
+        color: $navigation-breadcrumbs-item-color-active;
+      }
+    }
+
+    &::after {
+      content: $navigation-breadcrumbs-after-content;
+      display: inline-block;
+      width: 9px;
+      height: 15px;
+      padding: $navigation-breadcrumbs-after-padding;
+      margin: -3px 0;
+      color: $navigation-breadcrumbs-after-color;
+      background: $navigation-breadcrumbs-after-background;
+      background-position: center center;
+    }
+  }
+}

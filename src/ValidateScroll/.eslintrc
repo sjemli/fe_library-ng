@@ -1,0 +1,4 @@
+{
+  "parser": "babel-eslint",
+  "extends": ["@leveris/eslint-config-apollo"]
+}

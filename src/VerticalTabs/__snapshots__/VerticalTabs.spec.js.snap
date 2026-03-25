@@ -1,0 +1,178 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<VerticalTabs /> Function testing setActiveTab should be called setActiveTab 1`] = `
+<div
+  className="vertical-tabs"
+>
+  <div
+    className="vertical-tabs__container_tabs"
+  >
+    VerticalTabs
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-0"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+  </div>
+  <div
+    className="vertical-tabs__container_children"
+  />
+</div>
+`;
+
+exports[`<VerticalTabs /> render() should render active tab 1`] = `
+<div
+  className="vertical-tabs"
+>
+  <div
+    className="vertical-tabs__container_tabs"
+  >
+    VerticalTabs
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-0"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab2 vertical-tabs__tab_level-0"
+      key="tab2"
+      onClick={[Function]}
+    >
+      tab2
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-1"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab2 vertical-tabs__tab_level-1"
+      key="tab2"
+      onClick={[Function]}
+    >
+      tab2
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-2"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-2 vertical-tabs__tab_active"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-1 vertical-tabs__tab_active"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-0 vertical-tabs__tab_active"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+  </div>
+  <div
+    className="vertical-tabs__container_children"
+  />
+</div>
+`;
+
+exports[`<VerticalTabs /> render() should render component with required props 1`] = `
+<div
+  className="vertical-tabs"
+>
+  <div
+    className="vertical-tabs__container_tabs"
+  />
+  <div
+    className="vertical-tabs__container_children"
+  />
+</div>
+`;
+
+exports[`<VerticalTabs /> render() should render with tabs 1`] = `
+<div
+  className="vertical-tabs"
+>
+  <div
+    className="vertical-tabs__container_tabs"
+  >
+    VerticalTabs
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-0"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab2 vertical-tabs__tab_level-0"
+      key="tab2"
+      onClick={[Function]}
+    >
+      tab2
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-1"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab2 vertical-tabs__tab_level-1"
+      key="tab2"
+      onClick={[Function]}
+    >
+      tab2
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab1 vertical-tabs__tab_level-2"
+      key="tab1"
+      onClick={[Function]}
+    >
+      tab1
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-2"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-1"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+    <div
+      className="vertical-tabs__tab vertical-tabs__tab_tab3 vertical-tabs__tab_level-0"
+      key="tab3"
+      onClick={[Function]}
+    >
+      tab3
+    </div>
+  </div>
+  <div
+    className="vertical-tabs__container_children"
+  />
+</div>
+`;

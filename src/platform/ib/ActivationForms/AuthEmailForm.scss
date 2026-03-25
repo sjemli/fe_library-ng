@@ -1,0 +1,7 @@
+$base_classname: 'ldb-auth-email-form';
+
+.#{$base_classname} {
+  &__footer {
+    text-align: center;
+  }
+}

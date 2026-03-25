@@ -1,0 +1,79 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<FormTable /> render() should render form table 1`] = `
+<GeneratedTable
+  canUseExtendedRow={[Function]}
+  columns={
+    Array [
+      Object {
+        "formatter": [Function],
+        "header": undefined,
+        "name": "amount",
+        "prop": Array [
+          "amount",
+          "amount",
+        ],
+        "type": "formField",
+        "typeFormatterParams": Array [
+          "amount",
+          [Function],
+          Object {
+            "modifiers": "input_table",
+          },
+        ],
+      },
+      Object {
+        "formatter": [Function],
+        "header": undefined,
+        "name": "currency",
+        "prop": Array [
+          "amount",
+          "currency",
+        ],
+        "type": "formField",
+        "typeFormatterParams": Array [
+          "currency",
+          [Function],
+          Object {
+            "modifiers": "input_table",
+          },
+        ],
+      },
+    ]
+  }
+  data={
+    Immutable.List [
+      Immutable.Map {
+        "id": "thisValueId",
+        "amount": Object {
+          "amount": 100,
+          "currency": "EUR",
+        },
+      },
+    ]
+  }
+  expandedRowComponent={[Function]}
+  expandedRowProps={Object {}}
+  extraRow={false}
+  initialValues={
+    Immutable.List [
+      Immutable.Map {
+        "id": "thisValueId",
+        "amount": Object {
+          "amount": 100,
+          "currency": "EUR",
+        },
+      },
+    ]
+  }
+  itemPropId="id"
+  messages={Object {}}
+  modifiers={Array []}
+  options={Object {}}
+  prefix="test"
+  showExpandedToggle={false}
+  showFirstRow={false}
+  singleExpandedDetailOnly={false}
+  values={Immutable.List []}
+/>
+`;

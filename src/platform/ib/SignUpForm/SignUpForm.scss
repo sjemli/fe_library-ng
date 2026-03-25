@@ -1,0 +1,21 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$base_classname: 'ldb-sign-up-form';
+
+$sign-up-form-submit-margin: $sign-up-submit-margin !default;
+
+.#{$base_classname} {
+  @include login-box;
+
+  &__button {
+    &_submit {
+      margin: $sign-up-form-submit-margin;
+    }
+  }
+
+  &__footer {
+    margin-top: $size-2xl;
+    @include responsive-buttons-container;
+  }
+}

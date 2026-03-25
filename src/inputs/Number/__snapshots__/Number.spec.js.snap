@@ -1,0 +1,179 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Number /> render() should component be rendered with value - mount 1`] = `
+<Number
+  afterAddon=""
+  decimalPoint=","
+  formProps={Object {}}
+  fractionSize={2}
+  inputClassName=""
+  integerOnly={false}
+  positiveOnly={false}
+  symbol=""
+  value="12.2"
+>
+  <div
+    className="inputs-number"
+  >
+    <Input
+      afterAddon=""
+      decimalPoint=","
+      formProps={Object {}}
+      fractionSize={2}
+      groupClassName=""
+      inputClassName="inputs-number__input"
+      integerOnly={false}
+      isPassword={false}
+      labelClassName=""
+      modifiers=""
+      noValidation={false}
+      onBlur={[Function]}
+      onChange={[Function]}
+      onFocus={[Function]}
+      positiveOnly={false}
+      secondaryLabelClassName=""
+      type="text"
+      validationClassName=""
+      value="12,2"
+    >
+      <InputLayout
+        afterAddon=""
+        baseClassName="input"
+        beforeAddon=""
+        formProps={Object {}}
+        groupClassName=""
+        label=""
+        labelClassName=""
+        modifiers=""
+        noValidation={false}
+        secondaryLabel=""
+        secondaryLabelClassName=""
+        validationClassName=""
+      >
+        <div
+          className="input__group input__group_addon"
+        >
+          <InputElement
+            baseClassName="input"
+            decimalPoint=","
+            formProps={Object {}}
+            fractionSize={2}
+            inputClassName="inputs-number__input"
+            integerOnly={false}
+            isPassword={false}
+            modifiers=""
+            noValidation={false}
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            positiveOnly={false}
+            type="text"
+            value="12,2"
+          >
+            <input
+              className="input__input inputs-number__input"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onFocus={[Function]}
+              type="text"
+              value="12,2"
+            />
+          </InputElement>
+          <div
+            className="input__validation-container"
+          >
+            <ValidationMessage
+              className=""
+              error={false}
+              show={false}
+            />
+          </div>
+        </div>
+      </InputLayout>
+    </Input>
+  </div>
+</Number>
+`;
+
+exports[`<Number /> render() should component be rendered with value - shallow 1`] = `
+<div
+  className="inputs-number"
+>
+  <Input
+    afterAddon=""
+    decimalPoint=","
+    formProps={Object {}}
+    fractionSize={2}
+    groupClassName=""
+    inputClassName="inputs-number__input"
+    integerOnly={false}
+    isPassword={false}
+    labelClassName=""
+    modifiers=""
+    noValidation={false}
+    onBlur={[Function]}
+    onChange={[Function]}
+    onFocus={[Function]}
+    positiveOnly={false}
+    secondaryLabelClassName=""
+    type="text"
+    validationClassName=""
+    value="12,2"
+  />
+</div>
+`;
+
+exports[`<Number /> render() should component be rendered with value and different decimal point - shallow 1`] = `
+<div
+  className="inputs-number"
+>
+  <Input
+    afterAddon=""
+    decimalPoint="."
+    formProps={Object {}}
+    fractionSize={2}
+    groupClassName=""
+    inputClassName="inputs-number__input"
+    integerOnly={false}
+    isPassword={false}
+    labelClassName=""
+    modifiers=""
+    noValidation={false}
+    onBlur={[Function]}
+    onChange={[Function]}
+    onFocus={[Function]}
+    positiveOnly={false}
+    secondaryLabelClassName=""
+    type="text"
+    validationClassName=""
+    value="12.2"
+  />
+</div>
+`;
+
+exports[`<Number /> render() should component be rendered without props 1`] = `
+<div
+  className="inputs-number"
+>
+  <Input
+    afterAddon=""
+    decimalPoint=","
+    formProps={Object {}}
+    fractionSize={2}
+    groupClassName=""
+    inputClassName="inputs-number__input"
+    integerOnly={false}
+    isPassword={false}
+    labelClassName=""
+    modifiers=""
+    noValidation={false}
+    onBlur={[Function]}
+    onChange={[Function]}
+    onFocus={[Function]}
+    positiveOnly={false}
+    secondaryLabelClassName=""
+    type="text"
+    validationClassName=""
+  />
+</div>
+`;

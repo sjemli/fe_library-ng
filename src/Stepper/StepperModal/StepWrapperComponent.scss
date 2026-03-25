@@ -1,0 +1,10 @@
+$blockName: "lib-modal-stepper-step-wrapper";
+
+$stepper-step-wrapper-margin: 4px auto !default;
+$stepper-step-wrapper-padding: 0 32px !default;
+
+.#{$blockName} {
+  max-width: 1179px;
+  padding: $stepper-step-wrapper-padding;
+  margin: $stepper-step-wrapper-margin;
+}

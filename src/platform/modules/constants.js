@@ -1,0 +1,10 @@
+/* actions */
+export const MODS_MODULE_LOADED = '@@modules/LOADED'
+export const MODS_MODULE_UNLOADED = '@@modules/UNLOADED'
+export const MODS_MODULE_NOT_AVAILABLE = '@@modules/NOT_AVAILABLE'
+export const MODS_APP_READY = '@@modules/READY'
+export const MODS_SET_AVAILABLE_MODULES = '@@modules/SET_AVAILABLE_MODULES'
+
+/* events */
+export const MODS_MODULE_LOADER_EVENT_READY = 'MODS_MODULE_LOADER_EVENT_READY'
+export const MODS_MODULE_LOADER_EVENT_MODULE_LOAD = 'MODS_MODULE_LOADER_EVENT_MODULE_LOAD'

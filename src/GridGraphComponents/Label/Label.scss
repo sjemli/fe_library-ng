@@ -1,0 +1,15 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-grid-graph-label-font-size: $font-size-m !default;
+$lib-grid-graph-label-font-weight: $font-weight-semibold !default;
+$lib-grid-graph-label-color: $grey-color-1 !default;
+$lib-grid-graph-label-line-height: $size-m !default;
+
+.lib-grid-graph-label {
+  text-align: center;
+  alignment-baseline: hanging;
+  font-size: $lib-grid-graph-label-font-size;
+  font-weight: $lib-grid-graph-label-font-weight;
+  line-height: $lib-grid-graph-label-line-height;
+  color: $lib-grid-graph-label-color;
+}

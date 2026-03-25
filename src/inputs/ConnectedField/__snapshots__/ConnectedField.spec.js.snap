@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ConnectedField /> render() should component be rendered 1`] = `
+<ContextValuesInjector
+  formOptions={
+    Object {
+      "reducerLocation": "library.form",
+    }
+  }
+  inputComponent={[Function]}
+  inputName="test"
+/>
+`;

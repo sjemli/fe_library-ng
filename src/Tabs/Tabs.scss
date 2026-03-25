@@ -1,0 +1,174 @@
+@import '~@leveris/library-common/styles/constants';
+
+$tabs-base-name: "tabs";
+
+$tabs-line-height: $size-l !default;
+$tabs-font-size: $font-size-s !default;
+$tabs-label-color: $business-color-3 !default;
+$tabs-text-transform: uppercase !default;
+$tabs-tab-display: inline-block !default;
+$tabs-tab-default-cursor: pointer !default;
+$tabs-padding-top: $size-s !default;
+$tabs-padding-bottom: $size-xs !default;
+$tabs-margin-left: $size-m !default;
+$tabs-margin-right: $size-m !default;
+
+$tabs-active-label-color: $grey-color-2 !default;
+
+$tabs-badge-background-color: $business-color-3 !default;
+$tabs-badge-color: $light-color !default;
+$tabs-badge-border-radius: 10px !default;
+$tabs-badge-padding: 2px 6px !default;
+$tabs-badge-min-width: 10px !default;
+$tabs-badge-margin-left: $size-s !default;
+$tabs-badge-text-align: center !default;
+$tabs-badge-white-space: nowrap !default;
+$tabs-badge-vertical-align: middle !default;
+
+$tabs-active-badge-background-color: $grey-color-2 !default;
+$tabs-active-badge-color: $light-color !default;
+$tabs-active-cursor: default !default;
+$tabs-active-border-color: $grey-color-6 !default;
+$tabs-active-border-type: solid !default;
+$tabs-active-border-size: $size-xs !default;
+
+$tabs-disabled-label-color: $color-grey-hover !default;
+
+// rebrending light
+$tabs-font-weight: 400 !default;
+$tabs-padding-left: 0 !default;
+$tabs-padding-right: 0 !default;
+$tabs-border-size: $size-xs !default;
+$tabs-border-type: solid !default;
+$tabs-border-color: transparent !default;
+$tabs-focus-label-color: transparent !default;
+$tabs-hover-label-color: $grey-color-2 !default;
+$tabs-hover-text-shadow: 0 0 0 transparent !default;
+$tabs-hover-border-size: $size-xs !default;
+$tabs-hover-border-type: solid !default;
+$tabs-hover-border-color: $grey-color-6 !default;
+
+// rebranding dark
+$tabs-dark-label-color: $business-color-3 !default;
+$tabs-dark-border-color: transparent !default;
+$tabs-active-dark-label-color: $business-color-3 !default;
+$tabs-active-dark-border-color: transparent !default;
+$tabs-disabled-dark-label-color: $color-grey-hover !default;
+$tabs-focus-dark-label-color: $business-color-3 !default;
+$tabs-hover-dark-label-color: $business-color-3 !default;
+
+$tabs-badge-dark-background-color: $business-color-3 !default;
+$tabs-active-badge-dark-background-color: $grey-color-2 !default;
+
+.#{$tabs-base-name} {
+  margin-bottom: $size-m;
+  font-size: $tabs-font-size;
+  font-weight: $tabs-font-weight;
+  line-height: $tabs-line-height;
+
+  &__tab {
+    display: $tabs-tab-display;
+    padding-top: $tabs-padding-top;
+    padding-right: $tabs-padding-right;
+    padding-bottom: $tabs-padding-bottom;
+    padding-left: $tabs-padding-left;
+    margin-right: $tabs-margin-right;
+    margin-left: $tabs-margin-left;
+    color: $tabs-label-color;
+    text-transform: $tabs-text-transform;
+    border-bottom: $tabs-border-size $tabs-border-type $tabs-border-color;
+    cursor: $tabs-tab-default-cursor;
+
+    &_active {
+      color: $tabs-active-label-color;
+      border-bottom: $tabs-active-border-size $tabs-active-border-type $tabs-active-border-color;
+      cursor: $tabs-active-cursor;
+    }
+
+    &_disabled {
+      color: $tabs-disabled-label-color;
+    }
+
+    &:focus {
+      color: $tabs-focus-label-color;
+    }
+
+    &:hover {
+      color: $tabs-hover-label-color;
+      text-shadow: $tabs-hover-text-shadow;
+      border-bottom: $tabs-hover-border-size $tabs-hover-border-type $tabs-hover-border-color;
+    }
+  }
+
+  &__tab_dark-background {
+    display: $tabs-tab-display;
+    padding-top: $tabs-padding-top;
+    padding-right: $tabs-padding-right;
+    padding-bottom: $tabs-padding-bottom;
+    padding-left: $tabs-padding-left;
+    margin-right: $tabs-margin-right;
+    margin-left: $tabs-margin-left;
+    color: $tabs-dark-label-color;
+    text-transform: $tabs-text-transform;
+    border-bottom: $tabs-border-size $tabs-border-type $tabs-dark-border-color;
+    cursor: $tabs-tab-default-cursor;
+
+    &_active {
+      color: $tabs-active-dark-label-color;
+      border-bottom: $tabs-active-border-size $tabs-active-border-type $tabs-active-dark-border-color;
+      cursor: $tabs-active-cursor;
+    }
+
+    &_disabled {
+      color: $tabs-disabled-dark-label-color;
+    }
+
+    &:focus {
+      color: $tabs-focus-dark-label-color;
+    }
+
+    &:hover {
+      color: $tabs-hover-dark-label-color;
+      text-shadow: $tabs-hover-text-shadow;
+      border-bottom: $tabs-hover-border-size $tabs-hover-border-type $tabs-hover-border-color;
+    }
+  }
+
+  &__badge {
+    position: relative;
+    top: -1px;
+    min-width: $tabs-badge-min-width;
+    padding: $tabs-badge-padding;
+    margin-left: $tabs-badge-margin-left;
+    color: $tabs-badge-color;
+    white-space: $tabs-badge-white-space;
+    vertical-align: $tabs-badge-vertical-align;
+    text-align: $tabs-badge-text-align;
+    border-radius: $tabs-badge-border-radius;
+    background: $tabs-badge-background-color;
+
+    .#{$tabs-base-name}__tab_active & {
+      color: $tabs-active-badge-color;
+      background: $tabs-active-badge-background-color;
+    }
+  }
+
+  &__badge_dark-background {
+    position: relative;
+    top: -1px;
+    min-width: $tabs-badge-min-width;
+    padding: $tabs-badge-padding;
+    margin-left: $tabs-badge-margin-left;
+    color: $tabs-badge-color;
+    white-space: $tabs-badge-white-space;
+    vertical-align: $tabs-badge-vertical-align;
+    text-align: $tabs-badge-text-align;
+    border-radius: $tabs-badge-border-radius;
+    background: $tabs-badge-dark-background-color;
+
+    .#{$tabs-base-name}__tab_dark-background_active & {
+      color: $tabs-active-badge-color;
+      background: $tabs-active-badge-dark-background-color;
+    }
+  }
+}

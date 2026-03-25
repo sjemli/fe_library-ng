@@ -1,0 +1,209 @@
+@import "~@leveris/library-common/styles/mixins/_mixins.scss";
+@import "~@leveris/library-navigation/_constants.scss";
+@import "~@leveris/library-common/styles/_constants.scss";
+
+
+$navigation-menu-item-base-name: "navigation-menu-item";
+
+$navigation-menu-item-background-color: $navigation-menu-background-color !default;
+$navigation-menu-item-min-width: 170px !default;
+$navigation-menu-item-position: relative !default;
+$navigation-menu-item-outline: none !default;
+
+$navigation-menu-item-after-content: '' !default;
+$navigation-menu-item-after-background: $separator-color !default;
+$navigation-menu-item-after-position: absolute !default;
+$navigation-menu-item-after-bottom: 0 !default;
+$navigation-menu-item-after-left: 0 !default;
+$navigation-menu-item-after-right: 0 !default;
+$navigation-menu-item-after-height: 1px !default;
+$navigation-menu-item-last-after-height: 0 !default;
+
+$navigation-menu-item-link-padding: $size-s $size-m !default;
+$navigation-menu-item-link-color: $navigation-menu-text-color !default;
+$navigation-menu-item-link-display: block !default;
+$navigation-menu-item-link-outline: none !default;
+$navigation-menu-item-link-text-decoration: none !default;
+$navigation-menu-item-link-font-family: $default-font-family !default;
+$navigation-menu-item-link-font-size: $font-size-m !default;
+$navigation-menu-item-link-font-weight: $font-weight-semibold !default;
+$navigation-menu-item-link-line-height: $size-l !default;
+
+$navigation-menu-item-link-focus-color: inherit !default;
+$navigation-menu-item-link-focus-shadow: none !default;
+
+$navigation-menu-item-link-hover-background-color: $navigation-menu-background-hover-color !default;
+$navigation-menu-item-link-hover-color: $navigation-menu-text-hover-color !default;
+
+$navigation-menu-item-link-hover-before-content: '' !default;
+$navigation-menu-item-link-hover-before-background: $business-color-2 !default;
+$navigation-menu-item-link-hover-before-position: absolute !default;
+$navigation-menu-item-link-hover-before-top: -1px !default;
+$navigation-menu-item-link-hover-before-left: 0 !default;
+$navigation-menu-item-link-hover-before-width: 100% !default;
+$navigation-menu-item-link-hover-before-height: 1px !default;
+$navigation-menu-item-link-first-hover-before-height: 0 !default;
+
+$navigation-menu-item-link-icon-float: right !default;
+//hover color
+$navigation-responsive-menu-hover-text-color: $navigation-responsive-menu-text-color !default;
+$navigation-responsive-menu-link-hover-text-color: $navigation-responsive-menu-text-color !default;
+
+//color
+$navigation-responsive-menu-link-text-color: $navigation-responsive-menu-text-color !default;
+
+//hover background
+$navigation-responsive-menu-link-background-hover-color: $navigation-responsive-menu-background-hover-color !default;
+
+$navigation-menu-item-before-hover-color: $navigation-responsive-menu-link-background-hover-color !default;
+$navigation-menu-item-hover-after-height: 0 !default;
+$navigation-menu-item-responsive-after-content: '' !default;
+$navigation-menu-item-hover-background-color: $navigation-menu-item-link-hover-background-color !default;
+
+$navigation-menu-item-responsive-height: $navigation-background-height !default;
+$navigation-menu-item-responsive-background-color: $navigation-responsive-menu-background-color !default;
+
+//hover background
+$navigation-menu-item-responsive-background-hover-color: $navigation-responsive-menu-background-hover-color !default;
+$navigation-menu-item-link-responsive-background-hover-color: $navigation-responsive-menu-link-background-hover-color;
+//color
+$navigation-menu-item-responsive-text-color: $navigation-responsive-menu-text-color !default;
+$navigation-menu-item-link-responsive-text-color: $navigation-responsive-menu-link-text-color;
+//hover color
+$navigation-menu-item-responsive-hover-text-color: $navigation-responsive-menu-hover-text-color;
+$navigation-menu-item-link-responsive-hover-text-color: $navigation-responsive-menu-link-hover-text-color;
+
+$navigation-menu-item-responsive-font-size: $navigation-responsive-menu-item-font-size !default;
+$navigation-menu-item-responsive-line-height: $navigation-responsive-menu-item-line-height !default;
+
+// divider
+$navigation-menu-divider-border-top: 1px solid #f3f3f3 !default;
+
+.#{$navigation-menu-item-base-name} {
+  background-color: $navigation-menu-item-background-color;
+  min-width: $navigation-menu-item-min-width;
+  position: $navigation-menu-item-position;
+  outline: $navigation-menu-item-outline;
+
+  &:first-child {
+    border-radius: 6px 6px 0 0;
+  }
+  &:last-child {
+    border-radius: 0 0 6px 6px;
+  }
+
+  &:after {
+    content: $navigation-menu-item-after-content;
+    background: $navigation-menu-item-after-background;
+    position: $navigation-menu-item-after-position;
+    bottom: $navigation-menu-item-after-bottom;
+    left: $navigation-menu-item-after-left;
+    right: $navigation-menu-item-after-right;
+    height: $navigation-menu-item-after-height;
+  }
+
+  &:hover {
+    background-color: $navigation-menu-item-hover-background-color;
+
+    &:after {
+      height: $navigation-menu-item-hover-after-height;
+    }
+  }
+
+  &:last-child {
+    &:after {
+      height: $navigation-menu-item-last-after-height;
+    }
+  }
+
+  &__link {
+    padding: $navigation-menu-item-link-padding;
+    color: $navigation-menu-item-link-color;
+    display: $navigation-menu-item-link-display;
+    text-decoration: $navigation-menu-item-link-text-decoration;
+    font-family: $navigation-menu-item-link-font-family;
+    font-size: $navigation-menu-item-link-font-size;
+    font-weight: $navigation-menu-item-link-font-weight;
+    line-height: $navigation-menu-item-link-line-height;
+    outline: $navigation-menu-item-link-outline;
+
+    &:focus {
+      color: $navigation-menu-item-link-focus-color;
+      box-shadow: $navigation-menu-item-link-focus-shadow;
+    }
+
+    &:hover {
+      background-color: $navigation-menu-item-link-hover-background-color;
+      color: $navigation-menu-item-link-hover-color;
+
+      &:before {
+        content: $navigation-menu-item-link-hover-before-content;
+        background: $navigation-menu-item-link-hover-before-background;
+        position: $navigation-menu-item-link-hover-before-position;
+        top: $navigation-menu-item-link-hover-before-top;
+        left: $navigation-menu-item-link-hover-before-left;
+        width: $navigation-menu-item-link-hover-before-width;
+        height: $navigation-menu-item-link-hover-before-height;
+      }
+    }
+  }
+
+    // for menuitems that have sub-items
+  &__icon {
+    float: $navigation-menu-item-link-icon-float;
+  }
+
+  &:last-of-type {
+    @include clearfix;
+  }
+
+  &:first-child {
+    .#{$navigation-menu-item-base-name}__link:hover:before {
+      height: $navigation-menu-item-link-first-hover-before-height;
+    }
+  }
+
+  &_responsive-dropdown {
+    background-color: $navigation-menu-item-responsive-background-color;
+    color: $navigation-menu-item-responsive-text-color;
+
+    &:after {
+      content: $navigation-menu-item-responsive-after-content;
+    }
+
+    &:hover {
+      background-color: $navigation-menu-item-responsive-background-hover-color;
+      color: $navigation-menu-item-responsive-hover-text-color;
+    }
+
+    .#{$navigation-menu-item-base-name}__link {
+      height: $navigation-menu-item-responsive-height;
+      line-height: $navigation-menu-item-responsive-line-height;
+      font-size: $navigation-menu-item-responsive-font-size;
+      color: $navigation-menu-item-link-responsive-text-color;
+
+      &:hover {
+        background-color: $navigation-menu-item-link-responsive-background-hover-color;
+        color: $navigation-menu-item-link-responsive-hover-text-color;
+
+        &:before {
+          background: $navigation-menu-item-before-hover-color;
+        }
+      }
+    }
+  }
+
+  &_active {
+    background-color: $navigation-menu-item-responsive-background-hover-color;
+    color: $navigation-menu-item-responsive-hover-text-color;
+
+    .#{$navigation-menu-item-base-name}__link {
+      background-color: $navigation-menu-item-link-responsive-background-hover-color;
+      color: $navigation-menu-item-link-responsive-hover-text-color;
+    }
+  }
+
+  &__divider {
+    border-top: $navigation-menu-divider-border-top;
+  }
+}

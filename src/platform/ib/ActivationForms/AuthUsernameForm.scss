@@ -1,0 +1,15 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/platform-backoffice/styles/mixins';
+
+$base_classname: 'ldb-auth-username-form';
+
+.#{$base_classname} {
+  background-color: $light-color;
+
+  @include login-box;
+
+  &__footer {
+    margin-top: $size-2xl;
+    @include responsive-buttons-container;
+  }
+}

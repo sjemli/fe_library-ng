@@ -1,0 +1,40 @@
+@import '../breakpoints';
+@import '../constants';
+
+/*
+-------- Small screen mixins: max-width limited -------
+*/
+@mixin responsive-buttons-container($breakpoint-max: $breakpoint-xsmall) {
+  $value: map-get($breakpoints, $breakpoint-max);
+
+  @if $value != null {
+    @media only screen and (max-width: $value) {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  @else {
+    @media only screen and (max-width: $breakpoint-max) {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}
+
+@mixin responsive-container() {
+
+  @include screen(small) {
+    flex-direction: row;
+  }
+
+  @include screen(large) {
+    margin-right: auto;
+    margin-left: auto;
+    max-width: map-get($page-widths, large);
+  }
+
+  @include screen(xlarge) {
+    max-width: map-get($page-widths, xlarge);
+  }
+}

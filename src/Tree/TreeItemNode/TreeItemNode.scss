@@ -1,0 +1,76 @@
+@use '~@leveris/library-common/styles/constants' as comConstants;
+@use '../mixins';
+@use '../constants';
+
+$baseName: 'lib-tree-item-node';
+
+$lib-tree-item-node-padding-left: comConstants.$size-m !default;
+$lib-tree-item-node-node-padding-left: comConstants.$size-l !default;
+$lib-tree-item-node-node-expanded-color: #0377bb !default;
+$lib-tree-item-node-selected-icon-background-color: #2397da !default;
+
+
+.#{$baseName} {
+  @include mixins.item-styles();
+
+  padding-left: $lib-tree-item-node-padding-left;
+  outline: none;
+
+  &_first-level {
+    @include mixins.first-level-item-styles();
+
+    padding: 0;
+  }
+
+  &:hover {
+    > .#{$baseName}__node {
+      @include mixins.hover();
+    }
+  }
+
+  &:active {
+    > .#{$baseName}__node {
+      @include mixins.active();
+    }
+  }
+
+  &:focus {
+    > .#{$baseName}__node {
+      @include mixins.focus();
+
+      .#{$baseName}__icon {
+        background-color: $lib-tree-item-node-selected-icon-background-color;
+      }
+    }
+  }
+
+  &__list {
+    @include mixins.reset-list;
+
+    border-left: constants.$lib-tree-item-border-left;
+  }
+
+  &__node {
+    @include mixins.tree-item();
+
+    padding-left: $lib-tree-item-node-node-padding-left;
+    background-image: url(~@leveris/library-icon/icons/arrow-right-gray.svg);
+
+    &_first-level {
+      border-left: constants.$lib-tree-item-first-lever-border-left;
+    }
+
+    &_expanded {
+      color: $lib-tree-item-node-node-expanded-color;
+      background-image: url(~@leveris/library-icon/icons/arrow-down-blue.svg);
+
+      &:hover {
+        color: $lib-tree-item-node-node-expanded-color;
+      }
+    }
+  }
+
+  &__content {
+    padding: constants.$lib-tree-item-content-padding;
+  }
+}

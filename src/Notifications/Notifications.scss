@@ -1,0 +1,37 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$container-base-name: "notifications";
+$base-name: "notification";
+
+$notifications-z-index: ldb-map-get($z-index, modal) !default;
+$notifications-position: fixed !default;
+$notifications-width: 830px !default;
+$notifications-max-width: 93vw !default;
+$notification-close-size: $icon-size !default;
+$notification-close-top: $size-s !default;
+
+$notification-margin-top: $size-l !default;
+$notification-box-shadow: none !default;
+
+##{$container-base-name} {
+  position: $notifications-position;
+  z-index: $notifications-z-index;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  font-size: $font-size-l;
+  pointer-events: none;
+}
+
+.#{$base-name} {
+  width: $notifications-width;
+  max-width: $notifications-max-width;
+  margin-top: $notification-margin-top;
+  pointer-events: all;
+
+  &__content#{&}__content {
+    margin-bottom: 0;
+    box-shadow: $notification-box-shadow;
+  }
+}

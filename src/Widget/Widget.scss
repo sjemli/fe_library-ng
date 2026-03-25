@@ -1,0 +1,318 @@
+@import './constants';
+@import './mixins';
+@import '~@leveris/library-button/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/container';
+
+.#{$widget-block-name} {
+  position: $widget-position;
+  display: $widget-display;
+  flex-direction: $widget-flex-direction;
+  box-sizing: $widget-box-sizing;
+  margin: $widget-margin;
+  border-radius: $widget-border-radius;
+  box-shadow: $widget-box-shadow;
+  background-color: $widget-background-color;
+
+  @include widget-scale-up-animation;
+
+  @include screen(small) {
+    height: $widget-height-initial;
+  }
+
+  &__heading {
+    position: $widget-heading-position;
+    display: $widget-heading-display;
+    flex-wrap: $widget-heading-flex-wrap;
+    align-items: $widget-heading-align-items;
+    justify-content: $widget-heading-justify-content;
+    padding-top: $widget-heading-padding-top;
+    padding-right: $widget-heading-padding-right;
+    padding-bottom: $widget-heading-padding-bottom;
+    padding-left: $widget-heading-padding-left;
+
+    &_with-heading-background {
+      z-index: $widget-heading-z-index;
+      background-color: $widget-heading-background-color;
+    }
+  }
+
+  &__line {
+    flex-basis: $widget-line-flex-basis;
+  }
+
+  &__title {
+    flex: $widget-title-flex;
+    font-size: $widget-title-font-size;
+  }
+
+  &__title-icon-container {
+    width: $widget-title-icon-container-width;
+    height: $widget-title-icon-container-height;
+    margin-top: $widget-title-icon-container-margin-top;
+    text-align: $widget-title-icon-container-text-align;
+  }
+
+  &__title-icon {
+    display: $widget-title-icon-display;
+    width: $widget-title-icon-width;
+    height: $widget-title-icon-height;
+    vertical-align: $widget-title-icon-vertical-align;
+    background: $widget-title-icon-background;
+  }
+
+  &__content {
+    position: $widget-content-position;
+    flex: $widget-content-flex;
+    box-sizing: $widget-content-box-sizing;
+    padding-top: $widget-content-padding-top;
+    padding-right: $widget-content-padding-right;
+    padding-bottom: $widget-content-padding-bottom;
+    padding-left: $widget-content-padding-left;
+  }
+
+  &__footer {
+    position: $widget-footer-position;
+    right: $widget-footer-right;
+    bottom: $widget-footer-bottom;
+    left: $widget-footer-left;
+    z-index: $widget-footer-z-index;
+    padding-top: $widget-footer-padding-top;
+    padding-right: $widget-footer-padding-right;
+    padding-bottom: $widget-footer-padding-bottom;
+    padding-left: $widget-footer-padding-left;
+  }
+
+  &__tooltip {
+    position: $widget-tooltip-position;
+    z-index: $widget-tooltip-z-index;
+    padding: $widget-tooltip-padding;
+    margin-top: $widget-tooltip-margin-top;
+    color: $widget-tooltip-color;
+    border-radius: $widget-tooltip-border-radius;
+    box-shadow: $widget-tooltip-box-shadow;
+    background-color: $widget-tooltip-background-color;
+  }
+
+  &__footer-buttons {
+    position: $widget-footer-position;
+    bottom: $widget-content-padding-bottom;
+    z-index: $widget-footer-z-index;
+  }
+
+  /* Modifiers */
+  &_width-3 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-3;
+    }
+  }
+
+  &_width-6 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-6;
+    }
+  }
+
+  &_width-9 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-6;
+    }
+
+    @include screen(medium) {
+      width: $widget-width-9;
+    }
+  }
+
+  &_width-12 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-6;
+    }
+
+    @include screen(medium) {
+      width: $widget-width-9;
+    }
+
+    @include screen(large) {
+      width: $widget-width-12;
+    }
+  }
+
+  &_width-15 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-6;
+    }
+
+    @include screen(medium) {
+      width: $widget-width-9;
+    }
+
+    @include screen(large) {
+      width: $widget-width-12;
+    }
+
+    @include screen(xlarge) {
+      width: $widget-width-15;
+    }
+  }
+
+  &_width-16 {
+    width: 100%;
+
+    @include screen(small) {
+      width: $widget-width-9;
+    }
+
+    @include screen(medium) {
+      width: $widget-width-12;
+    }
+
+    @include screen(large) {
+      width: $widget-width-15;
+    }
+
+    @include screen(xlarge) {
+      width: $widget-width-16;
+    }
+  }
+
+  &_width-full {
+    width: 100%;
+  }
+
+  &_height-0 {
+    height: auto;
+
+    @include screen(small) {
+      height: $widget-height-0;
+    }
+  }
+
+  &_height-1 {
+    height: auto;
+
+    @include screen(small) {
+      height: $widget-height-1;
+    }
+  }
+
+  &_height-2 {
+    height: auto;
+
+    @include screen(small) {
+      height: $widget-height-2;
+    }
+  }
+
+  &_height-3 {
+    height: auto;
+
+    @include screen(medium) {
+      height: $widget-height-3;
+    }
+  }
+
+  &_height-auto {
+    height: auto;
+  }
+
+  &_height-auto-borderred {
+    height: auto;
+    min-height: $widget-height-initial;
+    max-height: $widget-height-3;
+  }
+
+  &_height-full {
+    height: 100%;
+  }
+
+  &_no-padding {
+    .#{$widget-block-name}__content {
+      padding: 0;
+    }
+  }
+
+  &_with-footer-buttons {
+    .#{$widget-block-name}__content {
+      height: calc(100% - #{$widget-footer-padding-bottom + $widget-footer-padding-top + $inputs-button-height});
+      padding-bottom: $widget-footer-padding-bottom + $widget-footer-padding-top + $inputs-button-height;
+    }
+
+    .#{$widget-block-name}__footer {
+      background: $widget-background-color;
+    }
+  }
+
+  &_scrollable {
+    @include screen(small) {
+      .#{$widget-block-name}__content {
+        @include scrollable-gradient($widget-scrollable-height);
+
+        overflow: hidden;
+
+        > div {
+          box-sizing: border-box;
+          height: 100%;
+          overflow: hidden;
+          overflow-y: auto;
+          padding-bottom: $widget-scrollable-height;
+        }
+      }
+    }
+  }
+
+  /* Widget prop `contentScroll`
+  ** makes content scroll horizontally
+  ** adds gradient to show that there's content
+  */
+  &_horizontal-scroll {
+    position: relative;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: $widget-content-heading-height-width-line;
+      z-index: z-index(scroll-gradient);
+      width: $widget-content-padding-left;
+      height: calc(100% - #{$widget-content-heading-height-width-line});
+    }
+
+    &::before {
+      left: 0;
+      background:
+        linear-gradient(
+          to left,
+          rgba(255,255,255, .1) 0%,
+          rgba(255,255,255, .5) 60%,
+          rgba(255,255,255, .9) 100%
+        );
+    }
+
+    &::after {
+      right: 0;
+      background:
+        linear-gradient(
+          to right,
+          rgba(255,255,255, .1) 0%,
+          rgba(255,255,255, .5) 60%,
+          rgba(255,255,255, .9) 100%
+        );
+    }
+
+    .#{$widget-block-name}__content {
+      overflow-x: auto;
+    }
+  }
+}
+

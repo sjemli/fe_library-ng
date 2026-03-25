@@ -1,0 +1,64 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'ldb-lib-empty-list';
+
+$image-width-small: 46px !default;
+$image-height-small: 25px !default;
+$image-width-medium: 90px !default;
+$image-height-medium: 48px !default;
+
+.#{$base-name} {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $size-m;
+
+  &__image {
+    display: block;
+    margin: 0 auto 8px;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    &_happy-emoji {
+      background-image: url(~@leveris/library-common/assets/everything-is-done.svg);
+    }
+
+    &_sad-emoji {
+      background-image: url(~@leveris/library-common/assets/sad-emoji-red.svg);
+    }
+
+    &_neutral-emoji {
+      background-image: url(~@leveris/library-common/assets/sad-emoji.svg);
+    }
+
+    &_small {
+      width: $image-width-small;
+      height: $image-height-small;
+    }
+
+    &_medium {
+      width: $image-width-medium;
+      height: $image-height-medium;
+    }
+  }
+
+  &__title {
+    display: block;
+    font-weight: $font-weight-bold;
+    text-align: center;
+
+    &_small {
+      font-size: $font-size-m;
+      line-height: $size-l;
+    }
+
+    &_medium {
+      font-size: $font-size-xl;
+      line-height: $size-xl;
+    }
+  }
+
+  &__footer-addon {
+    margin-top: $size-m;
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "@leveris/library-guidepost",
+  "version": "2.5.0",
+  "description": "GuidePost library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "latest",
+    "@leveris/library-dll": "latest",
+    "@leveris/stylelint-config": "latest",
+    "connected-react-router": "6.3.2",
+    "react-imported-component": "^6.2.1"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.22.0",
+    "@leveris/library-utils": "^2.8.0",
+    "@leveris/platform-router": "^2.2.0",
+    "@leveris/library-tooltip": "^2.0.0"
+  }
+}

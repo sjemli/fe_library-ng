@@ -1,0 +1,91 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-ui-avatar-placeholder render should be render with reguired props only 1`] = `
+<Icon
+  className="lib-avatar-placeholder"
+  disabled={false}
+  failed={false}
+  icon="avatar-man"
+  noHover={true}
+  notVerified={false}
+  size="medium"
+  tagName="div"
+  unableVerify={false}
+  verified={false}
+/>
+`;
+
+exports[`@leveris/library-ui-avatar-placeholder render should be render with reguired props only 2`] = `
+<Icon
+  className="lib-avatar-placeholder"
+  disabled={false}
+  failed={false}
+  icon="avatar-woman"
+  noHover={true}
+  notVerified={false}
+  size="medium"
+  tagName="div"
+  unableVerify={false}
+  verified={false}
+/>
+`;
+
+exports[`@leveris/library-ui-avatar-placeholder render should be render with reguired props only 3`] = `
+<Icon
+  className="lib-avatar-placeholder"
+  disabled={false}
+  failed={false}
+  icon="avatar-uni"
+  noHover={true}
+  notVerified={false}
+  size="medium"
+  tagName="div"
+  unableVerify={false}
+  verified={false}
+/>
+`;
+
+exports[`@leveris/library-ui-avatar-placeholder render should be render with reguired props only 4`] = `
+<Icon
+  className="lib-avatar-placeholder"
+  disabled={false}
+  failed={false}
+  icon="avatar-self-employee"
+  noHover={true}
+  notVerified={false}
+  size="medium"
+  tagName="div"
+  unableVerify={false}
+  verified={false}
+/>
+`;
+
+exports[`@leveris/library-ui-avatar-placeholder render should be render with reguired props only 5`] = `
+<Icon
+  className="lib-avatar-placeholder"
+  disabled={false}
+  failed={false}
+  icon="avatar-company"
+  noHover={true}
+  notVerified={false}
+  size="medium"
+  tagName="div"
+  unableVerify={false}
+  verified={false}
+/>
+`;
+
+exports[`@leveris/library-ui-avatar-placeholder render should be set others props 1`] = `
+<Icon
+  className="lib-avatar-placeholder test"
+  disabled={false}
+  failed={false}
+  icon="avatar-man"
+  noHover={true}
+  notVerified={false}
+  size="small"
+  tagName="span"
+  unableVerify={false}
+  verified={false}
+/>
+`;

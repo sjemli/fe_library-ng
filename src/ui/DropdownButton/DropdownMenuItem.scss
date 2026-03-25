@@ -1,0 +1,27 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-dropdown-button-menu-item-base-name: "lib-dropdown-button-menu-item";
+
+$lib-dropdown-button-menu-item-background-color: $light-color !default;
+$lib-dropdown-button-menu-item-min-width: 150px !default;
+$lib-dropdown-button-menu-item-position: relative !default;
+$lib-dropdown-button-menu-item-outline: none !default;
+$lib-dropdown-button-menu-item-padding: $size-s $size-m !default;
+$lib-dropdown-button-menu-item-color: $business-color-3 !default;
+$lib-dropdown-button-menu-item-text-transform: uppercase !default;
+$lib-dropdown-button-menu-item-font-size: $font-size-s !default;
+
+$lib-dropdown-button-menu-item-hover-background-color: $business-color-5 !default;
+$lib-dropdown-button-menu-item-hover-color: $light-color !default;
+$lib-dropdown-button-menu-item-hover-cursor: pointer !default;
+$lib-dropdown-button-menu-item-text-align: left !default;
+$lib-dropdown-button-menu-item-text-display: block !default;
+
+.#{$lib-dropdown-button-menu-item-base-name} {
+  display: $lib-dropdown-button-menu-item-text-display;
+  text-align: $lib-dropdown-button-menu-item-text-align;
+
+  &_right {
+    text-align: right;
+  }
+}

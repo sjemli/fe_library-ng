@@ -1,0 +1,134 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import "~@leveris/library-common/styles/mixins/_mixins.scss";
+
+$base-name: "alert";
+
+$alert-padding: $size-m 48px $size-m $size-m !default;
+$alert-padding-xsmall: $size-m 48px $size-m $size-m !default;
+$alert-text-color: $text-color-inverse !default;
+$alert-standard-bottom-shadow-size: 8px !default;
+$alert-shadow: $box-shadow-normal !default;
+$alert-border-radius: $border-radius-normal !default;
+$alert-font-size: $font-size-l !default;
+$alert-line-height: inherit !default;
+$alert-border: none !default;
+
+$alert-success-background-color: $success-color !default;
+$alert-success-border-color: transparent !default;
+$alert-warning-background-color: $warning-color !default;
+$alert-warning-border-color: transparent !default;
+$alert-danger-background-color: $danger-color !default;
+$alert-danger-border-color: transparent !default;
+$alert-info-background-color: $info-color !default;
+$alert-info-border-color: transparent !default;
+$alert-default-background-color: $info-color !default;
+$alert-default-border-color: transparent !default;
+
+$alert-close-color: $text-color-inverse !default;
+$alert-close-top: 10px !default;
+$alert-close-width: $size-xl !default;
+$alert-close-height: $size-xl !default;
+$alert-close-right: $size-m !default;
+$alert-close-background: url(~@leveris/library-common/assets/icons/close-white.svg) !default;
+$alert-close-background-color: transparent !default;
+$alert-close-background-color-hover: transparent !default;
+$alert-close-background-color-focus: transparent !default;
+$alert-close-box-shadow-focus: none !default;
+$alert-close-background-color-active: transparent !default;
+
+$alert-title-padding-right: $size-xs !default;
+
+$alert-content-wrapper-padding: 0 !default;
+$alert-content-wrapper-padding-xsmall: 0 !default;
+
+.#{$base-name} {
+  position: relative;
+  padding: $alert-padding;
+  margin-bottom: $alert-standard-bottom-shadow-size;
+  font-size: $alert-font-size;
+  color: $alert-text-color;
+  line-height: $alert-line-height;
+  border: $alert-border;
+  border-radius: $alert-border-radius;
+  box-shadow: $alert-shadow;
+
+  @include screen(xsmall) {
+    padding: $alert-padding-xsmall;
+  }
+
+  &__content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    @include screen(xsmall) {
+      flex-wrap: nowrap;
+    }
+  }
+
+  &__content-wrapper {
+    padding: $alert-content-wrapper-padding;
+
+    @include screen(xsmall) {
+      padding: $alert-content-wrapper-padding-xsmall;
+    }
+  }
+
+  &__title {
+    padding-right: $alert-title-padding-right;
+  }
+
+  &_success {
+    border-color: $alert-success-border-color;
+    background-color: $alert-success-background-color;
+  }
+
+  &_warning {
+    border-color: $alert-warning-border-color;
+    background-color: $alert-warning-background-color;
+  }
+
+  &_danger {
+    border-color: $alert-danger-border-color;
+    background-color: $alert-danger-background-color;
+  }
+
+  &_info {
+    border-color: $alert-info-border-color;
+    background-color: $alert-info-background-color;
+  }
+
+  &_default {
+    border-color: $alert-default-border-color;
+    background-color: $alert-default-background-color;
+  }
+
+  &__close {
+    position: absolute;
+    top: $alert-close-top;
+    right: $alert-close-right;
+    width: $alert-close-width;
+    height: $alert-close-height;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: $alert-close-background;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $alert-close-background-color-hover;
+    }
+
+    &:focus {
+      box-shadow: $alert-close-box-shadow-focus;
+      background-color: $alert-close-background-color-focus;
+    }
+
+    &:active {
+      background-color: $alert-close-background-color-active;
+    }
+  }
+}

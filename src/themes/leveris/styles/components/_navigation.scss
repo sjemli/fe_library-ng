@@ -1,0 +1,79 @@
+$navigation-background-color: transparent; // navbar bg
+$navigation-background-image: url(~@leveris/theme-leveris/assets/background.svg); // navbar bg image
+$navigation-background-height: $size-2xl; // navbar height
+$navigation-menu-background-hover-color: $color-leveris-maya-6; // navbar hover bg
+$navigation-responsive-menu-background-color: $color-leveris-maya-6; // navbar responsive bg
+$navigation-responsive-menu-background-hover-color: $color-leveris-maya-5; // navbar responsive hover bg
+$navigation-responsive-menu-item-height: $size-3xl; // navbar responsive item height
+$navigation-responstive-dropdown-toggle-padding: 4px 16px !default;
+
+$navigation-dropdown-menu-box-shadow: 1px 8px 18px rgba(0, 0, 0, 0.04), 0 0 12px rgba(0, 0, 0, 0.04);
+$navigation-dropdown-menu-border-radius: 6px;
+
+
+// $navigation-transparent-background-color: transparent;
+
+// $navigation-dropdown-menu-background-color: transparent;
+
+$navigation-dropdown-link-background: transparent;
+$navigation-dropdown-link-hover-background: transparent;
+$navigation-dropdown-link-color: $color-leveris-maya-3;
+$navigation-dropdown-link-hover-color: $color-leveris-maya-3;
+$navigation-dropdown-link-focus-color: $color-leveris-maya-2;
+$navigation-dropdown-link-focus-text-shadow: 0 0 16px rgba(35, 151, 218, 0.3);
+
+/* stylelint-disable-next-line max-line-length */
+$navigation-dropdown-arrow: "%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath  d='M1.33333 0.666735L0 2.00007L6 8.00007L12.0001 1.99911L10.6668 0.665771L5.99959 5.33299L1.33333 0.666735Z'%3E%3C/path%3E%3C/svg%3E";
+$navigation-dropdown-arrow-mask-image: url("data:image/svg+xml, #{$navigation-dropdown-arrow}");
+$navigation-dropdown-arrow-width: 12px;
+$navigation-dropdown-arrow-height: 8px;
+$navigation-dropdown-arrow-background-color: #66d5ff;
+$navigation-dropdown-arrow-hover-margin-top: 3px;
+
+$navigation-dropdown-caret-before-border-top: none;
+$navigation-dropdown-caret-before-border-left: none;
+$navigation-dropdown-caret-before-border-right: none;
+$navigation-dropdown-caret-open-before-border-bottom: none;
+$navigation-dropdown-caret-before-top: 2px;
+
+$navigation-dropdown-padding-vertical: $size-s;
+$navigation-dropdown-padding-vertical-additional-content: 0;
+
+// $navigation-responsive-menu-background-hover-color: #3f3f3f;
+// $navigation-responsive-menu-link-background-hover-color: inherit;
+// $navigation-responsive-menu-text-color: #66d5ff;
+// $navigation-responsive-menu-link-text-color: inherit;
+// $navigation-responsive-menu-hover-text-color: #bdedff;
+// $navigation-responsive-menu-link-hover-text-color: inherit;
+
+$separator-color: $grey-color-4; // color of responsive menu separator lines
+
+// $navigation-menu-text-color: $link-color;
+
+$navigation-menu-item-before-hover-color: $separator-color;
+$navigation-menu-item-after-content: none;
+$navigation-menu-item-hover-after-height: 1px;
+$navigation-menu-item-link-hover-color: $light-color;
+$navigation-menu-item-link-hover-background-color: transparent;
+$navigation-menu-item-hover-background-color: $link-color;
+$navigation-menu-item-link-color: $link-color;
+$navigation-menu-item-link-hover-before-content: none;
+$navigation-menu-item-active-hover-focus-background-color: transparent;
+$navigation-menu-item-color: $color-leveris-maya-3;
+$navigation-menu-item-responsive-height: $navigation-responsive-menu-item-height;
+$navigation-menu-item-padding: $size-s $size-m;
+
+$navigation-menu-pill-margin-left: $size-s;
+$navigation-menu-pill-background-color: transparent;
+$navigation-menu-pill-color: $color-leveris-onyx;
+$navigation-menu-pill-background-color: $color-leveris-maya-3;
+$navigation-menu-pill-border: 1px solid $color-leveris-maya-3;
+
+$navigation-breadcrumbs-after-content: '/';
+$navigation-breadcrumbs-after-padding: 0 $size-s;
+$navigation-breadcrumbs-after-background: none;
+$navigation-breadcrumbs-after-color: $grey-color-4;
+
+$navigation-logo-image-padding: $size-s $size-m;
+
+$navigation-sidebar-width: 280px;

@@ -1,0 +1,81 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-formatted-percentage render should be rendered with required props only 1`] = `
+<span
+  className="lib-percentage"
+>
+  0.00%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should render empty value element 1`] = `
+<span
+  className="lib-percentage"
+>
+  0.00%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder fixed decimals 1`] = `
+<span
+  className="lib-percentage"
+>
+  55.5000%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder fixed decimals 2`] = `
+<span
+  className="lib-percentage"
+>
+  55.5%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder with different decimals 1`] = `
+<span
+  className="lib-percentage"
+>
+  55.6%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder with different decimals 2`] = `
+<span
+  className="lib-percentage"
+>
+  55.56%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder with different decimals 3`] = `
+<span
+  className="lib-percentage"
+>
+  55.556%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should reneder with different decimals 4`] = `
+<span
+  className="lib-percentage"
+>
+  55.5556%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should show number amount 1`] = `
+<span
+  className="lib-percentage"
+>
+  55.50%
+</span>
+`;
+
+exports[`@leveris/library-formatted-percentage render should show string amount 1`] = `
+<span
+  className="lib-percentage"
+>
+  55.50%
+</span>
+`;

@@ -1,0 +1,31 @@
+@use './constants';
+
+$baseName: 'lib-navigation-tree-item-leaf';
+
+.#{$baseName} {
+  &:focus-within {
+    .#{$baseName}__icon {
+      background-color: constants.$navigation-sidebar-icon-selected-background-color;
+    }
+  }
+
+  &__title {
+
+    &_has-icon {
+      margin-left: constants.$navigation-sidebar-icon-margin-left;
+    }
+  }
+
+  &__icon {
+    width: constants.$navigation-sidebar-icon-width;
+    height: constants.$navigation-sidebar-icon-height;
+
+    &_selected {
+      background-color: constants.$navigation-sidebar-icon-selected-background-color;
+    }
+  }
+
+  &__additional-info {
+    margin-left: auto;
+  }
+}

@@ -1,0 +1,1574 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_DOWN_BLUE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-down-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_DOWN_BLUE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-down-blue lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_DOWN_BLUE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-down-blue lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_DOWN_BLUE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-down-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_DOWN_BLUE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-down-blue lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_BLUE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_BLUE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-blue lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_BLUE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-blue lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_BLUE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_BLUE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-blue lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_WHITE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_WHITE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-white lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_WHITE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-white lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_WHITE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ARROW_RIGHT_WHITE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_arrow-right-white lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_COMPANY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-company lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_COMPANY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-company lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_COMPANY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-company lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_COMPANY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-company lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_COMPANY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-company lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_MAN should be render 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-man lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_MAN should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-man lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_MAN should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-man lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_MAN should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-man lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_MAN should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-man lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_SELF_EMPLOYEE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-self-employee lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_SELF_EMPLOYEE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-self-employee lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_SELF_EMPLOYEE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-self-employee lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_SELF_EMPLOYEE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-self-employee lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_SELF_EMPLOYEE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-self-employee lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_UNI should be render 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-uni lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_UNI should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-uni lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_UNI should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-uni lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_UNI should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-uni lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_UNI should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-uni lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_WOMAN should be render 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-woman lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_WOMAN should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-woman lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_WOMAN should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-woman lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_WOMAN should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-woman lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.AVATAR_WOMAN should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_avatar-woman lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CHECK should be render 1`] = `
+<i
+  className="lib-icon lib-icon_check lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CHECK should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_check lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CHECK should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_check lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CHECK should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_check lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CHECK should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_check lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_BLUE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_close-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_BLUE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_close-blue lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_BLUE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_close-blue lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_BLUE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_close-blue lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_BLUE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_close-blue lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_WHITE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_close-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_WHITE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_close-white lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_WHITE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_close-white lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_WHITE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_close-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.CLOSE_WHITE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_close-white lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.COBORROWER should be render 1`] = `
+<i
+  className="lib-icon lib-icon_coborrower lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.COBORROWER should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_coborrower lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.COBORROWER should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_coborrower lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.COBORROWER should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_coborrower lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.COBORROWER should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_coborrower lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL should be render 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL_PRIMARY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_email-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL_PRIMARY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_email-primary lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL_PRIMARY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_email-primary lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL_PRIMARY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_email-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.EMAIL_PRIMARY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_email-primary lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ERROR should be render 1`] = `
+<i
+  className="lib-icon lib-icon_error lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ERROR should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_error lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ERROR should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_error lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ERROR should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_error lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.ERROR should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_error lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.INFO should be render 1`] = `
+<i
+  className="lib-icon lib-icon_info lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.INFO should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_info lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.INFO should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_info lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.INFO should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_info lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.INFO should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_info lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LATERAL_CHAIN should be render 1`] = `
+<i
+  className="lib-icon lib-icon_lateral-chain lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LATERAL_CHAIN should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_lateral-chain lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LATERAL_CHAIN should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_lateral-chain lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LATERAL_CHAIN should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_lateral-chain lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LATERAL_CHAIN should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_lateral-chain lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LIFE_INSURANCE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_life-insurance lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LIFE_INSURANCE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_life-insurance lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LIFE_INSURANCE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_life-insurance lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LIFE_INSURANCE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_life-insurance lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.LIFE_INSURANCE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_life-insurance lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_GMAIL should be render 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-gmail lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_GMAIL should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-gmail lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_GMAIL should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-gmail lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_GMAIL should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-gmail lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_GMAIL should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-gmail lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_OUTLOOK should be render 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-outlook lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_OUTLOOK should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-outlook lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_OUTLOOK should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-outlook lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_OUTLOOK should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-outlook lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_OUTLOOK should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-outlook lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_YAHOO should be render 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-yahoo lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_YAHOO should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-yahoo lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_YAHOO should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-yahoo lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_YAHOO should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-yahoo lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MAIL_PROVIDER_YAHOO should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_mail-provider-yahoo lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS should be render 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_DISABLED should be render 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-disabled lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_DISABLED should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-disabled lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_DISABLED should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-disabled lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_DISABLED should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-disabled lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_DISABLED should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-disabled lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_SECONDARY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-secondary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_SECONDARY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-secondary lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_SECONDARY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-secondary lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_SECONDARY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-secondary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.MORE_ACTIONS_SECONDARY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_more-actions-secondary lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_phone lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_phone lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_phone lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_phone lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_phone lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE_PRIMARY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_phone-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE_PRIMARY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_phone-primary lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE_PRIMARY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_phone-primary lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE_PRIMARY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_phone-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.PHONE_PRIMARY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_phone-primary lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POA_DOC should be render 1`] = `
+<i
+  className="lib-icon lib-icon_poa-doc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POA_DOC should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_poa-doc lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POA_DOC should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_poa-doc lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POA_DOC should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_poa-doc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POA_DOC should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_poa-doc lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION should be render 1`] = `
+<i
+  className="lib-icon lib-icon_position lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_position lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_position lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_position lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_position lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION_PRIMARY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_position-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION_PRIMARY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_position-primary lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION_PRIMARY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_position-primary lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION_PRIMARY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_position-primary lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.POSITION_PRIMARY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_position-primary lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.QUESTION_MARK_GREY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_question-mark-grey lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.QUESTION_MARK_GREY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_question-mark-grey lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.QUESTION_MARK_GREY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_question-mark-grey lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.QUESTION_MARK_GREY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_question-mark-grey lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.QUESTION_MARK_GREY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_question-mark-grey lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREEN should be render 1`] = `
+<i
+  className="lib-icon lib-icon_shield-green lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREEN should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_shield-green lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREEN should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_shield-green lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREEN should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_shield-green lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREEN should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_shield-green lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREY should be render 1`] = `
+<i
+  className="lib-icon lib-icon_shield-grey lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREY should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_shield-grey lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREY should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_shield-grey lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREY should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_shield-grey lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_GREY should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_shield-grey lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_ORANGE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_shield-orange lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_ORANGE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_shield-orange lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_ORANGE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_shield-orange lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_ORANGE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_shield-orange lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_ORANGE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_shield-orange lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_RED should be render 1`] = `
+<i
+  className="lib-icon lib-icon_shield-red lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_RED should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_shield-red lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_RED should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_shield-red lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_RED should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_shield-red lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SHIELD_RED should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_shield-red lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_ASC should be render 1`] = `
+<i
+  className="lib-icon lib-icon_sort-asc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_ASC should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_sort-asc lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_ASC should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_sort-asc lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_ASC should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_sort-asc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_ASC should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_sort-asc lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_DESC should be render 1`] = `
+<i
+  className="lib-icon lib-icon_sort-desc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_DESC should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_sort-desc lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_DESC should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_sort-desc lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_DESC should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_sort-desc lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.SORT_DESC should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_sort-desc lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_NEGATIVE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_status-negative lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_NEGATIVE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_status-negative lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_NEGATIVE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_status-negative lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_NEGATIVE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_status-negative lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_NEGATIVE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_status-negative lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_POSITIVE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_status-positive lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_POSITIVE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_status-positive lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_POSITIVE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_status-positive lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_POSITIVE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_status-positive lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_POSITIVE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_status-positive lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_UNKNOWN should be render 1`] = `
+<i
+  className="lib-icon lib-icon_status-unknown lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_UNKNOWN should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_status-unknown lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_UNKNOWN should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_status-unknown lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_UNKNOWN should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_status-unknown lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.STATUS_UNKNOWN should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_status-unknown lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.THREE_DOTS_WHITE should be render 1`] = `
+<i
+  className="lib-icon lib-icon_three-dots-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.THREE_DOTS_WHITE should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_three-dots-white lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.THREE_DOTS_WHITE should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_three-dots-white lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.THREE_DOTS_WHITE should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_three-dots-white lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.THREE_DOTS_WHITE should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_three-dots-white lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TICK should be render 1`] = `
+<i
+  className="lib-icon lib-icon_tick lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TICK should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_tick lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TICK should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_tick lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TICK should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_tick lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TICK should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_tick lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TRASH should be render 1`] = `
+<i
+  className="lib-icon lib-icon_trash lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TRASH should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_trash lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TRASH should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_trash lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TRASH should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_trash lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.TRASH should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_trash lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.WARNING should be render 1`] = `
+<i
+  className="lib-icon lib-icon_warning lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.WARNING should be render with size Icon.ICONS.large 1`] = `
+<i
+  className="lib-icon lib-icon_warning lib-icon_large lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.WARNING should be render with size Icon.ICONS.medium 1`] = `
+<i
+  className="lib-icon lib-icon_warning lib-icon_medium lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.WARNING should be render with size Icon.ICONS.small 1`] = `
+<i
+  className="lib-icon lib-icon_warning lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() Icon.ICONS.WARNING should be render with size Icon.ICONS.xsmall 1`] = `
+<i
+  className="lib-icon lib-icon_warning lib-icon_xsmall lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() should be render disabled 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover lib-icon_disabled"
+  disabled={true}
+/>
+`;
+
+exports[`@leveris/library-icon render() should be render failed 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+>
+  <i
+    className="lib-icon-overlay lib-icon-overlay_failed"
+  />
+</i>
+`;
+
+exports[`@leveris/library-icon render() should be render not verified 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+>
+  <i
+    className="lib-icon-overlay lib-icon-overlay_not-verified"
+  />
+</i>
+`;
+
+exports[`@leveris/library-icon render() should be render verified 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+>
+  <i
+    className="lib-icon-overlay lib-icon-overlay_verified"
+  />
+</i>
+`;
+
+exports[`@leveris/library-icon render() should be render without hover 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() should be render without props 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() should be used modifier 1`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover lib-icon_button"
+  disabled={false}
+/>
+`;
+
+exports[`@leveris/library-icon render() should be used modifier 2`] = `
+<i
+  className="lib-icon lib-icon_email lib-icon_small lib-icon_hover lib-icon_button"
+  disabled={false}
+/>
+`;

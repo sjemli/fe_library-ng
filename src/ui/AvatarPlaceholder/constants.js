@@ -1,0 +1,9 @@
+import Icon from '@leveris/library-icon'
+
+export const PLACEHOLDERS = {
+  M: Icon.ICONS.AVATAR_MAN,
+  F: Icon.ICONS.AVATAR_WOMAN,
+  U: Icon.ICONS.AVATAR_UNI,
+  ENTREPRENEUR: Icon.ICONS.AVATAR_SELF_EMPLOYEE,
+  BUSINESS: Icon.ICONS.AVATAR_COMPANY,
+}

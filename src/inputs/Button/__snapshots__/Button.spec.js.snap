@@ -1,0 +1,74 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Button /> render() Type Button should be button component dirty 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  type="button"
+>
+  Button
+</button>
+`;
+
+exports[`<Button /> render() Type Button should be button component submitting 1`] = `
+<button
+  className="inputs__button inputs__button_primary inputs__button_submitting"
+  disabled={true}
+  type="button"
+>
+  Submitting
+</button>
+`;
+
+exports[`<Button /> render() Type Button should be button rendered without props 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  type="button"
+>
+  Button
+</button>
+`;
+
+exports[`<Button /> render() Type Reset should be button rendered without props 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  type="reset"
+>
+  Button
+</button>
+`;
+
+exports[`<Button /> render() Type Submit should be button component dirty 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  type="submit"
+>
+  Button
+</button>
+`;
+
+exports[`<Button /> render() Type Submit should be button component submitting 1`] = `
+<button
+  className="inputs__button inputs__button_primary inputs__button_submitting"
+  disabled={true}
+  type="submit"
+>
+  Submitting
+</button>
+`;
+
+exports[`<Button /> render() Type Submit should be button rendered without props 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  disabled={true}
+  type="submit"
+>
+  Button
+</button>
+`;
+
+exports[`<Button /> render() should component be rendered without props 1`] = `
+<button
+  className="inputs__button inputs__button_primary"
+  type="button"
+/>
+`;

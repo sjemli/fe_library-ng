@@ -1,0 +1,68 @@
+@import '../breakpoints';
+
+@mixin screen($breakpoint: medium) {
+  $value: map-get($breakpoints, $breakpoint);
+
+  @if $value != null {
+    @media only screen and (min-width: $value) {
+      @content;
+    }
+  }
+
+  @else {
+    @media only screen and (min-width: $breakpoint) {
+      @content;
+    }
+  }
+}
+
+@mixin screen-max($breakpoint: medium) {
+  $value: map-get($breakpoints-max, $breakpoint);
+
+  @if $value != null {
+    @media only screen and (max-width: $value) {
+      @content;
+    }
+  }
+
+  @else {
+    @media only screen and (max-width: $breakpoint) {
+      @content;
+    }
+  }
+}
+
+@mixin screen-min-max($breakpoint-min: small, $breakpoint-max: medium) {
+  $min: map-get($breakpoints, $breakpoint-min);
+  $max: map-get($breakpoints-max, $breakpoint-max);
+
+  @if $min != null and $max != null {
+    @media only screen and (min-width: $min) and (max-width: $max) {
+      @content;
+    }
+  }
+
+  @else if $min != null and $max == null  {
+    @media only screen and (min-width: $min) and (max-width: $breakpoint-max) {
+      @content;
+    }
+  }
+
+  @else if $max != null and $min == null {
+    @media only screen and (min-width: $breakpoint-min) and (max-width: $max) {
+      @content;
+    }
+  }
+
+  @else  {
+    @media only screen and (min-width: $breakpoint-min) and (max-width: $breakpoint-max) {
+      @content;
+    }
+  }
+}
+
+@mixin print() {
+  @media print {
+    @content;
+  }
+}

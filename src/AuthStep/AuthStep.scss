@@ -1,0 +1,9 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-auth-step-block-name: "lib-auth-step";
+
+.#{$lib-auth-step-block-name} {
+  &__alert_wrong-value {
+    margin-bottom: $size-l;
+  }
+}

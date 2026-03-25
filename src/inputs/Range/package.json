@@ -1,0 +1,43 @@
+{
+  "name": "@leveris/library-range",
+  "version": "1.3.0",
+  "description": "Range input component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.3.0",
+    "@leveris/jest-config": "^3.6.0",
+    "@leveris/stylelint-config": "^1.1.0",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^1.61.0",
+    "@leveris/library-date-picker": "^1.12.0",
+    "@leveris/library-input": "^1.6.0",
+    "@leveris/library-money": "^1.6.0",
+    "@leveris/library-number": "^1.10.0",
+    "@leveris/library-select": "^1.13.0",
+    "@leveris/library-time-input": "^1.4.0",
+    "@leveris/library-utils": "^1.37.0"
+  }
+}

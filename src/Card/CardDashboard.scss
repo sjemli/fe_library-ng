@@ -1,0 +1,6 @@
+$blockName: 'lib-card-dashboard';
+
+.#{$blockName} {
+  display: flex;
+  flex-flow: row wrap;
+}

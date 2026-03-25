@@ -1,0 +1,202 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$block-name: 'lib-document';
+
+$document-box-border-color: #d6d6d6;
+$document-box-shadow: 0 3px 8px 0 rgba(0,0,0,0.16);
+$document-box-border-radius: 1px;
+$document-box-background-color: $light-color;
+$document-box-height: 665px;
+
+$document-header-padding: $size-s $size-m;
+$document-body-min-height: 250px;
+
+$docuemnt-preview-padding: $size-s 0 $size-m 0;
+$document-preview-border-top: 1px solid $document-box-border-color;
+$document-preview-inner-padding: $size-m $size-m $size-s;
+$document-preview-inner-big-padding: 0;
+
+$document-preview-big-padding: $size-s;
+$document-preview-big-border-top: 0;
+
+$document-preview-content-margin: $size-m;
+
+$document-preview-image-max-width: 100%;
+$document-preview-image-padding-bottom: $size-s;
+$document-preview-image-big-width: auto;
+$document-preview-image-big-max-height: 100%;
+$document-preview-image-big-margin: auto;
+
+$document-download-display: block;
+$document-download-normal-icon-path: '~@leveris/library-common/assets/icons/download-normal.svg' !default;
+$document-download-hover-icon-path: '~@leveris/library-common/assets/icons/download-hover.svg' !default;
+$document-download-padding-left: 20px;
+$document-download-margin-left: $size-m;
+$document-download-background-image: url($document-download-normal-icon-path);
+$document-download-background-hover-image: url($document-download-hover-icon-path);
+$document-download-background-position: 0 4px;
+$document-download-background-size: $size-m;
+$document-download-background-repeat: no-repeat;
+$document-download-big-margin: 0;
+
+$document-body-height: 528px;
+$document-body-border-top: 1px solid $document-box-border-color;
+
+$document-params-padding: $size-m $size-m 0;
+$document-params-border-top: 1px solid $document-box-border-color;
+$document-params-background-color: $grey-color-8;
+$document-params-big-width: 496px;
+$document-params-big-padding: $size-l;
+$document-params-big-border-top: 0;
+
+$document-footer-height: 73px;
+$document-footer-padding: $size-m;
+$docuemnt-footer-border-top: 1px solid $document-box-border-color;
+
+.#{$block-name} {
+  width: 100%;
+  border-radius: $document-box-border-radius;
+  box-shadow: $document-box-shadow;
+  background-color: $document-box-background-color;
+
+  &__header {
+    padding: $document-header-padding;
+
+    &-title {
+      @include heading-3;
+    }
+  }
+
+  &__body {
+    min-height: $document-body-min-height;
+  }
+
+  &__preview {
+    padding: $docuemnt-preview-padding;
+    border-top: $document-preview-border-top;
+
+    &-inner {
+      padding: $document-preview-inner-padding;
+    }
+
+    &-image {
+      display: block;
+      max-width: $document-preview-image-max-width;
+      padding-bottom: $document-preview-image-padding-bottom;
+    }
+
+    &-download {
+      display: block;
+      padding-left: $document-download-padding-left;
+      margin-left: $document-download-margin-left;
+      background-image: $document-download-background-image;
+      background-position: $document-download-background-position;
+      background-size: $document-download-background-size;
+      background-repeat: $document-download-background-repeat;
+
+      &:hover {
+        background-image: $document-download-background-hover-image;
+      }
+    }
+  }
+
+  &__params {
+    padding: $document-params-padding;
+    border-top: $document-params-border-top;
+    background-color: $document-params-background-color;
+  }
+
+  &__footer {
+    box-sizing: border-box;
+    height: $document-footer-height;
+    padding: $document-footer-padding;
+    border-top: $docuemnt-footer-border-top;
+  }
+
+  @include screen(small) {
+    height: $document-box-height;
+
+    &__body {
+      display: flex;
+      flex-flow: row-reverse;
+      box-sizing: border-box;
+      height: $document-body-height;
+      border-top: $document-body-border-top;
+    }
+
+    &__loading {
+      flex: 1;
+    }
+
+    &__params {
+      flex-grow: 0;
+      width: $document-params-big-width;
+      overflow-y: auto;
+      padding: $document-params-big-padding;
+      border-top: $document-params-big-border-top;
+    }
+
+    &__preview {
+      position: relative;
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      box-sizing: border-box;
+      height: 100%;
+      padding: $document-preview-big-padding;
+      border-top: $document-preview-big-border-top;
+
+      &-tabs {
+        flex: 0 1 auto;
+        margin-right: 100px;
+      }
+
+      &-content {
+        position: relative;
+        flex: 1 1 auto;
+        height: 100%;
+        margin: $document-preview-content-margin;
+      }
+
+      &-inner {
+        @include absolute(0,0,0,0);
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: $document-preview-inner-big-padding;
+      }
+
+      &-image {
+        width: $document-preview-image-big-width;
+        max-height: $document-preview-image-big-max-height;
+        margin: $document-preview-image-big-margin;
+      }
+
+      &-pdf-document {
+        @include absolute(0,0,0,0);
+        overflow: auto;
+      }
+
+      &-unsupported {
+        width: 100%;
+        height: 100%;
+      }
+
+      &-text-container {
+        height: 100%;
+      }
+
+      &-text-element {
+        height: 100%;
+      }
+
+      &-download {
+        @include absolute(16px, 24px);
+
+        margin: $document-download-big-margin;
+      }
+    }
+  }
+}

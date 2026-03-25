@@ -1,0 +1,46 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$block-name: 'rc-calendar-range';
+$rc-calendar-range-width: 502px;
+
+.#{$block-name} {
+  width: $rc-calendar-range-width;
+
+  .rc-calendar-in-range-cell,
+  .rc-calendar-selected-end-date,
+  .rc-calendar-selected-start-date {
+    background-color: $business-color-3;
+
+    .rc-calendar-date {
+      color: $light-color !important;
+      border-color: $business-color-2;
+      background-color: $business-color-3 !important;
+    }
+  }
+
+  .rc-calendar-range-middle {
+    display: none;
+  }
+
+  .rc-calendar-month-panel,
+  .rc-calendar-decade-panel,
+  .rc-calendar-year-panel {
+    top: 0;
+  }
+
+  .rc-calendar-body {
+    border-bottom-style: none;
+  }
+
+  .rc-calendar-footer {
+    &-btn {
+      padding: 0;
+    }
+
+    &.rc-calendar-range-bottom {
+      text-align: center;
+    }
+  }
+}
+

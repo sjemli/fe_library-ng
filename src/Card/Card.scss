@@ -1,0 +1,150 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import './mixins';
+
+$block-name: 'lib-card';
+$card-base-color: $light-color !default;
+// TODO change to $size-l with new breakpoints
+$card-gutter-width: $size-sm !default;
+$half-gutter-width: ($card-gutter-width / 2);
+$card-margin: $half-gutter-width !default;
+$card-border-radius: 0 !default;
+$card-box-shadow: 0 6px 12px 0 rgba(0, 0, 0, 0.04), 0 0 6px 0 rgba(0, 0, 0, 0.03) !default;
+$card-background-color: $card-base-color !default;
+$card-border: 2px solid $card-base-color !default;
+$card-min-height: 200px;
+
+.#{$block-name} {
+  &:not(&_no-animation) {
+    @include card-scale-up-animation;
+  }
+
+  @include color-modifiers;
+
+  align-self: normal;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: $card-min-height;
+  margin: $card-margin;
+  border: $card-border;
+  border-radius: $card-border-radius;
+  box-shadow: $card-box-shadow;
+  background-color: $card-background-color;
+
+  &__content {
+    display: flex;
+    flex-direction: row;
+    align-content: flex-start;
+    align-items: normal;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__load-status {
+    flex-grow: 1;
+  }
+
+  $third: (1/3) * 100%;
+  $two-thirds: (2/3) * 100%;
+  $fourth: (1/4) * 100%;
+  $three-fourths: (3/4) * 100%;
+  $fifth: (1/5) * 100%;
+  $two-fifths: (2/5) * 100%;
+  $three-fifths: (3/5) * 100%;
+  $four-fifths: (4/5) * 100%;
+
+  $w-half: calc(50% - #{$card-gutter-width});
+  $w-third: calc(#{$third} - #{$card-gutter-width});
+  $w-two-thirds: calc(#{$two-thirds} - #{$card-gutter-width});
+  $w-fourth: calc(#{$fourth} - #{$card-gutter-width});
+  $w-three-fourths: calc(#{$three-fourths} - #{$card-gutter-width});
+  $w-fifth: calc(#{$fifth} - #{$card-gutter-width});
+  $w-two-fifths: calc(#{$two-fifths} - #{$card-gutter-width});
+  $w-three-fifths: calc(#{$three-fifths} - #{$card-gutter-width});
+  $w-four-fifths: calc(#{$four-fifths} - #{$card-gutter-width});
+  $w-full: calc(100% - #{$card-gutter-width});
+
+  $max-width: $w-full;
+  $widget-width: 380px;
+
+  // TODO change with new breakpoints
+  &_width {
+    max-width: $w-full;
+
+    &-1 {
+      @include screen(small) {
+        min-width: $widget-width;
+        max-width: $w-half;
+      }
+
+      @include screen(medium) {
+        max-width: $w-third;
+      }
+
+      @include screen(large) {
+        max-width: $w-fourth;
+      }
+
+      @include screen(xlarge) {
+        max-width: $w-fifth;
+      }
+
+      // @include screen(largest) {
+      //   max-width: $w-fifth;
+      // }
+    }
+
+    &-2 {
+      @include screen(small) {
+        min-width: (($widget-width + $half-gutter-width) * 2);
+      }
+
+      @include screen(medium) {
+        max-width: $w-two-thirds;
+      }
+
+      @include screen(large) {
+        max-width: $w-half;
+      }
+
+      @include screen(xlarge) {
+        max-width: $w-two-fifths;
+      }
+
+      // @include screen(largest) {
+      //   max-width: $w-two-fifths;
+      // }
+    }
+
+    &-3 {
+      @include screen(large) {
+        min-width: (($widget-width + $half-gutter-width) * 3) + $half-gutter-width;
+        max-width: $w-three-fourths;
+      }
+
+      @include screen(xlarge) {
+        max-width: $w-three-fifths;
+      }
+
+      // @include screen(largest) {
+      //   max-width: $w-three-fifths;
+      // }
+    }
+
+    // &-4 {
+    //   @include screen(largest) {
+    //     min-width: (($widget-width + $half-gutter-width) * 4);
+    //     max-width: $w-four-fifths;
+    //   }
+    // }
+
+    &-5 {
+      min-width: $w-full;
+
+      // @include screen(largest) {
+      //   min-width: (($widget-width + $half-gutter-width) * 5);
+      // }
+    }
+  }
+}
+

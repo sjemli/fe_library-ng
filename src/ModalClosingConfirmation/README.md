@@ -1,0 +1,1 @@
+# Modal closing confirmation component

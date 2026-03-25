@@ -1,0 +1,17 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$base_classname: 'ldb-auth-verify-email';
+
+.#{$base_classname} {
+  @include login-box;
+
+  &__providers {
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    width: 70%;
+    margin: $size-xl auto $size-l;
+    margin-top: $size-xl;
+  }
+}

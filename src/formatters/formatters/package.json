@@ -1,0 +1,52 @@
+{
+  "name": "@leveris/library-formatters",
+  "version": "2.1.0",
+  "description": "Formatters functions",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENSED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.4.0",
+    "@leveris/jest-config": "^3.0.0",
+    "@leveris/library-input": "^1.0.0",
+    "@leveris/library-number": "^1.0.0",
+    "@leveris/platform-modules": "^1.0.0",
+    "@leveris/stylelint-config": "^1.1.0",
+    "connected-react-router": "6.3.2",
+    "react-test-renderer": "16.11.0",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^1.49.0",
+    "@leveris/library-connected-field": "^1.3.0",
+    "@leveris/library-formatted-currency": "^1.2.0",
+    "@leveris/library-formatted-date": "^1.2.0",
+    "@leveris/library-formatted-email": "^1.1.0",
+    "@leveris/library-formatted-message": "^1.2.1",
+    "@leveris/library-formatted-money-model": "^1.2.0",
+    "@leveris/library-formatted-pan": "^1.1.0",
+    "@leveris/library-formatted-percentage": "^1.2.0",
+    "@leveris/library-status": "^1.9.2",
+    "@leveris/library-utils": "^1.44.0",
+    "@leveris/platform-router": "^2.0.1"
+  }
+}

@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<SectionHeader /> render() should be rendered without props:       
+      <div
+        className="lib-section-header"
+      >
+        <h4>
+          Label
+        </h4>
+        <Line />
+      </div> 1`] = `
+<div
+  className="lib-section-header"
+>
+  <h4>
+    Label
+  </h4>
+  <Line />
+</div>
+`;

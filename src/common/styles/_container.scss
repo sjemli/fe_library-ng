@@ -1,0 +1,26 @@
+$container-unitless-column-width: 116.83 !default; // grid for widgets from design
+$container-unitless-grid-column-gap: 16 !default;
+$container-unit: 1px !default; // multiply unitless by 1unit - do not add, creates string.
+$container-unit-divisor: 1 !default; // for px use 1, for rem - set rem on html
+$container-column-width: ($container-unitless-column-width / $container-unit-divisor ) * $container-unit !default;
+$container-grid-column-gap: ($container-unitless-grid-column-gap / $container-unit-divisor) * $container-unit !default;
+
+@function unitlessColumns($columns: 1, $column-width: $container-unitless-column-width, $column-grid-gap: $container-unitless-grid-column-gap) {
+  @return ($column-width * $columns) + (($columns - 1) * $column-grid-gap)
+}
+
+$container-unitless-width-xsmall: unitlessColumns(3) !default; // 382.49
+$container-unitless-width-small: unitlessColumns(6) !default; // 780.98
+$container-unitless-width-medium: unitlessColumns(9) !default; // 1179.47
+$container-unitless-width-large: unitlessColumns(12) !default; // 1577.96
+$container-unitless-width-xlarge: unitlessColumns(15) !default; // 1976.45
+
+@function containerUnit($unitless-width, $unit-divisor: $container-unit-divisor, $unit:$container-unit) {
+  @return ($unitless-width / $unit-divisor) * $unit
+}
+
+$container-width-xsmall: containerUnit($container-unitless-width-xsmall) !default; // >= 382.49px
+$container-width-small: containerUnit($container-unitless-width-small) !default; // 780.98px
+$container-width-medium: containerUnit($container-unitless-width-medium) !default; // 1179.47px
+$container-width-large: containerUnit($container-unitless-width-large) !default; // 1577.96px
+$container-width-xlarge: containerUnit($container-unitless-width-xlarge) !default; // 1976.45px

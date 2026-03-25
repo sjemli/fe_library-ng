@@ -1,0 +1,30 @@
+@import '../constants';
+@import '~compass-mixins/lib/compass/css3/_border-radius.scss';
+
+$label-radius: 12px !default;
+$label-default-background-color: #8e24aa;
+$label-default-text-color: $light-color;
+
+$text-label-font-family: $default-font-family !default;
+$text-label-size: $font-size-xs !default;
+$text-label-weight: $font-weight-bold !default;
+$text-label-line-height: $size-sm !default;
+
+@mixin label($radius: $label-radius, $background-color: $label-default-background-color, $text-color: $label-default-text-color) {
+  @include border-radius($radius);
+
+  display: inline-block;
+  padding: 0 8px;
+  margin-right: 8px;
+  color: $text-color;
+  background-color: $background-color;
+}
+
+@mixin text-label($color) {
+  font-family: $text-label-font-family;
+  font-size: $text-label-size;
+  font-weight: $text-label-weight;
+  color: $color;
+  line-height: $text-label-line-height;
+  text-transform: uppercase;
+}

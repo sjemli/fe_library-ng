@@ -1,0 +1,21 @@
+@import '~@leveris/library-common/styles/constants';
+
+$navigation-base-name: "navigation";
+$navigation-background-color: $business-color-2 !default;
+$navigation-background-height: $size-3xl !default;
+$navigation-background-width: 100% !default;
+$navigation-background-after-clear: both !default;
+
+$navigation-dropdown-caret-size: 4px !default;
+
+$navigation-menu-background-color: $light-color !default;
+$navigation-menu-background-hover-color: $business-color-2 !default;
+$navigation-menu-text-color: $grey-color-2 !default;
+$navigation-menu-text-hover-color: $light-color !default;
+
+$navigation-responsive-menu-background-color: $business-color-2 !default;
+$navigation-responsive-menu-padding: 0 $content-horizontal-padding $size-m !default;
+$navigation-responsive-menu-background-hover-color: #167aba !default;
+$navigation-responsive-menu-text-color: #fff !default;
+$navigation-responsive-menu-item-font-size: $size-sm !default;
+$navigation-responsive-menu-item-line-height: $size-xl !default;

@@ -1,0 +1,38 @@
+{
+  "name": "@leveris/library-validation-message",
+  "version": "1.2.1",
+  "description": "Validation message library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/library-dll": "^3.3.0",
+    "@leveris/stylelint-config": "latest",
+    "@storybook/addon-knobs": "^3.4.8",
+    "@storybook/react": "^3.4.8",
+    "prop-types": "^15.6.2",
+    "react": "^16.4.1",
+    "react-intl": "^2.4.0",
+    "rimraf": "^2.6.2",
+    "storybook-addon-jsx": "^5.3.0"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.5.0",
+    "@leveris/library-utils": "^2.0.3"
+  }
+}

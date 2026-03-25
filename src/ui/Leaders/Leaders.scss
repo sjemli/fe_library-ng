@@ -1,0 +1,53 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$leader-display: flex !default;
+$leader-margin-bottom: $size-sm !default;
+$leader-font-size: $font-size-m !default;
+$leader-color: rgba(0,0,0,0.07) !default;
+$leader-line-height: 18px !default;
+$leader-border-color: rgba(0, 0, 0, 0.04) !default;
+$leader-border-bottom: $border-width-normal solid !default;
+$leader-flex-wrap: wrap !default;
+
+$leader-label-color: $color-black !default;
+$leader-label-padding-right: $size-sm !default;
+
+$leader-value-color: $color-black !default;
+
+$leader-value-font-weight: $font-weight-semibold !default;
+$leader-value-text-align: right !default;
+$leader-value-flex: 1 !default;
+$leader-value-line-height: $leader-line-height !default;
+
+$leader-word-break: break-word !default;
+
+.leader {
+  display: $leader-display;
+  flex-wrap: $leader-flex-wrap;
+  margin-bottom: $leader-margin-bottom;
+  font-size: $leader-font-size;
+  color: $leader-color;
+  line-height: $leader-line-height;
+  border-color: $leader-border-color;
+  border-bottom: $leader-border-bottom;
+
+  &-label {
+    padding-right: $leader-label-padding-right;
+    color: $leader-label-color;
+    word-break: $leader-word-break;
+  }
+
+  &-value {
+    flex: $leader-value-flex;
+    align-self: flex-end;
+    font-weight: $leader-value-font-weight;
+    color: $leader-value-color;
+    text-align: $leader-value-text-align;
+    word-break: $leader-word-break;
+
+    .anchor,
+    .lib-record-status {
+      line-height: $leader-value-line-height;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+@import '~@leveris/library-ui-modal-box/constants';
+
+$ldb-lib-modal-widget: "ldb-lib-modal-widget";
+
+.#{$ldb-lib-modal-widget} {
+  &_width {
+    &-small {
+      max-width: $ldb-lib-modal-box-small-size;
+    }
+
+    &-medium {
+      max-width: $ldb-lib-modal-box-medium-size;
+    }
+
+    &-large {
+      max-width: $ldb-lib-modal-box-large-size;
+    }
+
+    &-xlarge {
+      max-width: $ldb-lib-modal-box-xlarge-size;
+    }
+  }
+}

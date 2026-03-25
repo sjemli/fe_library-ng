@@ -1,0 +1,37 @@
+@import '../constants';
+
+@mixin leaders() {
+  padding: 0;
+  overflow-x: hidden;
+  list-style: none;
+
+  li {
+    padding: $size-s 0;
+
+    &:after {
+      float: left;
+      width: 0;
+      white-space: nowrap;
+      color: $grey-color-5;
+      content: ". . . . . . . . . . . . . . . . . . . . " ". . . . . . . . . . . . . . . . . . . . " ". . . . . . . . . . . . . . . . . . . . " ". . . . . . . . . . . . . . . . . . . . ";
+    }
+
+    & > span {
+      background-color: white;
+      white-space: nowrap;
+    }
+
+    & > span:first-child {
+      padding-right: 0.33em;
+    }
+
+    & > span:last-child {
+      font-weight: 600;
+      float: right;
+      padding-left: 0.33em;
+      position: relative;
+      z-index: ldb-map-get($z-index, base);
+      overflow: hidden;
+    }
+  }
+}

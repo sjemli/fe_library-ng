@@ -1,0 +1,50 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$block-name: 'lib-filemultiupload-file-list';
+
+$table-tbody-border-bottom: $border-width-normal solid $grey-color-5 !default;
+$table-row-text: $grey-color-3 !default;
+$table-cell-name-padding-left: 0.5*$size-xs !default;
+$table-cell-name-error-min-width: $size-2-xl !default;
+$table-cell-icon-padding-left: $size-xs !default;
+$table-cell-name-text-word-break: break-word !default;
+$table-row-error-background-color: #ffeff1 !default;
+$table-row-icon-width: $size-s !default;
+
+.#{$block-name} {
+  &__tbody {
+    border-top: $table-tbody-border-bottom;
+  }
+
+  &__row_error.lib-table__tr {
+    background-color: $table-row-error-background-color;
+  }
+
+  &__cell {
+    &_icon.lib-table__td {
+      min-width: $table-row-icon-width;
+      width: $table-row-icon-width;
+      padding-right: 0;
+      padding-left: $table-cell-icon-padding-left;
+    }
+
+    &_name.lib-table__td {
+      color: $table-row-text;
+      padding-left: $table-cell-name-padding-left;
+      font-weight: $font-weight-bold;
+      word-break: $table-cell-name-text-word-break;
+    }
+
+    &_buttons.lib-table__td {
+      padding-right: 0;
+    }
+  }
+
+  &__error-message {
+    color: $danger-color;
+  }
+
+  &__button_delete {
+    padding-right: 0;
+  }
+}

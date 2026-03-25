@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Pending /> render() should be rendered without props 1`] = `
+<div
+  className="bounce-pending"
+>
+  <div
+    className="bounce-pending__bounce bounce-pending__bounce-first"
+  />
+  <div
+    className="bounce-pending__bounce bounce-pending__bounce-second"
+  />
+  <div
+    className="bounce-pending__bounce bounce-pending__bounce-third"
+  />
+</div>
+`;

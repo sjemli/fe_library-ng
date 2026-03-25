@@ -1,0 +1,165 @@
+// Leveris sizes palette
+$size-leveris-base: 4px;
+
+$size-leveris-1: $size-leveris-base;          // 4px
+$size-leveris-2: (2 * $size-leveris-base);    // 8px
+$size-leveris-3: (3 * $size-leveris-base);    // 12px
+$size-leveris-4: (4 * $size-leveris-base);    // 16px
+$size-leveris-5: (5 * $size-leveris-base);    // 20px
+$size-leveris-6: (6 * $size-leveris-base);    // 24px
+$size-leveris-8: (8 * $size-leveris-base);    // 32px
+$size-leveris-10: (10 * $size-leveris-base);  // 40px
+$size-leveris-12: (12 * $size-leveris-base);  // 48px
+$size-leveris-20: (20 * $size-leveris-base);  // 80px
+$size-leveris-40: (40 * $size-leveris-base);  // 160px
+$size-leveris-60: (60 * $size-leveris-base);  // 240px
+$size-leveris-80: (80 * $size-leveris-base);  // 320px
+$size-leveris-120: (120 * $size-leveris-base);// 480px
+
+// Leveris primary palette
+$color-leveris-bawn: #fff;
+$color-leveris-onyx: #272729;
+$color-leveris-black: #000;
+
+$color-leveris-grayscale-0: #fff;
+$color-leveris-grayscale-1: #f8f8f8;
+$color-leveris-grayscale-2: #e9e9e9;
+$color-leveris-grayscale-3: #d6d6d6;
+$color-leveris-grayscale-4: #bbbbbb;
+$color-leveris-grayscale-5: #9c9c9c;
+$color-leveris-grayscale-6: #7d7d7d;
+$color-leveris-grayscale-7: #666666;
+$color-leveris-grayscale-8: #272729;
+$color-leveris-grayscale-9: #000;
+
+$color-leveris-maya-1: #eff9ff;
+$color-leveris-maya-2: #bdedff;
+$color-leveris-maya-3: #66d5ff;
+$color-leveris-maya-4: #5bc4f5;
+$color-leveris-maya-5: #2397da;
+$color-leveris-maya-6: #0377bb;
+$color-leveris-maya-7: #0068a8;
+$color-leveris-maya-8: #00406d;
+
+// Leveris secondary palette
+$color-leveris-red-1: #ffeff1;
+$color-leveris-red-2: #ffc5c7;
+$color-leveris-red-3: #ff99a3;
+$color-leveris-red-4: #f56776;
+$color-leveris-red-5: #e23f4f;
+$color-leveris-red-6: #d72335;
+$color-leveris-red-7: #c81b2b;
+$color-leveris-red-8: #8c0714;
+
+$color-leveris-green-1: #ddf6f1;
+$color-leveris-green-2: #84e3cc;
+$color-leveris-green-3: #4fceaf;
+$color-leveris-green-4: #00be9a;
+$color-leveris-green-5: #05aa8b;
+$color-leveris-green-6: #00876d;
+$color-leveris-green-7: #006c58;
+$color-leveris-green-8: #004437;
+
+$color-leveris-orange-1: #fcece1;
+$color-leveris-orange-2: #ffd1b7;
+$color-leveris-orange-3: #ffb184;
+$color-leveris-orange-4: #ff8c50;
+$color-leveris-orange-5: #f66f27;
+$color-leveris-orange-6: #d6530e;
+$color-leveris-orange-7: #923c17;
+$color-leveris-orange-8: #622a11;
+
+$color-leveris-yellow-1: #feffe6;
+$color-leveris-yellow-2: #f2ffa3;
+$color-leveris-yellow-3: #ecf170;
+$color-leveris-yellow-4: #d4da41;
+$color-leveris-yellow-5: #c0c632;
+$color-leveris-yellow-6: #9da21d;
+$color-leveris-yellow-7: #7d820a;
+$color-leveris-yellow-8: #4d5100;
+
+$color-leveris-purple-1: #f0eafa;
+$color-leveris-purple-2: #c8b3ee;
+$color-leveris-purple-3: #a78cd7;
+$color-leveris-purple-4: #9366cc;
+$color-leveris-purple-5: #7650b9;
+$color-leveris-purple-6: #6138aa;
+$color-leveris-purple-7: #421a90;
+$color-leveris-purple-8: #2e1a55;
+
+$color-leveris-sea-1: #eaf6fc;
+$color-leveris-sea-2: #c9e4f0;
+$color-leveris-sea-3: #a5d1e5;
+$color-leveris-sea-4: #7bbad7;
+$color-leveris-sea-5: #4e9dc2;
+$color-leveris-sea-6: #317ca3;
+$color-leveris-sea-7: #215e86;
+$color-leveris-sea-8: #0b3957;
+
+$color-leveris-teal-1: #e3f9ff;
+$color-leveris-teal-2: #b9d8e0;
+$color-leveris-teal-3: #7bb8c7;
+$color-leveris-teal-4: #0096a9;
+$color-leveris-teal-5: #3b7c8a;
+$color-leveris-teal-6: #2a6572;
+$color-leveris-teal-7: #1a4752;
+$color-leveris-teal-8: #0a2f38;
+
+// Leveris transparency
+$color-leveris-transparency: 24%;
+
+// Leveris fonts
+$font-leveris-heading: "Barlow", sans-serif;
+$font-leveris-heading-thin: 300;
+$font-leveris-heading-normal: 500;
+$font-leveris-heading-bold: 600;
+
+$font-leveris-heading-letter-spacing: 1px;
+
+$font-leveris-default: 'Open Sans', sans-serif;
+$font-leveris-default-normal: 400;
+$font-leveris-default-bold: 600;
+
+// Leveris font-sizes
+$font-size-leveris-base: 14px;
+
+$font-size-leveris-1: 12px; // pairs with $line-height-leveris-1, works on all
+$font-size-leveris-2: 14px;
+$font-size-leveris-3: 16px;
+$font-size-leveris-4: 18px;
+$font-size-leveris-5: 20px;
+
+$font-size-leveris-6: 22px;
+$font-size-leveris-7: 24px;
+$font-size-leveris-8: 28px;
+$font-size-leveris-9: 32px;
+$font-size-leveris-10: 38px;
+
+$font-size-leveris-11: 46px;
+$font-size-leveris-12: 48px;
+$font-size-leveris-13: 54px;
+
+// Display font-sizes, line height = 1
+$font-size-leveris-d1: 62px;
+$font-size-leveris-d2: 76px;
+$font-size-leveris-d3: 86px;
+$font-size-leveris-d4: 120px;
+
+/*
+
+$line-height-leveris-1: 16px; // pairs with $font-size-leveris-1, works on all
+$line-height-leveris-2: 18px;
+$line-height-leveris-3: 22px;
+$line-height-leveris-4: 24px;
+$line-height-leveris-5: 26px;
+
+$line-height-leveris-6: 28px;
+$line-height-leveris-7: 30px;
+$line-height-leveris-8: 34px;
+$line-height-leveris-9: 38px;
+$line-height-leveris-10: 44px;
+
+$line-height-leveris-11: 52px;
+$line-height-leveris-12: 58px;
+$line-height-leveris-13: 64px;
+*/

@@ -1,0 +1,21 @@
+@import './constants';
+
+@mixin page-heading() {
+  padding-top: $ldb-bo-page-heading-padding-top;
+  margin-bottom: $ldb-bo-page-heading-margin-bottom;
+
+  & h1 {
+    @include heading-1;
+    @include page-heading-text;
+  }
+}
+
+@mixin page-heading-text {
+  padding: $page-heading-text-padding;
+  color: $page-heading-text-color;
+  word-break: break-word;
+}
+
+@mixin page-content($withPadding: false) {
+  padding: 0;
+}

@@ -1,0 +1,29 @@
+@import '~@leveris/library-common/styles/constants';
+
+$page-widths: (
+  xsmall: 100%,
+  small: 100%,
+  medium: 100%,
+  large: $container-width-large,
+  xlarge: $container-width-xlarge,
+);
+
+$content-page-offset: 120px !default;
+$maximal-content-view-port: 1920px !default;
+
+$ldb-bo-content-horizontal-padding: $content-horizontal-padding !default;
+$ldb-bo-content-margin: auto !default;
+
+$ldb-bo-content-xsmall-screen-max-width: map-get($page-widths, xsmall) !default;
+$ldb-bo-content-small-screen-max-width: map-get($page-widths, small) !default;
+$ldb-bo-content-medium-screen-max-width: map-get($page-widths, medium) !default;
+$ldb-bo-content-large-screen-max-width: map-get($page-widths, large) !default;
+$ldb-bo-content-xlarge-screen-max-width: map-get($page-widths, xlarge) !default;
+
+$ldb-bo-breadcrumbs-margin: $size-xl auto $size-xs !default;
+$ldb-bo-breadcrumbs-padding: 0 !default;
+$ldb-bo-breadcrumbs-small-screen-padding: $ldb-bo-breadcrumbs-padding !default;
+$ldb-bo-breadcrumbs-large-screen-padding: $ldb-bo-breadcrumbs-padding !default;
+
+$ldb-bo-footer-height: 80px !default;
+$ldb-bo-footer-background-color: transparent !default;

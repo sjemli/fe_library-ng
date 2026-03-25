@@ -1,0 +1,37 @@
+{
+  "name": "@leveris/library-tree",
+  "version": "1.1.0",
+  "description": "Generic tree component",
+  "main": "index.js",
+  "repository": "git@git.finfactory.com:fe_library-ng",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/library-dll": "^4.0.0",
+    "@leveris/stylelint-config": "latest"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.21.0",
+    "@leveris/library-utils": "^2.8.0",
+    "@leveris/library-icon": "^1.21.0"
+  }
+}

@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SearchNotFound should be rendered withoud props 1`] = `
+<div
+  className="search-not-found"
+>
+  <div
+    className="search-not-found__icon"
+  />
+  <div
+    className="search-not-found__text"
+  >
+    <InjectIntl(FormattedMessage)
+      defaultMessage="No results found"
+      description="No results found"
+      id="ldb.bo.library.searchNotFound.noResultsFound"
+    />
+  </div>
+</div>
+`;
+
+exports[`SearchNotFound should change message 1`] = `
+<div
+  className="search-not-found"
+>
+  <div
+    className="search-not-found__icon"
+  />
+  <div
+    className="search-not-found__text"
+  >
+    Not found text
+  </div>
+</div>
+`;

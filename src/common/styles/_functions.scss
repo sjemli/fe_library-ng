@@ -1,0 +1,32 @@
+// TODO - Refactor usage to  `get` function
+@function ldb-map-get($map, $key) {
+  @if not map-has-key($map, $key) {
+    @error 'There is no key named `#{$key}` in `#{$map}`. '
+      + 'Please choose one of existing or create a new key. '
+      + 'Existing keys: #{map-keys($map)}.';
+  }
+
+  @return map-get($map, $key);
+}
+
+@function get($map, $key) {
+  @if not map-has-key($map, $key) {
+    @error 'There is no key named `#{$key}` in `#{$map}`. '
+      + 'Please choose one of existing or create a new key. '
+      + 'Existing keys: #{map-keys($map)}.';
+  }
+
+  @return map-get($map, $key);
+}
+
+@function columns($columns: 1) {
+  @return ($container-column-width * $columns) + (($columns - 1) * $container-grid-column-gap);
+}
+
+@function list($map) {
+  @return map-keys($map);
+}
+
+@function z-index($key) {
+  @return get($z-index, $key);
+}

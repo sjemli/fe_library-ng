@@ -1,0 +1,136 @@
+@import '~@leveris/library-common/styles/_constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$base-class-name: 'anchor';
+
+$anchor-cursor: pointer !default;
+$anchor-color: $link-color !default;
+$anchor-font-weight: inherit !default;
+$anchor-text-decoration: none !default;
+$anchor-line-height: 24px !default;
+$anchor-border: none !default;
+$anchor-box-shadow: none !default;
+$anchor-box-sizing: border-box !default;
+
+$anchor-focus-text-shadow: 0 0 8px rgba(28,140,236,0.5) !default;
+$anchor-active-color: $business-color-5 !default;
+$anchor-hover-color: $business-color-5 !default;
+
+$anchor-disabled-color: $grey-color-4 !default;
+$anchor-disabled-cursor: not-allowed !default;
+$anchor-disabled-text-shadow: none !default;
+
+$anchor-upercase-text-transform: uppercase !default;
+
+$anchor-alert-color: $danger-color !default;
+$anchor-alert-focus-color: $danger-color !default;
+$anchor-alert-focus-text-shadow: 0 0 8px rgba(241,8,80,0.45) !default;
+$anchor-alert-active-color: $danger-color !default;
+$anchor-alert-hover-color: $color-red-hover !default;
+
+$anchor-button-width: 140px !default;
+$anchor-button-vertical-padding: ($inputs-button-height - $inputs-button-line-height) / 2 !default;
+
+.#{$base-class-name} {
+  box-sizing: $anchor-box-sizing;
+  font-weight: $anchor-font-weight;
+  color: $anchor-color;
+  line-height: $anchor-line-height;
+  text-decoration: $anchor-text-decoration;
+  border: $anchor-border;
+  box-shadow: $anchor-box-shadow;
+  cursor: $anchor-cursor;
+
+  &:focus {
+    text-shadow: $anchor-focus-text-shadow;
+  }
+
+  &:active {
+    color: $anchor-active-color;
+  }
+
+  &:hover {
+    color: $anchor-hover-color;
+  }
+
+  &_alert,
+  &_danger {
+    color: $danger-color;
+
+    &:focus {
+      color: $anchor-alert-focus-color;
+      text-shadow: $anchor-alert-focus-text-shadow;
+    }
+
+    &:active {
+      color: $anchor-alert-active-color;
+    }
+
+    &:hover {
+      color: $anchor-alert-hover-color;
+    }
+  }
+
+  &_uppercase {
+    text-transform: $anchor-upercase-text-transform;
+  }
+
+  &_table_action_link {
+    text-transform: $anchor-upercase-text-transform;
+    margin-right: $size-s;
+    font-weight: $font-weight-bold;
+
+    &:last-child {
+      margin-right: 0
+    }
+  }
+
+  &_button {
+    @include button;
+
+    display: inline-block;
+    min-width: $anchor-button-width;
+    padding-top: $anchor-button-vertical-padding;
+    padding-bottom: $anchor-button-vertical-padding;
+
+    &.#{$base-class-name} {
+      &_primary {
+        @include button-primary;
+      }
+
+      &_primary.#{$base-class-name}_disabled {
+        @include button-primary-disabled;
+      }
+
+      &_secondary {
+        @include button-secondary;
+      }
+
+      &_secondary.#{$base-class-name}_disabled {
+        @include button-secondary-disabled;
+      }
+
+      &_alert {
+        @include button-alert;
+      }
+
+      &_alert.#{$base-class-name}_disabled {
+        @include button-alert-disabled;
+      }
+
+      &_link {
+        @include button-link;
+      }
+
+      &_link.#{$base-class-name}_disabled {
+        @include button-link-disabled;
+      }
+    }
+  }
+
+  &_disabled, &_disabled:hover, &_disabled:active, &_disabled:focus {
+    color: $anchor-disabled-color;
+    cursor: $anchor-disabled-cursor;
+    text-shadow: $anchor-disabled-text-shadow;
+  }
+}

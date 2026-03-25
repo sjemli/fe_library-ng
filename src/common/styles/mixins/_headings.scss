@@ -1,0 +1,65 @@
+@import '../constants';
+
+$heading1-size: $font-size-3xl !default;
+$heading1-line-height: $size-3xl !default;
+
+$heading2-size: $font-size-2xl !default;
+$heading2-line-height: $size-3xl !default;
+
+$heading3-size: $font-size-xl !default;
+$heading3-line-height: $size-xl !default;
+
+$heading4-size: $font-size-l !default;
+$heading4-line-height: 24px !default;
+
+$heading5-size: 22px !default;
+$heading5-line-height: $heading5-size + $line-height-increment !default;
+
+// deprecated
+$heading1-weight: $heading-weight;
+
+@mixin heading($size, $line-height) {
+  font-family: $font-family-heading;
+  padding: 8px 0;
+  margin: 0;
+  font-size: $size;
+  font-weight: $heading-weight;
+  color: $heading-color;
+  line-height: $line-height;
+  letter-spacing: $heading-letter-spacing;
+}
+
+@mixin heading-1 {
+  @include heading(
+    $heading1-size,
+    $heading1-line-height
+  );
+}
+
+@mixin heading-2 {
+  @include heading(
+    $heading2-size,
+    $heading2-line-height
+  );
+}
+
+@mixin heading-3 {
+  @include heading(
+    $heading3-size,
+    $heading3-line-height
+  );
+}
+
+@mixin heading-4 {
+  @include heading(
+    $heading4-size,
+    $heading4-line-height
+  );
+}
+
+@mixin heading-5 {
+  @include heading(
+    $heading5-size,
+    $heading5-line-height
+  );
+}

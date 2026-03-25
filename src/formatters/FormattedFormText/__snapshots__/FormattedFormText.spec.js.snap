@@ -1,0 +1,252 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-formatted-form-text render should be render initialValue or value 1`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    Value
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render initialValue or value 2`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    <span>
+      Value
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render initialValue or value 3`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render use own className 1`] = `
+<div
+  className="lib-formatted-form-text my-own-class-name"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render use own className 2`] = `
+<div
+  className="lib-formatted-form-text my-own-class-name"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    <span>
+      Value
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render use own className 3`] = `
+<div
+  className="lib-formatted-form-text my-own-class-name"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    <span>
+      Value
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render with required props only 1`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render with required props only 2`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    <span>
+      Label
+    </span>
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be render with required props only 3`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  />
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set initialValue 1`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    Value
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set initialValue 2`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    <span>
+      Value
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set initialValue 3`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set value 1`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    Value
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set value 2`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  >
+    <span>
+      Value
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-formatted-form-text render should be set value 3`] = `
+<div
+  className="lib-formatted-form-text"
+>
+  <div
+    className="lib-formatted-form-text__label"
+  >
+    Label
+  </div>
+  <div
+    className="lib-formatted-form-text__text"
+  />
+</div>
+`;

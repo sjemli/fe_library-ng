@@ -1,0 +1,152 @@
+@import "@leveris/library-common/styles/_constants.scss";
+@import "@leveris/library-common/styles/mixins/_mixins.scss";
+
+$inputs-radio-group-base-name: "radio-group" !default;
+
+$inputs-radio-group-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-radio-group-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+$inputs-radio-group-label-container-flex: 0 0 100%;
+
+$inputs-radio-group-label-display: $inputs-label-display !default;
+$inputs-radio-group-label-font: $inputs-label-font !default;
+$inputs-radio-group-label-font-size: $inputs-label-font-size !default;
+$inputs-radio-group-label-font-weight: $inputs-label-font-weight !default;
+$inputs-radio-group-label-line-height: $inputs-label-line-height !default;
+
+$inputs-radio-group-secondary-label-display: $inputs-secondary-label-display !default;
+$inputs-radio-group-secondary-label-font: $inputs-secondary-label-font !default;
+$inputs-radio-group-secondary-label-font-size: $inputs-secondary-label-font-size !default;
+$inputs-radio-group-secondary-label-font-weight: $inputs-secondary-label-font-weight !default;
+$inputs-radio-group-secondary-label-line-height: $inputs-secondary-label-line-height !default;
+
+$inputs-radio-group-validation-container-min-height: $inputs-validation-container-min-height !default;
+$inputs-radio-group-validation-message-margin-top: $inputs-validation-message-margin-top !default;
+
+$inputs-radio-group-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+
+$inputs-radio-group-label-display-inline: $inputs-label-display-inline !default;
+$inputs-radio-group-label-inline-text-align: $inputs-label-inline-text-align !default;
+$inputs-radio-group-label-inline-margin-right: $inputs-label-inline-margin-right !default;
+$inputs-radio-group-inline-label-container-width: $inputs-label-inline-width !default;
+$inputs-radio-group-label-inline-vertical-align: $inputs-label-inline-vertical-align !default;
+
+$inputs-radio-group-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-radio-group-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+/* stylelint-disable-next-line max-line-length */
+$inputs-radio-group-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+/* stylelint-disable-next-line max-line-length */
+$inputs-radio-group-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-radio-group-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-radio-group-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-radio-group-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-radio-group-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-radio-group-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-radio-group-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+.#{$inputs-radio-group-base-name} {
+  &_button {
+    display: block;
+
+    @include screen(xsmall) {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__group {
+    margin-bottom: $inputs-radio-group-group-margin-bottom;
+  }
+
+  &__label-container {
+    flex: $inputs-radio-group-label-container-flex;
+    margin-bottom: $inputs-radio-group-label-container-margin-bottom;
+  }
+
+  &__label {
+    display: $inputs-radio-group-label-display;
+    font-family: $inputs-radio-group-label-font;
+    font-size: $inputs-radio-group-label-font-size;
+    font-weight: $inputs-radio-group-label-font-weight;
+    line-height: $inputs-radio-group-label-line-height;
+  }
+
+  &__secondary-label {
+    display: $inputs-radio-group-secondary-label-display;
+    font-family: $inputs-radio-group-secondary-label-font;
+    font-size: $inputs-radio-group-secondary-label-font-size;
+    font-weight: $inputs-radio-group-secondary-label-font-weight;
+    line-height: $inputs-radio-group-secondary-label-line-height;
+  }
+
+  &__validation-container {
+    min-height: $inputs-radio-group-validation-container-min-height;
+
+    .validation-message {
+      margin-top: $inputs-radio-group-validation-message-margin-top;
+    }
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-radio-group-base-name}__group {
+    display: flex;
+    margin-bottom: $inputs-radio-group-group-inline-margin-bottom;
+  }
+
+  .#{$inputs-radio-group-base-name}_simple {
+    label {
+      height: auto;
+    }
+  }
+
+  .#{$inputs-radio-group-base-name}__label-container {
+    display: $inputs-radio-group-label-display-inline;
+    flex: initial;
+    width: $inputs-radio-group-inline-label-container-width;
+    margin-right: $inputs-radio-group-label-inline-margin-right;
+    vertical-align: $inputs-radio-group-label-inline-vertical-align;
+    text-align: $inputs-radio-group-label-inline-text-align;
+  }
+
+  .#{$inputs-radio-group-base-name}__options {
+    display: flex;
+    flex-direction: column;
+
+    &_button {
+      flex-direction: row;
+    }
+  }
+
+  .#{$inputs-radio-group-base-name}__validation-container {
+    position: $inputs-radio-group-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-radio-group-inline-validation-container-display;
+    max-width: $inputs-radio-group-inline-validation-container-max-width;
+    min-height: $inputs-radio-group-inline-validation-container-min-height;
+    margin-top: $inputs-radio-group-inline-validation-container-margin-top;
+    margin-left: $inputs-radio-group-inline-validation-container-margin-left;
+    border-radius: $inputs-radio-group-inline-validation-container-border-radius;
+    box-shadow: $inputs-radio-group-inline-validation-container-box-shadow;
+    background-color: $inputs-radio-group-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-radio-group-inline-validation-message-margin;
+    }
+  }
+}
+
+// Required / optional
+$inputs-radio-group-requirement-font-size: $font-size-xs !default;
+$inputs-radio-group-requirement-font-weight: $font-weight-bold !default;
+$inputs-radio-group-requirement-color: $color-orange !default;
+$inputs-radio-group-requirement-text-transform: uppercase !default;
+
+
+.#{$inputs-radio-group-base-name}__requirement {
+  display: block;
+  font-size: $inputs-radio-group-requirement-font-size;
+  font-weight: $inputs-radio-group-requirement-font-weight;
+  color: $inputs-radio-group-requirement-color;
+  line-height: 1;
+  text-transform: $inputs-radio-group-requirement-text-transform;
+}

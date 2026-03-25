@@ -1,0 +1,44 @@
+{
+  "name": "@leveris/library-form-table",
+  "version": "2.2.0",
+  "description": "Form table library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENSED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "latest",
+    "@leveris/library-dll": "^3.2.0",
+    "@leveris/stylelint-config": "latest",
+    "rimraf": "^3.0.2"
+  },
+  "dependencies": {
+    "@leveris/library-button": "^2.2.0",
+    "@leveris/library-common": "^2.12.0",
+    "@leveris/library-formatted-message": "^1.2.1",
+    "@leveris/library-formatters": "*",
+    "@leveris/library-generated-form": "^2.0.0",
+    "@leveris/library-icon": "^1.17.0",
+    "@leveris/library-table": "^2.3.0",
+    "@leveris/library-utils": "^2.4.0"
+  }
+}

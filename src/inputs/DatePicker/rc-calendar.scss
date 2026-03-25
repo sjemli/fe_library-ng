@@ -1,0 +1,451 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$baseName: 'rc-calendar';
+$blockNames: #{rc-calendar} #{rc-calendar}-month-panel #{rc-calendar}-year-panel #{rc-calendar}-decade-panel;
+
+%header {
+  border-bottom: none;
+  //padding-top: $size-ml;
+  line-height: inherit;
+  height: auto;
+}
+
+%header-btn {
+  font-family: inherit;
+  font-size: $font-size-s;
+  color: $business-color-3;
+  font-weight: $font-weight-normal;
+  line-height: 24px;
+  margin-top: $size-s;
+  padding: 4px 5px;
+
+  &:hover {
+    color: $business-color-5;
+    text-decoration: none;
+  }
+  &::after {
+    display: inline-block;
+    background-position: center center;
+    background-repeat: no-repeat;
+    content: '';
+    vertical-align: middle;
+  }
+}
+
+%header-select {
+  font-family: inherit;
+  font-size: $font-size-s;
+  color: $business-color-3;
+  font-weight: $font-weight-normal;
+  line-height: 24px;
+  margin-top: $size-s;
+  padding: 4px 5px;
+  display: inline-block;
+
+  &:hover {
+    color: $business-color-5;
+    text-decoration: none;
+  }
+}
+
+%prev-button {
+  width: 10px;
+  height: 16px;
+  background-image: url('./assets/icon-prev.svg');
+  background-size: contain;
+}
+
+%prev-double-button {
+  width: 15px;
+  height: 16px;
+  background-image: url('./assets/icon-prev-double.svg');
+  background-size: contain;
+}
+
+%next-button {
+  width: 10px;
+  height: 16px;
+  background-image: url('./assets/icon-next.svg');
+  background-size: contain;
+}
+
+%next-double-button {
+  width: 15px;
+  height: 16px;
+  background-image: url('./assets/icon-next-double.svg');
+  background-size: contain;
+}
+
+%cell {
+  padding: 0px;
+}
+
+%cell-item {
+  border-radius: 0px;
+  padding: 0px;
+  border: 2px solid $light-color;
+
+  @include square(32px);
+
+  font-weight: $font-weight-semibold;
+  color: $grey-color-2;
+  cursor: pointer;
+
+  &:hover {
+    color: $light-color;
+    font-weight: $font-weight-bold;
+    padding: 0px;
+    border-color: $business-color-2;
+    background-color: $business-color-2;
+    text-decoration: none;
+  }
+}
+
+%cell-item-padding {
+  @include square(auto);
+  padding: 15px;
+
+  &:hover {
+    padding: 15px;
+    border-color: $business-color-2;
+  }
+}
+
+%cell-selected-item-padding {
+  padding: 15px;
+  border-color: $business-color-2;
+
+  &:hover {
+    padding: 15px;
+    border-color: $business-color-2;
+  }
+}
+
+%cell-selected-item {
+  padding: 0px;
+  background-color: $business-color-3;
+  border: 2px solid $business-color-3;
+  font-weight: $font-weight-bold;
+  color: $light-color;
+
+  &:hover {
+    color: $light-color;
+    font-weight: $font-weight-bold;
+    background-color: $business-color-3;
+  }
+}
+
+%cell-selected-day-item {
+  color: $grey-color-3;
+  background-color: $light-color;
+  border: 2px solid $business-color-3;
+}
+
+%cell-disabled-item {
+  background-color: $grey-color-7;
+  color: $grey-color-10;
+  font-weight: $font-weight-normal;
+  border-color: $grey-color-7;
+  cursor: not-allowed;
+
+  &:hover {
+    padding: 0px;
+    border-color: $grey-color-7;
+    color: $grey-color-10;
+    background-color: $grey-color-7;
+    font-weight: $font-weight-normal;
+  }
+}
+
+%cell-selected-disabled-day-item {
+  border: 2px solid $business-color-3;
+}
+
+%month-calendar-disabled-item {
+  @extend %cell-disabled-item;
+  &:hover {
+    padding: 15px;
+  }
+}
+
+%next-cell {
+  color: $grey-color-10;
+}
+
+%last-cell {
+  @extend %next-cell;
+}
+
+@mixin header($blockName) {
+  .#{$blockName}-header {
+    @extend %header;
+
+    .#{$blockName}-prev-year-btn,
+    .#{$blockName}-prev-month-btn,
+    .#{$blockName}-next-year-btn,
+    .#{$blockName}-next-month-btn,
+    .#{$blockName}-prev-decade-btn,
+    .#{$blockName}-next-decade-btn,
+    .#{$blockName}-prev-century-btn,
+    .#{$blockName}-next-century-btn {
+      @extend %header-btn;
+    }
+
+    .#{$blockName}-prev-year-btn {
+      &::after {
+        @extend %prev-double-button;
+      }
+    }
+    .#{$blockName}-next-year-btn {
+      &::after {
+        @extend %next-double-button;
+      }
+    }
+
+    .#{$blockName}-prev-century-btn,
+    .#{$blockName}-prev-decade-btn,
+    .#{$blockName}-prev-month-btn {
+      &::after {
+        @extend %prev-button;
+      }
+    }
+
+    .#{$blockName}-next-century-btn,
+    .#{$blockName}-next-decade-btn,
+    .#{$blockName}-next-month-btn {
+      &::after {
+        @extend %next-button;
+      }
+    }
+
+    .#{$blockName}-month-select,
+    .#{$blockName}-year-select,
+    .#{$blockName}-day-select,
+    .#{$blockName}-decade-select,
+    .#{$blockName}-century {
+      @extend %header-select;
+    }
+  }
+}
+
+@mixin cell($blockName) {
+  .#{$blockName}-cell {
+    @extend %cell;
+
+    .#{$blockName}-date,
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %cell-item;
+    }
+  }
+
+  .#{$blockName}-cell.#{$blockName}-selected-date.#{$blockName}-selected-day,
+  .#{$blockName}-selected-cell {
+    .#{$blockName}-date,
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %cell-selected-item;
+    }
+  }
+
+  .#{$blockName}-cell.#{$blockName}-selected-day {
+    .#{$blockName}-date {
+      @extend %cell-selected-day-item;
+    }
+  }
+
+  .#{$blockName}-cell.#{$blockName}-disabled-cell {
+    .#{$blockName}-date,
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %cell-disabled-item;
+    }
+  }
+  .#{$blockName}-disabled-cell.#{$blockName}-selected-day {
+    .#{$blockName}-date {
+      @extend %cell-selected-disabled-day-item;
+    }
+  }
+
+  .#{$blockName}-month-panel-cell.#{$blockName}-month-panel-cell-disabled {
+    .#{$blockName}-month-panel-month {
+      @extend %month-calendar-disabled-item;
+    }
+  }
+
+  .#{$blockName}-next-month-btn-day,
+  .#{$blockName}-next-decade-cell {
+    .#{$blockName}-date,
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %next-cell;
+    }
+  }
+
+  .#{$blockName}-last-month-cell,
+  .#{$blockName}-last-decade-cell {
+    .#{$blockName}-date,
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %last-cell;
+    }
+  }
+
+  .#{$blockName}-cell {
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %cell-item-padding;
+    }
+  }
+
+  .#{$blockName}-cell.#{$blockName}-selected-cell {
+    .#{$blockName}-month,
+    .#{$blockName}-year,
+    .#{$blockName}-decade {
+      @extend %cell-selected-item-padding;
+    }
+  }
+}
+
+$rc-calendar-width: 240px !default;
+$rc-calendar-border-radius: 1px !default;
+$rc-calendar-box-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$rc-calendar-border: none !default;
+$rc-calendar-line-height: 24px !default;
+$rc-calendar-picker-z-index: ldb-map-get($z-index, calendar-picker) !default;
+
+$calendar-border-color: #d8d8d8;
+$calendar-disabled-color: #eee;
+
+.#{$baseName} {
+  width: $rc-calendar-width;
+  font-family: inherit;
+  font-size: $font-size-m;
+  font-weight: $font-weight-normal;
+  line-height: $rc-calendar-line-height;
+  border-radius: $rc-calendar-border-radius;
+  border: $rc-calendar-border;
+  box-shadow: $rc-calendar-box-shadow;
+  border-collapse: separate;
+  border-spacing: 0;
+  &-picker {
+    z-index: $rc-calendar-picker-z-index;
+  }
+
+  @each $blockName in $blockNames {
+    @include header($blockName);
+
+    @include cell($blockName);
+  }
+
+  &-body {
+    display: inline-table;
+    margin-top: $size-ml;
+    padding: $size-s;
+    height: auto;
+  }
+
+  &-month-panel-table,
+  &-year-panel-table,
+  &-decade-panel-table {
+    display: inline-table;
+    border: 1px solid $light-color;
+    width: $rc-calendar-width;
+    font-family: inherit;
+    font-size: $font-size-m;
+  }
+
+  &-month-panel-body,
+  &-year-panel-body,
+  &-decade-panel-body {
+    padding-top: $size-ml;
+    padding: $size-s;
+  }
+
+  &-decade-panel {
+    .#{$baseName}-decade-panel-cell {
+      .#{$baseName}-decade-panel-decade {
+        line-height: 20px;
+      }
+    }
+  }
+
+  table {
+    height: auto;
+  }
+
+  &-table {
+    tr {
+      width: auto !important;
+    }
+  }
+
+  &-column-header {
+    &-inner {
+      font-size: $font-size-m;
+      font-weight: $font-weight-semibold;
+      color: $grey-color-10;
+    }
+  }
+
+  &-date {
+    padding: 0px;
+    margin: 0px;
+  }
+
+  &-selected-date &-date {
+    background-color: $business-color-3;
+  }
+
+  & &-cell {
+    &.#{$baseName}-selected-date.#{$baseName}-next-month-btn-day {
+      .#{$baseName}-date {
+        @extend %cell-selected-item;
+      }
+    }
+
+    &.#{$baseName}-today {
+      .#{$baseName}-date {
+        padding: 0px;
+      }
+    }
+  }
+
+  & &-footer {
+    line-height: 24px;
+    border-top: none;
+    padding: $size-s;
+
+    .#{$baseName}-footer-btn {
+      a {
+        padding: 0px;
+        margin-left: 8px;
+
+        @extend %header-btn;
+
+        margin-top: 0px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+
+.#{$baseName}-month-panel,
+.#{$baseName}-year-panel,
+.#{$baseName}-decade-panel {
+  box-shadow: 0 3px 8px 0 rgba(0,0,0,.16);
+}
+
+.#{$baseName}-month-panel,
+.#{$baseName}-year-panel,
+.#{$baseName}-decade-panel,
+.#{$baseName}-month-header-wrap {
+  height: 347px;
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.3 (51167) - http://www.bohemiancoding.com/sketch -->
+    <title>step nok</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Client-portal---FASTBANK" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="card-overview-dispatched" transform="translate(-250.000000, -200.000000)">
+            <g id="Group-2" transform="translate(10.000000, 200.000000)">
+                <g id="step-nok" transform="translate(240.000000, 0.000000)">
+                    <circle id="Oval" fill="#757575" opacity="0.9" cx="16" cy="16" r="16"></circle>
+                    <g id="Icon-/-close-white">
+                        <rect id="Rectangle" x="0" y="0" width="32" height="32"></rect>
+                        <path d="M15.9906065,17.8745622 L10.3341819,23.5561186 C9.81940678,24.0731808 8.98665175,24.0750494 8.4661219,23.5522068 C7.94919597,23.0329842 7.94842321,22.1919341 8.46222748,21.675847 L14.1252394,15.9876742 L8.3885443,10.2684961 C7.87201062,9.74966743 7.8687247,8.9117805 8.38925454,8.38893792 C8.90618048,7.86971526 9.74579179,7.87123075 10.2604987,8.38822452 L16.0093935,14.1254378 L21.6658181,8.44388143 C22.1805932,7.92681916 23.0133482,7.92495057 23.5338781,8.44779315 C24.050804,8.96701581 24.0515768,9.80806587 23.5377725,10.324153 L17.8747606,16.0123258 L23.6114557,21.7315039 C24.1279894,22.2503326 24.1312753,23.0882195 23.6107455,23.6110621 C23.0938195,24.1302847 22.2542082,24.1287693 21.7395013,23.6117755 L15.9906065,17.8745622 L15.9906065,17.8745622 Z" id="Combined-Shape-Copy" fill="#FFFFFF" fill-rule="evenodd"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

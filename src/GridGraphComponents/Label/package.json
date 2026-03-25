@@ -1,0 +1,36 @@
+{
+  "name": "@leveris/library-grid-graph-label",
+  "version": "1.0.0",
+  "description": "Grid graph label component",
+  "main": "index.js",
+  "repository": "ssh://git@git.finfactory.com/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "root": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^1.0.0",
+    "@leveris/library-utils": "^1.0.0"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.4.0",
+    "@leveris/jest-config": "^3.0.0",
+    "@leveris/library-dll": "^2.4.0",
+    "@leveris/stylelint-config": "^1.1.0"
+  }
+}

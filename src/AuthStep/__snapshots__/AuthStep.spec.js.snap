@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Tabs /> render() should be rendered with props 1`] = `
+<Connect(Form)
+  className="lib-auth-step"
+  formName="1234"
+  onSubmit={[Function]}
+>
+  <div
+    className="lib-auth-step__container lib-auth-step__container_password"
+    key="SMS"
+  >
+    <Input
+      autoFocus={true}
+      inputClassName="lib-auth-step__input lib-auth-step__input_sms"
+      inputName="SMS"
+      label="sms"
+      labelProps={
+        Object {
+          "className": "block",
+        }
+      }
+      validators={
+        Array [
+          "required",
+        ]
+      }
+    />
+  </div>
+  <div
+    className="lib-auth-step__container lib-auth-step__container_password"
+    key="LDAPPWD"
+  >
+    <Password
+      autoComplete="off"
+      autoFocus={false}
+      formOptions={
+        Object {
+          "getValue": [Function],
+          "incognito": true,
+          "validationOptions": Object {
+            "required": true,
+          },
+        }
+      }
+      inputClassName="lib-auth-step__input lib-auth-step__input_password"
+      inputName="LDAPPWD"
+      label="pwd"
+      validators={
+        Array [
+          "required",
+          "longString",
+        ]
+      }
+    />
+  </div>
+  <InjectIntl(FooterButtons)
+    cancelButtonProps={
+      Object {
+        "className": "lib-auth-step__button lib-auth-step__button_cancel",
+      }
+    }
+    cancelClick={[Function]}
+    cancelText={
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Cancel"
+        description="Cancel"
+        id="common.cancel"
+      />
+    }
+    confirmButtonProps={
+      Object {
+        "className": "lib-auth-step__button lib-auth-step__button_confirm",
+        "option": "primary",
+        "type": "submit",
+      }
+    }
+    confirmText="submit"
+    formStatus={true}
+    orTextClasses=""
+    submittingText="submitting"
+  />
+</Connect(Form)>
+`;

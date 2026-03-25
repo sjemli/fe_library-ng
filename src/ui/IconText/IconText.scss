@@ -1,0 +1,49 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-icon/mixins';
+@import '~@leveris/library-icon/constants';
+
+$ldb-bo-icon-text: "ldb-lib-icon-text";
+
+.#{$ldb-bo-icon-text} {
+  display: flex;
+
+  &_column {
+    flex-direction: column;
+  }
+
+  &_row {
+    flex-direction: row;
+
+    i {
+      margin-right: $size-s;
+    }
+  }
+
+  &__icon {
+    flex-basis: $lib-icon-size-small-square;
+
+    &_medium {
+      flex-basis: $lib-icon-size-medium-square;
+    }
+
+    &_large {
+      flex-basis: $lib-icon-size-large-square;
+    }
+  }
+
+  &__content {
+    flex: 1;
+    align-self: center;
+    min-width: 0;
+    /* stylelint-disable value-no-vendor-prefix  */
+    max-width: -moz-available;
+    /* stylelint-enable */
+  }
+
+  &_hover {
+    &:hover {
+      @include lib-hover-icons();
+    }
+  }
+}
+

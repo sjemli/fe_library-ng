@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<TimeInput /> component should be rendered without props 1`] = `
+<Input
+  disabled={false}
+  formProps={Object {}}
+  groupClassName="lib-time-input__group"
+  inputClassName="lib-time-input__input"
+  isPassword={false}
+  labelClassName="lib-time-input__label"
+  maskProps={
+    Object {
+      "guide": false,
+      "mask": [Function],
+    }
+  }
+  modifiers=""
+  noValidation={false}
+  secondaryLabelClassName=""
+  validationClassName="lib-time-input__validations"
+  withSeconds={false}
+/>
+`;

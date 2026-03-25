@@ -1,0 +1,1 @@
+# Formatted period library component

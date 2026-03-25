@@ -1,0 +1,40 @@
+{
+  "name": "@leveris/library-ui-tabs-stepper",
+  "version": "1.5.0",
+  "description": "Tabs stepper library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "^1.4.0",
+    "@leveris/jest-config": "^3.6.0",
+    "@leveris/library-dll": "^2.2.0",
+    "@leveris/stylelint-config": "^1.1.0",
+    "rimraf": "^2.6.2"
+  },
+  "dependencies": {
+    "@leveris/library-anchor": "^1.0.0",
+    "@leveris/library-common": "^2.3.0",
+    "@leveris/library-formatted-message": "^1.0.0",
+    "@leveris/library-ui-pill": "^1.0.0",
+    "@leveris/library-utils": "^1.0.0"
+  }
+}

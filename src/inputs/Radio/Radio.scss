@@ -1,0 +1,256 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import "~@leveris/library-common/styles/mixins/_mixins.scss";
+
+$inputs-radio-base-name: "radio" !default;
+
+$inputs-radio-height: 18px !default;
+$inputs-radio-width: 18px !default;
+
+$inputs-radio-has-error-border: $inputs-has-error-border !default;
+$inputs-radio-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-radio-label-display: $inputs-label-display !default;
+$inputs-radio-label-display-inline: $inputs-label-display-inline !default;
+$inputs-radio-label-font: $inputs-label-font !default;
+$inputs-radio-label-font-size: $inputs-label-font-size !default;
+$inputs-radio-label-font-weight: $inputs-label-font-weight !default;
+$inputs-radio-label-line-height: $inputs-label-line-height !default;
+$inputs-radio-label-height: $size-l !default;
+$inputs-radio-label-min-height: $inputs-radio-label-height;
+$inputs-radio-label-padding-left: $inputs-radio-width + $size-s !default;
+$inputs-radio-label-z-index: ldb-map-get($z-index, radio-label) !default;
+
+$inputs-radio-display: $inputs-display !default;
+
+$inputs-radio-color: $inputs-color !default;
+$inputs-radio-font: $inputs-font !default;
+$inputs-radio-font-weight: $inputs-font-weight !default;
+$inputs-radio-font-size: $inputs-font-size !default;
+
+$inputs-radio-focus-border: $inputs-has-error-border-width solid $business-color-5 !default;
+$inputs-radio-focus-shadow: inset 0 1px 4px 1px $shadow-color-dark, 0 0 6px 0 $shadow-color-focus !default;
+
+$inputs-radio-disabled-color: $inputs-disabled-color !default;
+$inputs-radio-disabled-background: none !default;
+$inputs-radio-disabled-border: none !default;
+$inputs-radio-disabled-opacity: 0.5 !default;
+
+$inputs-radio-check-border-radius: 100px !default;
+$inputs-radio-check-border-size: 1px !default;
+$inputs-radio-check-border-type: solid !default;
+$inputs-radio-check-border-color: $grey-color-6 !default;
+$inputs-radio-check-background: $light-color !default;
+$inputs-radio-check-box-shadow: inset 0 1px 4px 0 rgba(0,0,0,0.12) !default;
+$inputs-radio-check-z-index: ldb-map-get($z-index, radio-check) !default;
+
+$inputs-radio-check-checked-background: $business-color-3 !default;
+$inputs-radio-check-checked-disabled-background: $grey-color-10 !default;
+$inputs-radio-check-checked-border: (3 * $inputs-radio-check-border-size) solid $light-color !default;
+$inputs-radio-check-checked-border-radius: 100px !default;
+$inputs-radio-check-checked-border-error-focus: (2 * $inputs-radio-check-border-size) solid $light-color !default;
+
+$inputs-radio-button-min-width: 90px !default;
+$inputs-radio-button-max-width: 320px !default;
+$inputs-radio-button-padding-horizontal: $inputs-padding-horizontal !default;
+$inputs-radio-button-padding: $inputs-padding-vertical $inputs-radio-button-padding-horizontal !default;
+$inputs-radio-button-border: 1px solid $business-color-4 !default;
+$inputs-radio-button-focus-box-shadow: $inputs-focus-shadow !default;
+$inputs-radio-button-hover-border: 1px solid $business-color-5 !default;
+$inputs-radio-button-error-border: 1px solid $alert-color !default;
+$inputs-radio-button-selected-border: $inputs-radio-button-hover-border !default;
+$inputs-radio-button-selected-shadow: inset 0 0 0 1px $business-color-5 !default;
+$inputs-radio-button-disabled-border: 1px solid $grey-color-4 !default;
+
+@mixin radio-checked-button-box($color, $border: $inputs-radio-check-checked-border, $opacity: 1) {
+  &::after {
+    content: '';
+    display: block;
+    opacity: $opacity;
+    box-sizing: border-box;
+    width: $inputs-radio-width - (2 * $inputs-radio-check-border-size);
+    height: $inputs-radio-height - (2 * $inputs-radio-check-border-size);
+    border: $border;
+    border-radius: $inputs-radio-check-checked-border-radius;
+    background: $color;
+  }
+}
+
+.#{$inputs-radio-base-name} {
+  &_button {
+    max-width: 100%;
+    margin-bottom: $size-s;
+
+    .#{$inputs-radio-base-name}__label {
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      word-break: break-word;
+      border: $inputs-radio-button-border;
+
+      &:hover {
+        border: $inputs-radio-button-hover-border;
+        box-shadow: none;
+      }
+    }
+
+    .#{$inputs-radio-base-name}__label:hover ~ .#{$inputs-radio-base-name}__check {
+      border: $inputs-radio-focus-border;
+      box-shadow: $inputs-radio-focus-shadow;
+
+      &::after {
+        width: $inputs-radio-width - (4 * $inputs-radio-check-border-size);
+        height: $inputs-radio-height - (4 * $inputs-radio-check-border-size);
+        border: $inputs-radio-check-checked-border-error-focus;
+      }
+    }
+
+    .#{$inputs-radio-base-name}__label-container {
+      padding: $inputs-radio-button-padding;
+      padding-left: $inputs-radio-button-padding-horizontal + $inputs-radio-label-padding-left;
+    }
+
+    .#{$inputs-radio-base-name}__check {
+      margin-left: $inputs-radio-button-padding-horizontal;
+    }
+
+    > .#{$inputs-radio-base-name}__check {
+      top: 11px;
+    }
+
+    @include screen(xsmall) {
+      min-width: $inputs-radio-button-min-width;
+      max-width: $inputs-radio-button-max-width;
+      margin-right: $size-m;
+    }
+  }
+
+  &_inline {
+    display: inline-block;
+  }
+
+  &__group {
+    position: relative;
+    display: flex;
+  }
+
+  &__label {
+    position: relative;
+    z-index: $inputs-radio-label-z-index;
+    display: $inputs-radio-label-display;
+    min-height: $inputs-radio-label-min-height;
+    padding-left: $inputs-radio-label-padding-left;
+    font-family: $inputs-radio-label-font;
+    font-size: $inputs-radio-label-font-size;
+    font-weight: $inputs-radio-label-font-weight;
+    line-height: $inputs-radio-label-line-height;
+    vertical-align: bottom;
+
+    &_no-label {
+      width: $inputs-radio-width;
+      padding-left: 0;
+    }
+
+    &_description {
+      flex-grow: 1;
+      padding-left: $size-s;
+    }
+  }
+
+  &__check {
+    position: absolute;
+    top: ($inputs-radio-label-height - $inputs-radio-height) / 2;
+    z-index: $inputs-radio-check-z-index;
+    display: block;
+    box-sizing: border-box;
+    width: $inputs-radio-width;
+    height: $inputs-radio-height;
+    border: $inputs-radio-check-border-size $inputs-radio-check-border-type $inputs-radio-check-border-color;
+    border-radius: $inputs-radio-check-border-radius;
+    box-shadow: $inputs-radio-check-box-shadow;
+  }
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    cursor: pointer;
+
+    &:disabled {
+      ~ .#{$inputs-radio-base-name}__label:hover ~ .#{$inputs-radio-base-name}__check,
+      ~ .#{$inputs-radio-base-name}__check {
+        border: $inputs-radio-check-border-size $inputs-radio-check-border-type $inputs-radio-check-border-color;
+        box-shadow: $inputs-radio-check-box-shadow;
+
+        @include radio-checked-button-box($inputs-radio-disabled-background, $opacity: $inputs-radio-disabled-opacity);
+      }
+
+      &:checked ~ .#{$inputs-radio-base-name}__label:hover ~ .#{$inputs-radio-base-name}__check,
+      &:checked ~ .#{$inputs-radio-base-name}__check {
+        border: $inputs-radio-check-border-size $inputs-radio-check-border-type $inputs-radio-check-border-color;
+        box-shadow: $inputs-radio-check-box-shadow;
+
+        @include radio-checked-button-box($inputs-radio-check-checked-disabled-background);
+      }
+    }
+
+    &:checked ~ .#{$inputs-radio-base-name}__check {
+      @include radio-checked-button-box($inputs-radio-check-checked-background);
+    }
+
+    &:focus ~ .#{$inputs-radio-base-name}__check {
+      border: $inputs-radio-focus-border;
+      box-shadow: $inputs-radio-focus-shadow;
+
+      &::after {
+        width: $inputs-radio-width - (4 * $inputs-radio-check-border-size);
+        height: $inputs-radio-height - (4 * $inputs-radio-check-border-size);
+        border: $inputs-radio-check-checked-border-error-focus;
+      }
+    }
+  }
+
+  &_button &__input {
+    &:disabled {
+      ~ .#{$inputs-radio-base-name}__label {
+        border: $inputs-radio-button-disabled-border;
+      }
+
+      &:checked ~ .#{$inputs-radio-base-name}__label {
+        border: $inputs-radio-button-disabled-border;
+        box-shadow: none;
+      }
+    }
+
+    &:focus ~ .#{$inputs-radio-base-name}__label {
+      border: $inputs-radio-button-border;
+      box-shadow: $inputs-radio-button-focus-box-shadow;
+    }
+
+    &:checked ~ .#{$inputs-radio-base-name}__label {
+      border: $inputs-radio-button-selected-border;
+      box-shadow: $inputs-radio-button-selected-shadow;
+    }
+  }
+}
+
+.has-error {
+  .#{$inputs-radio-base-name}__check {
+    border: $inputs-radio-has-error-border;
+    box-shadow: $inputs-radio-has-error-shadow;
+  }
+
+  .#{$inputs-radio-base-name}__input:checked ~ .#{$inputs-radio-base-name}__check {
+    &::after {
+      width: $inputs-radio-width - (4 * $inputs-radio-check-border-size);
+      height: $inputs-radio-height - (4 * $inputs-radio-check-border-size);
+      border: $inputs-radio-check-checked-border-error-focus;
+    }
+  }
+
+  .#{$inputs-radio-base-name}_button .#{$inputs-radio-base-name}__label,
+  .#{$inputs-radio-base-name}_button .#{$inputs-radio-base-name}__input:checked ~ .#{$inputs-radio-base-name}__label {
+    border: $inputs-radio-button-error-border;
+    box-shadow: $inputs-radio-has-error-shadow;
+  }
+}

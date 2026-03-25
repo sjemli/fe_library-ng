@@ -1,0 +1,26 @@
+@import '~@leveris/library-common/styles/constants';
+
+// @TODO Colors from new color palete. After merge use actual constant for these colors
+$lib-select-options-nothing-found-padding: $size-s $size-sm !default;
+$lib-select-options-nothing-found-font-size: $font-size-base !default;
+$lib-select-options-nothing-found-line-height: $size-l !default;
+$lib-select-options-nothing-found-font-weight: $font-weight-semibold !default;
+$lib-select-options-nothing-found-color: $grey-color-4 !default;
+
+.lib-select-select-picker-options {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+
+  &__option:first-child > div {
+    border-top: 0;
+  }
+
+  &__nothing-found {
+    padding: $lib-select-options-nothing-found-padding;
+    font-size: $lib-select-options-nothing-found-font-size;
+    line-height: $lib-select-options-nothing-found-line-height;
+    font-weight: $lib-select-options-nothing-found-font-weight;
+    color: $lib-select-options-nothing-found-color;
+  }
+}

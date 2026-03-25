@@ -1,0 +1,42 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$container-name: 'portal-public-container';
+$container-padding-horizontal: $page-padding-horizontal !default;
+$container-padding-top: $login-container-margin-top !default; // margin would move body too (and notifications)
+$container-padding-bottom: $login-container-margin-bottom !default;
+$container-padding: $container-padding-top $container-padding-horizontal $container-padding-bottom !default;
+$container-margin: 0 auto !default;
+$container-logo-margin: $login-logo-margin !default;
+$container-max-width: $login-box-max-width !default;
+$body-background: $color-green-cover url(../assets/background-pilots.png) center center/cover no-repeat fixed !default;
+
+body {
+  background: $body-background;
+}
+
+h1,
+h2 {
+  margin-bottom: $size-xl;
+}
+
+.#{$container-name} {
+  box-sizing: content-box;
+  max-width: $container-max-width;
+  min-height: 710px;
+  padding: $container-padding;
+  margin: $container-margin;
+  font-size: $font-size-m;
+
+  &__logo {
+    @include logo-background;
+
+    width: $logo-width;
+    height: $logo-height;
+    margin: $container-logo-margin;
+  }
+
+  &__content {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ModalBox /> render should be change title 1`] = `
+<div
+  className="ldb-lib-modal-box"
+>
+  <h3
+    className="ldb-lib-modal-box__heading"
+  >
+    Test
+  </h3>
+</div>
+`;
+
+exports[`<ModalBox /> render should be change title 2`] = `
+<div
+  className="ldb-lib-modal-box"
+>
+  <h3
+    className="ldb-lib-modal-box__heading"
+  >
+    <span>
+      Test
+    </span>
+  </h3>
+</div>
+`;
+
+exports[`<ModalBox /> render should be render only with required props 1`] = `
+<div
+  className="ldb-lib-modal-box"
+/>
+`;
+
+exports[`<ModalBox /> render should change className 1`] = `
+<div
+  className="ldb-lib-modal-box test-class"
+/>
+`;
+
+exports[`<ModalBox /> render should change header className 1`] = `
+<div
+  className="ldb-lib-modal-box"
+/>
+`;
+
+exports[`<ModalBox /> render should change modifier 1`] = `
+<div
+  className="ldb-lib-modal-box ldb-lib-modal-box_xlarge"
+/>
+`;

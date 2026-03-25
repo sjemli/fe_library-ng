@@ -1,0 +1,12 @@
+@forward '~@leveris/theme-leveris/styles/index';
+
+@use '~@leveris/theme-leveris/styles/index' as theme;
+
+// PAGE
+$page-heading-text-padding: 32px 0;
+$page-heading-text-color: theme.$color-leveris-black;
+
+// LOGO
+$logo-background-image: url(~@leveris/theme-typhoon-ib/assets/logo.svg);
+$ldb-public-layout-logo-height: 80px;
+$ldb-public-layout-logo-height-small: 120px;

@@ -1,0 +1,125 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-checkbox/constants';
+
+$block-name: 'lib-select-select-picker-option';
+
+// @TODO Colors from new color palete. After merge use actual constant for these colors
+$lib-select-select-picker-option-hover-backgroud-color: rgba(0, 0, 0, 0.02) !default;
+$lib-select-select-picker-option-active-backgroud-color: rgba(0, 0, 0, 0.04) !default;
+$lib-select-select-picker-option-focus-background-color: #fff !default;
+$lib-select-select-picker-option-focus-color: #2397da !default;
+$lib-select-select-picker-option-focus-filter: drop-shadow(0px 0px 16px rgba(35, 151, 218, 0.3)) !default;
+$lib-select-select-picker-option-selected-background-color: #eff9ff !default;
+$lib-select-select-picker-option-selected-color: #0377bb !default;
+$lib-select-select-picker-option-line-height: $size-l !default;
+$lib-select-select-picker-option-disabled-color: #9c9c9c !default;
+$lib-select-select-picker-option-label-margin-right: $size-s !default;
+$lib-select-select-picker-option-checkbox-margin-bottom: -$size-xs !default;
+$lib-select-select-picker-option-margin: 6px !default;
+
+.#{$block-name} {
+  padding: $size-s $size-sm;
+  line-height: $lib-select-select-picker-option-line-height;
+  cursor: pointer;
+  overflow-wrap: break-word;
+
+  &:last-child {
+    margin-bottom: $lib-select-select-picker-option-margin;
+  }
+
+  &:first-child {
+    margin-top: $lib-select-select-picker-option-margin;
+  }
+
+  &:hover {
+    background-color: $lib-select-select-picker-option-hover-backgroud-color;
+  }
+
+  &:active {
+    background-color: $lib-select-select-picker-option-active-backgroud-color;
+  }
+
+  &:focus {
+    border: 0;
+    outline: none;
+    color: $lib-select-select-picker-option-focus-color;
+    background-color: $lib-select-select-picker-option-focus-background-color;
+    filter: $lib-select-select-picker-option-focus-filter;
+  }
+
+  &_selected {
+    background-color: $lib-select-select-picker-option-selected-background-color;
+    color: $lib-select-select-picker-option-selected-color;
+
+    &:hover {
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.02)), $lib-select-select-picker-option-selected-background-color;
+    }
+    &:active {
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.04)), $lib-select-select-picker-option-selected-background-color;
+    }
+    &:focus {
+      background: $lib-select-select-picker-option-selected-background-color;
+      color: $lib-select-select-picker-option-selected-color;
+    }
+  }
+
+  &_disabled {
+    color: $lib-select-select-picker-option-disabled-color;
+    cursor: not-allowed;
+  }
+
+  &_multiple {
+    display: flex;
+    align-items: center;
+
+    .#{$block-name} {
+      &__checkbox {
+        padding: 0;
+        margin: 0;
+        margin-bottom: $lib-select-select-picker-option-checkbox-margin-bottom;
+        line-height: initial;
+      }
+
+      &__checkbox-label::before {
+        left: 0;
+
+        .has-error & {
+          border: $inputs-checkbox-border;
+          box-shadow: none;
+        }
+      }
+
+      &__checkbox-label {
+        padding: 0;
+        margin-right: $lib-select-select-picker-option-label-margin-right;
+        line-height: initial;
+      }
+
+      &__checkbox-label-container {
+        padding: 0;
+        margin-bottom: 0;
+      }
+
+      &__checkbox-validation-container {
+        min-height: 0;
+      }
+    }
+  }
+
+  &_capitalize:first-letter {
+    text-transform: capitalize;
+  }
+
+  .inputs_inline & &__checkbox-label {
+    padding: 0;
+    line-height: $lib-select-select-picker-option-line-height;
+  }
+
+  .inputs_inline & &__checkbox {
+    margin-bottom: 0;
+  }
+
+  .inputs_inline & &__checkbox {
+    margin-bottom: 0;
+  }
+}

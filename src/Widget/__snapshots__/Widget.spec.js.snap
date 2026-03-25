@@ -1,0 +1,147 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Widget /> render() should be rendered with children 1`] = `
+<div
+  className="ldb-lib-widget"
+>
+  <div
+    className="ldb-lib-widget__heading"
+  >
+    <h3
+      className="ldb-lib-widget__title"
+    />
+    <Line
+      className="ldb-lib-widget__line"
+    />
+  </div>
+  <div
+    className="ldb-lib-widget__content"
+  >
+    <span
+      className="test-text"
+    >
+      some text
+    </span>
+  </div>
+</div>
+`;
+
+exports[`<Widget /> render() should be rendered with children and loading 1`] = `
+<div
+  className="ldb-lib-widget"
+>
+  <div
+    className="ldb-lib-widget__heading"
+  >
+    <h3
+      className="ldb-lib-widget__title"
+    />
+    <Line
+      className="ldb-lib-widget__line"
+    />
+  </div>
+  <div
+    className="ldb-lib-widget__content"
+  >
+    <LoadStatus
+      error={false}
+      loading={true}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={true}
+    >
+      <Component />
+    </LoadStatus>
+  </div>
+</div>
+`;
+
+exports[`<Widget /> render() should be rendered with loading 1`] = `
+<div
+  className="ldb-lib-widget"
+>
+  <div
+    className="ldb-lib-widget__heading"
+  >
+    <h3
+      className="ldb-lib-widget__title"
+    />
+    <Line
+      className="ldb-lib-widget__line"
+    />
+  </div>
+  <div
+    className="ldb-lib-widget__content"
+  >
+    <LoadStatus
+      error={false}
+      loading={true}
+      pageStatus={false}
+      refreshLinkMessage={
+        <FormattedMessage
+          defaultMessage="Please, try again"
+          description="Please try again message on load status"
+          id="library.loadStatus.pleaseTryAgain"
+          values={Object {}}
+        />
+      }
+      searchStatus={false}
+      widgetStatus={true}
+    >
+      <Component />
+    </LoadStatus>
+  </div>
+</div>
+`;
+
+exports[`<Widget /> render() should be rendered with title 1`] = `
+<div
+  className="ldb-lib-widget"
+>
+  <div
+    className="ldb-lib-widget__heading"
+  >
+    <h3
+      className="ldb-lib-widget__title"
+    >
+      some text in title
+    </h3>
+    <Line
+      className="ldb-lib-widget__line"
+    />
+  </div>
+  <div
+    className="ldb-lib-widget__content"
+  >
+    some text
+  </div>
+</div>
+`;
+
+exports[`<Widget /> render() should be rendered without props 1`] = `
+<div
+  className="ldb-lib-widget"
+>
+  <div
+    className="ldb-lib-widget__heading"
+  >
+    <h3
+      className="ldb-lib-widget__title"
+    />
+    <Line
+      className="ldb-lib-widget__line"
+    />
+  </div>
+  <div
+    className="ldb-lib-widget__content"
+  />
+</div>
+`;

@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ValidateScroll /> render() should render component with required props 1`] = `
+<div
+  className="lib-validation-scroll"
+>
+  <div
+    className="input"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+  <div
+    className="input"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+  <div
+    className="input"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+  <div
+    className="input"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+  <div
+    className="input has-error"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+  <div
+    className="input"
+  >
+    <input
+      className="input__element"
+    />
+  </div>
+</div>
+`;

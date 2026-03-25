@@ -1,0 +1,16 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/media-queries';
+
+$block-name: 'lib-widget-zero-height-group';
+
+.#{$block-name} {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-right: $size-m;
+
+  @include screen(small) {
+    width: auto;
+    margin-right: 0;
+  }
+}

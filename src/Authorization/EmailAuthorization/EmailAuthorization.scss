@@ -1,0 +1,30 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'auth-email-authorization';
+
+.#{$block-name} {
+  &__information,
+  &__recapitulation,
+  &__form {
+    padding: $size-m 0;
+  }
+
+  &__information {
+    padding-top: 0;
+  }
+
+  &__form {
+    padding-bottom: 0;
+  }
+
+  &__resend-otp {
+    margin: $size-l 0;
+
+    .#{$block-name} {
+      &__resend-button {
+        min-width: initial;
+        padding: 0;
+      }
+    }
+  }
+}

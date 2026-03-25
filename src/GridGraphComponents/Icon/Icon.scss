@@ -1,0 +1,28 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-grid-graph-icon-rect-border: $primary-color !default;
+$lib-grid-graph-icon-rect-border-size: 2 !default;
+$lib-grid-graph-icon-rect-fill: $light-color !default;
+$lib-grid-graph-icon-text-size: $font-size-m !default;
+$lib-grid-graph-icon-text-weight: $font-weight-bold !default;
+
+.lib-grid-graph-icon {
+  &__rect {
+    stroke: $lib-grid-graph-icon-rect-border;
+    stroke-width: $lib-grid-graph-icon-rect-border-size;
+    fill: $lib-grid-graph-icon-rect-fill;
+  }
+
+  &__label {
+    text-align: center;
+    alignment-baseline: hanging;
+  }
+
+  &__text {
+    dominant-baseline: middle;
+    text-anchor: middle;
+    font-size: $lib-grid-graph-icon-text-size;
+    font-weight: $lib-grid-graph-icon-text-weight;
+    text-transform: uppercase;
+  }
+}

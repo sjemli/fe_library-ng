@@ -1,0 +1,5 @@
+@import './mixin';
+
+.#{$widget-dashboard-block-name} {
+  @include widget-dashboard();
+}

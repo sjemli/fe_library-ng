@@ -1,0 +1,105 @@
+@import './constants';
+@import '~@leveris/library-common/styles/helpers';
+@import '~@leveris/library-widget/mixins';
+
+.#{$guidepost-base-name} {
+  @extend %flex-container;
+
+  align-items: stretch;
+  margin-top: -$guidepost-base-gap;
+  margin-right: -$guidepost-base-gap;
+  margin-bottom: -$guidepost-base-gap;
+  margin-left: -$guidepost-base-gap;
+
+  &__boxed {
+    @include widget-scale-up-animation();
+
+    flex-basis: $guidepost-boxed-width;
+    min-height: $guidepost-boxed-min-height;
+    padding: $guidepost-boxed-padding;
+    margin-top: $guidepost-base-gap;
+    margin-right: $guidepost-base-gap;
+    margin-bottom: $guidepost-base-gap;
+    margin-left: $guidepost-base-gap;
+    border: $guidepost-boxed-border;
+    border-radius: $guidepost-boxed-border-radius;
+    box-shadow: $guidepost-boxed-box-shadow;
+    background-color: $guidepost-boxed-background-color;
+    cursor: $guidepost-boxed-cursor;
+
+    &_not-clickable {
+      cursor: default;
+    }
+  }
+
+  &__boxed:hover {
+    border: 1px solid $guidepost-text-color;
+  }
+
+  &__boxed:active {
+    text-shadow: none;
+  }
+
+  &__boxed:focus {
+    text-shadow: none;
+    box-shadow: $guidepost-boxed-box-shadow-focus;
+  }
+
+  &__title {
+    padding-top: $guidepost-title-padding-top;
+    font-size: $guidepost-title-font-size;
+    color: $guidepost-text-color;
+  }
+
+  &__title-tooltip {
+    position: $guidepost-tooltip-position;
+    z-index: $guidepost-tooltip-z-index;
+    padding: $guidepost-tooltip-padding;
+    margin-top: $guidepost-tooltip-margin-top;
+    color: $guidepost-tooltip-color;
+    border-radius: $guidepost-tooltip-border-radius;
+    box-shadow: $guidepost-tooltip-box-shadow;
+    background-color: $guidepost-tooltip-background-color;
+  }
+
+  &__item {
+    @extend %flex-container;
+
+    flex: 1 1 auto;
+    flex-flow: row;
+    align-items: stretch;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: $guidepost-text-color;
+  }
+
+  &__footer {
+    padding-top: $size-s;
+  }
+
+  &__arrow {
+    align-self: center;
+    min-width: $guidepost-title-icon-width;
+    height: $guidepost-title-icon-height;
+    margin-left: 26px;
+    mask: $guidepost-title-icon-background;
+    mask-position: center;
+    mask-size: contain;
+    background-color: $guidepost-text-color;
+  }
+}
+
+/** override direct-debit local hacks **/
+/* stylelint-disable-next-line no-duplicate-selectors */
+.#{$guidepost-base-name} {
+  & &__boxed#{&}__boxed,
+  & &__content#{&}__content {
+    height: unset;
+  }
+}

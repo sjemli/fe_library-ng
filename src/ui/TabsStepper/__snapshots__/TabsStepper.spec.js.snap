@@ -1,0 +1,130 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<TabsStepper /> render() should be rendered with test step tabs 1`] = `
+<div
+  className="lib-tabs-stepper"
+>
+  <div
+    className="lib-tabs-stepper__step lib-tabs-stepper__step_first lib-tabs-stepper__step_active"
+    key="step1"
+  >
+    <div
+      className="lib-tabs-stepper__step-content"
+    >
+      <Pill
+        className="lib-tabs-stepper__step-pill lib-tabs-stepper__step-pill_first lib-tabs-stepper__step-pill_active"
+        modifiers={Array []}
+      >
+        <InjectIntl(FormattedMessage)
+          defaultMessage="Step {num}"
+          description="Stepper - step title in pill"
+          id="library.stepper.stepTitle"
+          values={
+            Object {
+              "num": 1,
+            }
+          }
+        />
+      </Pill>
+      <div
+        className="lib-tabs-stepper__step-title lib-tabs-stepper__step-title_first lib-tabs-stepper__step-title_active"
+      >
+        Step 1
+      </div>
+    </div>
+  </div>
+  <div
+    className="lib-tabs-stepper__step lib-tabs-stepper__step_next"
+    key="step2"
+  >
+    <div
+      className="lib-tabs-stepper__step-content"
+    >
+      <Pill
+        className="lib-tabs-stepper__step-pill lib-tabs-stepper__step-pill_next"
+        modifiers={Array []}
+      >
+        <InjectIntl(FormattedMessage)
+          defaultMessage="Step {num}"
+          description="Stepper - step title in pill"
+          id="library.stepper.stepTitle"
+          values={
+            Object {
+              "num": 2,
+            }
+          }
+        />
+      </Pill>
+      <div
+        className="lib-tabs-stepper__step-title lib-tabs-stepper__step-title_next"
+      >
+        Step 2
+      </div>
+    </div>
+  </div>
+  <div
+    className="lib-tabs-stepper__step lib-tabs-stepper__step_next"
+    key="step3"
+  >
+    <div
+      className="lib-tabs-stepper__step-content"
+    >
+      <Pill
+        className="lib-tabs-stepper__step-pill lib-tabs-stepper__step-pill_next"
+        modifiers={Array []}
+      >
+        <InjectIntl(FormattedMessage)
+          defaultMessage="Step {num}"
+          description="Stepper - step title in pill"
+          id="library.stepper.stepTitle"
+          values={
+            Object {
+              "num": 3,
+            }
+          }
+        />
+      </Pill>
+      <div
+        className="lib-tabs-stepper__step-title lib-tabs-stepper__step-title_next"
+      >
+        Step 3
+      </div>
+    </div>
+  </div>
+  <div
+    className="lib-tabs-stepper__step lib-tabs-stepper__step_next lib-tabs-stepper__step_last"
+    key="step4"
+  >
+    <div
+      className="lib-tabs-stepper__step-content"
+    >
+      <Pill
+        className="lib-tabs-stepper__step-pill lib-tabs-stepper__step-pill_next lib-tabs-stepper__step-pill_last"
+        modifiers={Array []}
+      >
+        <InjectIntl(FormattedMessage)
+          defaultMessage="Step {num}"
+          description="Stepper - step title in pill"
+          id="library.stepper.stepTitle"
+          values={
+            Object {
+              "num": 4,
+            }
+          }
+        />
+      </Pill>
+      <div
+        className="lib-tabs-stepper__step-title lib-tabs-stepper__step-title_next lib-tabs-stepper__step-title_last"
+      >
+        Step 4
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<TabsStepper /> render() should be rendered without props 1`] = `
+<div
+  className="lib-tabs-stepper"
+/>
+`;

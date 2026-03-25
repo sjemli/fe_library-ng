@@ -1,0 +1,123 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Pill /> render() should be rendered with children 1`] = `
+<div
+  className="pill"
+>
+  <span
+    className="test-text"
+  >
+    some text
+  </span>
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 1`] = `
+<div
+  className="pill pill_color-success"
+>
+  SUCCESS
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 2`] = `
+<div
+  className="pill pill_color-warning"
+>
+  WARNING
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 3`] = `
+<div
+  className="pill pill_color-alert"
+>
+  ALERT
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 4`] = `
+<div
+  className="pill pill_color-purple"
+>
+  PURPLE
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 5`] = `
+<div
+  className="pill pill_color-indigo"
+>
+  INDIGO
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 6`] = `
+<div
+  className="pill pill_color-black"
+>
+  BLACK
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 7`] = `
+<div
+  className="pill pill_color-grey"
+>
+  GREY
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with color modifiers 8`] = `
+<div
+  className="pill pill_color-disabled"
+>
+  DISABLED
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with other modifiers 1`] = `
+<div
+  className="pill pill_ellipsis"
+>
+  ELLIPSIS
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with size and color and other modifiers 1`] = `
+<div
+  className="pill pill_size-s pill_color-success pill_ellipsis"
+>
+  some text
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with size modifiers 1`] = `
+<div
+  className="pill pill_size-s"
+>
+  S
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with size modifiers 2`] = `
+<div
+  className="pill pill_size-m"
+>
+  M
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered with size modifiers 3`] = `
+<div
+  className="pill pill_size-l"
+>
+  L
+</div>
+`;
+
+exports[`<Pill /> render() should be rendered without props 1`] = `
+<div
+  className="pill"
+/>
+`;

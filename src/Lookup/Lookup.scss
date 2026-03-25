@@ -1,0 +1,39 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'library-lookup';
+$lookup-menu-z-index: z-index(base) !default;
+$lookup-menu-padding: $size-s !default;
+$lookup-menu-cursor: pointer !default;
+$lookup-menu-separator: 1px dotted $grey-color-5 !default;
+$lookup-menu-font-size: $font-size-m !default;
+$lookup-input-padding: $size-s $size-2xl $size-s $size-m;
+$lookup-input-background: url(~@leveris/library-common/assets/icons/search.svg) no-repeat !default;
+$lookup-input-background-position: calc(100% - 4px) center !default;
+$lookup-input-background-color: $background-color-2 !default;
+
+.#{$block-name} {
+  &__input {
+    padding: $lookup-input-padding;
+    background: $lookup-input-background;
+    background-position: $lookup-input-background-position;
+    background-color: $lookup-input-background-color;
+  }
+
+  &__item-wrapper {
+    padding: $size-xs $size-s 0;
+    font-size: $lookup-menu-font-size;
+    border-bottom: $lookup-menu-separator;
+    background-color: $light-color;
+
+    &_highlighted {
+      color: $light-color;
+      background-color: $business-color-3;
+    }
+  }
+
+  &__menu {
+    z-index: $lookup-menu-z-index;
+    padding: $lookup-menu-padding;
+    cursor: $lookup-menu-cursor;
+  }
+}

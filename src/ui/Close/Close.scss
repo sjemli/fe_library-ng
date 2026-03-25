@@ -1,0 +1,35 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$baseClassName: "library-close";
+
+$library-close-icon-url: url(~@leveris/library-common/assets/icons/close.svg) !default;
+$library-close-icon-hover-url: url(~@leveris/library-common/assets/icons/close.svg) !default;
+$library-close-icon-focus-url: url(~@leveris/library-common/assets/icons/close.svg) !default;
+
+.#{$baseClassName} {
+  padding: 0;
+  font-family: $default-font-family;
+  color: $link-color;
+  line-height: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+
+  &__icon {
+    @include icon($library-close-icon-url);
+
+    &:hover {
+      @include icon($library-close-icon-hover-url);
+    }
+
+    &:focus {
+      @include icon($library-close-icon-focus-url);
+    }
+  }
+
+  &.row-close {
+    float: right;
+  }
+}

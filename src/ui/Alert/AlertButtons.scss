@@ -1,0 +1,50 @@
+@import '~@leveris/library-common/styles/mixins/media-queries';
+
+$base-name: "lib-alert-buttons";
+
+$alert-buttons-margin-top: 8px !default;
+$alert-buttons-margin-top-xsmall: 0 !default;
+$alert-buttons-button-margin: 0 !default;
+$alert-buttons-button-margin-xsmall: 4px 0 !default;
+$alert-buttons-button-margin-top: 8px !default;
+$alert-buttons-button-margin-top-xsmall: 8px !default;
+$alert-buttons-button-margin-left-xsmall: 8px !default;
+$alert-buttons-button-margin-right: 8px !default;
+$alert-buttons-button-margin-right-xsmall: 0 !default;
+
+.#{$base-name} {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: $alert-buttons-margin-top;
+
+  @include screen(xsmall) {
+    justify-content: flex-end;
+    margin-top: $alert-buttons-margin-top-xsmall;
+  }
+
+  .inputs__button {
+    margin: $alert-buttons-button-margin;
+    white-space: nowrap;
+
+    &:first-child {
+      margin-right: $alert-buttons-button-margin-right;
+    }
+
+    &:not(:first-child) {
+      margin-top: $alert-buttons-button-margin-top-xsmall;
+    }
+
+    @include screen(xsmall) {
+      margin: $alert-buttons-button-margin-xsmall;
+
+      &:first-child {
+        margin-right: $alert-buttons-button-margin-right-xsmall;
+      }
+
+      &:not(:first-child) {
+        margin: $alert-buttons-button-margin-xsmall;
+        margin-left: $alert-buttons-button-margin-left-xsmall;
+      }
+    }
+  }
+}

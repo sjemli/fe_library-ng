@@ -1,0 +1,805 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<GuidePost /> render() should be rendered not sorted 1`] = `
+<div
+  className="ldb-lib-guidepost"
+>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-bad-item-1"
+    key="bad-item-1"
+    params={
+      Object {
+        "param1": "value1",
+      }
+    }
+    to="link.to.part.one"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-1-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="Bad Title 1"
+                  description="Test title"
+                  id="title1"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="Bad Title 1"
+                description="Test title"
+                id="title1"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 1
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter1
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="A title 2"
+                  description="Test title"
+                  id="title2"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="A title 2"
+                description="Test title"
+                id="title2"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={<span />}
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            />
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+</div>
+`;
+
+exports[`<GuidePost /> render() should be rendered with class name 1`] = `
+<div
+  className="ldb-lib-guidepost guidepost-class-name"
+>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="A title 2"
+                  description="Test title"
+                  id="title2"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="A title 2"
+                description="Test title"
+                id="title2"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-bad-item-1"
+    key="bad-item-1"
+    params={
+      Object {
+        "param1": "value1",
+      }
+    }
+    to="link.to.part.one"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-1-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="Bad Title 1"
+                  description="Test title"
+                  id="title1"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="Bad Title 1"
+                description="Test title"
+                id="title1"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 1
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter1
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={<span />}
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            />
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+</div>
+`;
+
+exports[`<GuidePost /> render() should be rendered with menu items 1`] = `
+<div
+  className="ldb-lib-guidepost"
+>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="A title 2"
+                  description="Test title"
+                  id="title2"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="A title 2"
+                description="Test title"
+                id="title2"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-bad-item-1"
+    key="bad-item-1"
+    params={
+      Object {
+        "param1": "value1",
+      }
+    }
+    to="link.to.part.one"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-1-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="Bad Title 1"
+                  description="Test title"
+                  id="title1"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="Bad Title 1"
+                description="Test title"
+                id="title1"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 1
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter1
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={<span />}
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            />
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+</div>
+`;
+
+exports[`<GuidePost /> render() should be rendered with some blockName 1`] = `
+<div
+  className="some-block-name"
+>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="A title 2"
+                  description="Test title"
+                  id="title2"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="A title 2"
+                description="Test title"
+                id="title2"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-bad-item-1"
+    key="bad-item-1"
+    params={
+      Object {
+        "param1": "value1",
+      }
+    }
+    to="link.to.part.one"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-1-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={
+              <span>
+                <InjectIntl(FormattedMessage)
+                  defaultMessage="Bad Title 1"
+                  description="Test title"
+                  id="title1"
+                />
+              </span>
+            }
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            >
+              <InjectIntl(FormattedMessage)
+                defaultMessage="Bad Title 1"
+                description="Test title"
+                id="title1"
+              />
+            </h3>
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 1
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter1
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+  <withRouter(Connect(RouteLinksWrapper))
+    className="ldb-lib-guidepost__boxed ldb-lib-guidepost__link-an-item-2"
+    key="an-item-2"
+    params={Object {}}
+    to="link"
+  >
+    <div
+      className="ldb-lib-guidepost__item item-2-class-name"
+    >
+      <div
+        className="ldb-lib-guidepost__content ldb-lib-guidepost-widget__content"
+      >
+        <div
+          className="ldb-lib-guidepost__body"
+        >
+          <Tooltip
+            align={Object {}}
+            arrowContent={null}
+            destroyTooltipOnHide={true}
+            mouseEnterDelay={0.1}
+            mouseLeaveDelay={0.2}
+            overlay={<span />}
+            overlayClassName="ldb-lib-guidepost__title-tooltip ldb-lib-guidepost-widget__title-tooltip"
+            placement="bottomLeft"
+            prefixCls="rc-tooltip"
+            trigger={
+              Array [
+                "hover",
+              ]
+            }
+          >
+            <h3
+              className="ldb-lib-guidepost__title ldb-lib-guidepost-widget__title"
+            />
+          </Tooltip>
+          <div
+            className="ldb-lib-guidepost__description"
+          >
+            <div>
+              content 2
+            </div>
+          </div>
+        </div>
+        <div
+          className="ldb-lib-guidepost__footer"
+        >
+          someFooter 2
+        </div>
+      </div>
+      <div
+        className="ldb-lib-guidepost__arrow ldb-lib-guidepost-widget__title-icon"
+      />
+    </div>
+  </withRouter(Connect(RouteLinksWrapper))>
+</div>
+`;

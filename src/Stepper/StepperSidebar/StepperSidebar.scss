@@ -1,0 +1,32 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$blockName: "lib-stepper-sidebar";
+
+$lib-stepper-sidebar-background-color: #ffffff !default;
+$lib-stepper-sidebar-width: 260px !default;
+$lib-stepper-sidebar-subheader-color: $color-grey !default;
+
+.#{$blockName} {
+  flex: 1 0 $lib-stepper-sidebar-width;
+  box-sizing: border-box;
+  min-width: $lib-stepper-sidebar-width;
+  max-width: $lib-stepper-sidebar-width;
+  height: 100%;
+  padding: 16px 24px 24px 24px;
+  box-shadow: rgb(0 0 0 / 3%) 0 0 6px, rgb(0 0 0 / 3%) 0 1px 8px;
+  background: $lib-stepper-sidebar-background-color;
+
+  &__header {
+    @include heading-4;
+  }
+
+  &__subheader {
+    color: $lib-stepper-sidebar-subheader-color;
+  }
+
+
+  &__list {
+    list-style: none;
+    padding-inline-start: 30px;
+  }
+}

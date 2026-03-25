@@ -1,0 +1,58 @@
+{
+  "name": "@leveris/library-generated-form",
+  "version": "2.2.0",
+  "description": "Generated form",
+  "main": "index.js",
+  "repository": "ssh://git@git.finfactory.com/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "root": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "dependencies": {
+    "@leveris/form": "^3.1.0",
+    "@leveris/library-checkbox": "^1.4.0",
+    "@leveris/library-checkbox-group": "^1.8.0",
+    "@leveris/library-date-picker": "^2.4.0",
+    "@leveris/library-date-time-picker": "^2.1.1",
+    "@leveris/library-file-upload": "^1.1.0",
+    "@leveris/library-form-message": "^1.4.0",
+    "@leveris/library-formatted-form-text": "^1.1.0",
+    "@leveris/library-iban": "^1.4.0",
+    "@leveris/library-input": "^1.6.1",
+    "@leveris/library-input-money-model": "^2.2.0",
+    "@leveris/library-money": "^1.6.1",
+    "@leveris/library-multiselect-with-pills": "^1.4.0",
+    "@leveris/library-number": "^1.11.1",
+    "@leveris/library-radio": "^1.9.1",
+    "@leveris/library-radio-group": "^1.11.0",
+    "@leveris/library-range": "^1.3.0",
+    "@leveris/library-select": "^1.13.0",
+    "@leveris/library-select-picker": "^1.2.0",
+    "@leveris/library-textarea": "^1.5.1",
+    "@leveris/library-time-input": "^1.4.0",
+    "@leveris/library-toggle": "^1.8.0",
+    "@leveris/library-ui-modal-footer-buttons": "^1.2.0",
+    "@leveris/library-utils": "^2.8.0"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.4.0",
+    "@leveris/jest-config": "^3.0.0",
+    "@leveris/library-dll": "^3.1.4"
+  }
+}

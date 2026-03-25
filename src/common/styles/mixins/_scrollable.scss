@@ -1,0 +1,29 @@
+@import '../constants';
+
+$scrollable-gradient-height: $size-l !default;
+$scrollable-gradient-margin: 0 0 $size-m !default;
+$scrollable-gradient-background-color: rgba(255,255,255,1) !default;
+
+@mixin scrollable($height, $margin: $scrollable-gradient-margin) {
+  height: $height;
+  margin: $margin;
+  overflow: auto;
+}
+
+@mixin scrollable-gradient(
+  $height: $scrollable-gradient-height,
+  $background-color: $scrollable-gradient-background-color
+) {
+  &:after {
+    position: relative;
+    top: -$height;
+    margin-bottom: $height;
+    content: ' ';
+    display: block;
+    height: $height;
+    background: $background-color;
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, $background-color 100%);
+  }
+}
+
+

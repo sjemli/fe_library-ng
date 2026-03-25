@@ -1,0 +1,327 @@
+@import "@leveris/library-common/styles/_constants.scss";
+@import "@leveris/library-common/styles/mixins/_mixins.scss";
+
+$modal-base-class: 'modal';
+
+$modal-overlay-dark: #000 !default;
+$modal-overlay-light: $light-color !default;
+$modal-overlay-opacity: .5 !default;
+$modal-z-index: ldb-map-get($z-index, modal) !default;
+$modal-system-z-index: $modal-z-index + 50 !default;
+
+$modal-background-color: $background-color !default;
+
+$modal-dialog-position: relative !default;
+$modal-dialog-display: block !default;
+$modal-dialog-top-padding: 88px !default;
+$modal-dialog-margin: auto !default;
+$modal-dialog-box-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$modal-dialog-border-radius: 1px !default;
+
+$modal-header-color: $grey-color-2 !default;
+$modal-header-font-weight: $heading1-weight !default;
+$modal-header-padding: 0 !default;
+$modal-header-text-align: center !default;
+$modal-header-text-transform: none !default;
+$modal-header-margin-bottom: $size-xl !default;
+$modal-header-word-break: break-word !default;
+
+$modal-header-big-font-size: $heading1-size !default;
+$modal-header-big-line-height: $heading1-line-height !default;
+
+$modal-header-small-font-size: $heading3-size !default;
+$modal-header-small-line-height: $heading3-line-height !default;
+
+$modal-footer-height: 80px !default;
+$modal-content-margin: auto !default;
+
+$modal-dialog-full-min-width: 1255px !default;
+$modal-dialog-full-horizontal-padding: calc(#{$modal-dialog-full-min-width} * 0.03) !default;
+$modal-dialog-full-padding-small: $modal-dialog-top-padding 3% $modal-footer-height !default;
+$modal-dialog-full-padding:
+  $modal-dialog-top-padding
+  $modal-dialog-full-horizontal-padding
+  $modal-footer-height !default;
+
+$modal-dialog-big-width: 515px !default;
+$modal-dialog-big-min-height: 208px !default;
+$modal-dialog-big-header-line-height: 32px !default;
+$modal-dialog-big-header-text-align: left !default;
+$modal-dialog-big-header-max-width: 395px !default;
+$modal-dialog-big-margin-bottom: 0 !default;
+$modal-dialog-big-body-padding-top: 0 !default;
+$modal-dialog-big-font-size: $font-size-2xl !default;
+$modal-dialog-big-subheader-padding: 0 $size-2xl 0 !default;
+
+$modal-dialog-full-box-sizing: border-box !default;
+
+$modal-content-full-max-width: 1179px !default;
+$modal-content-full-padding: 0 !default;
+
+$modal-dismiss-top: 16px !default;
+$modal-dismiss-right: 16px !default;
+$modal-dismiss-position: absolute !default;
+$modal-dismiss-color: $link-color !default;
+
+$modal-dismiss-icon-url: url(~@leveris/library-common/assets/icons/close.svg) !default;
+$modal-dismiss-icon-hover-url: url(~@leveris/library-common/assets/icons/close-hover.svg) !default;
+$modal-dismiss-icon-focus-url: url(~@leveris/library-common/assets/icons/close-focus-active.svg) !default;
+
+$modal-dismiss-text-font-size: 12px !default;
+$modal-dismiss-text-font-weight: $font-weight-normal !default;
+$modal-dismiss-text-font-family: $default-font-family !default;
+$modal-dismiss-text-letter-spacing: normal !default;
+
+$modal-full-width: 100vw !default;
+$modal-full-min-width: 100% !default;
+$modal-full-height: 100% !default;
+
+@mixin _header-text-size() {
+  &_big h2 {
+    font-size: $modal-header-big-font-size;
+    line-height: $modal-header-big-line-height;
+  }
+
+  &_small h2 {
+    font-size: $modal-header-small-font-size;
+    line-height: $modal-header-small-line-height;
+  }
+}
+
+.#{$modal-base-class} {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $modal-z-index;
+  display: flex;
+  overflow: auto;
+
+  &_system {
+    z-index: $modal-system-z-index;
+  }
+
+  &__dialog {
+    position: $modal-dialog-position;
+    display: $modal-dialog-display;
+    overflow: auto;
+    margin: $modal-dialog-margin;
+    border-radius: $modal-dialog-border-radius;
+    box-shadow: $modal-dialog-box-shadow;
+    background-color: $modal-background-color;
+
+    &_big {
+      max-width: $modal-dialog-big-width;
+      min-height: $modal-dialog-big-min-height;
+      /* stylelint-disable max-nesting-depth */
+      .#{$modal-base-class} {
+        &__header {
+          max-width: $modal-dialog-big-header-max-width;
+          padding: $size-xl $size-2xl $size-l;
+          margin-bottom: $modal-dialog-big-margin-bottom;
+          font-size: $modal-dialog-big-font-size;
+          line-height: $modal-dialog-big-header-line-height;
+          text-align: $modal-dialog-big-header-text-align;
+
+          @include _header-text-size;
+        }
+
+        &__subheader {
+          padding: $modal-dialog-big-subheader-padding;
+          margin-bottom: $modal-header-margin-bottom;
+          color: $modal-header-color;
+          text-transform: $modal-header-text-transform;
+          text-align: $modal-dialog-big-header-text-align;
+        }
+
+        &__body {
+          padding: $modal-dialog-big-body-padding-top $size-m $size-2xl;
+
+          display: flex;
+          align-content: center;
+          align-items: center;
+          flex-direction: column;
+
+          @include screen(small) {
+            padding-left: $size-2xl;
+            padding-right: $size-2xl;
+          }
+        }
+      }
+      /* stylelint-enable */
+    }
+
+    &_small {
+      max-width: 420px;
+
+      .#{$modal-base-class} {
+        /* stylelint-disable max-nesting-depth */
+        &__header {
+          padding: $size-xl $size-2xl $size-l;
+          font-size: $font-size-2xl;
+          text-align: left;
+
+          @include _header-text-size;
+        }
+
+        &__body {
+          padding: 0 $size-2xl $size-2xl;
+        }
+        /* stylelint-enable */
+      }
+    }
+
+    &_full {
+      box-sizing: $modal-dialog-full-box-sizing;
+      width: $modal-full-width;
+      min-width: $modal-full-min-width;
+      height: $modal-full-height;
+      padding: $modal-dialog-full-padding-small;
+
+      @include screen(medium) {
+        min-width: $modal-dialog-full-min-width;
+        padding: $modal-dialog-full-padding;
+      }
+
+
+      .#{$modal-base-class} {
+        /* stylelint-disable max-nesting-depth */
+        &__body {
+          padding-bottom: 80px;
+        }
+        /* stylelint-enable */
+      }
+    }
+
+    &_no-margin {
+      padding: 0;
+      .#{$modal-base-class}__content {
+        margin: 0;
+      }
+      .#{$modal-base-class} {
+        /* stylelint-disable max-nesting-depth */
+        &__body {
+          padding-bottom: 0;
+        }
+        /* stylelint-enable */
+      }
+    }
+
+    &_no-max-width {
+      .#{$modal-base-class}__content {
+        max-width: initial;
+      }
+    }
+  }
+
+  &__content {
+    margin: $modal-content-margin;
+    height: 100%;
+
+    &_full {
+      max-width: $modal-content-full-max-width;
+      padding: $modal-content-full-padding;
+    }
+  }
+
+  &__header {
+    padding: $modal-header-padding;
+    font-weight: $modal-header-font-weight;
+    color: $modal-header-color;
+    text-align: $modal-header-text-align;
+    text-transform: $modal-header-text-transform;
+    word-break: $modal-header-word-break;
+
+    @include _header-text-size;
+
+    &_with-bottom-margin {
+      margin-bottom: $modal-header-margin-bottom;
+    }
+  }
+
+  &__subheader {
+    padding: $modal-header-padding;
+    margin-bottom: $modal-header-margin-bottom;
+    color: $modal-header-color;
+    text-align: $modal-header-text-align;
+    text-transform: $modal-header-text-transform;
+    word-break: break-word;
+  }
+
+  &__dismiss-button {
+    position: $modal-dismiss-position;
+    top: $modal-dismiss-top;
+    right: $modal-dismiss-right;
+    float: right;
+    color: $modal-dismiss-color;
+    border: 0;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+
+    &_text,
+    &_symbol {
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    &_text {
+      font-family: $modal-dismiss-text-font-family;
+      font-size: $modal-dismiss-text-font-size;
+      font-weight: $modal-dismiss-text-font-weight;
+      letter-spacing: $modal-dismiss-text-letter-spacing;
+      text-transform: uppercase;
+
+      @include screen-max($breakpoint-modal-close-text) {
+        @include sr-only;
+      }
+
+      @include screen(small) {
+        display: inline-block;
+      }
+    }
+
+    &_symbol {
+      margin: 0 8px;
+    }
+  }
+
+  &__dismiss-icon {
+    @include icon($modal-dismiss-icon-url);
+
+    &:hover {
+      @include icon($modal-dismiss-icon-hover-url);
+    }
+
+    &:focus {
+      @include icon($modal-dismiss-icon-focus-url);
+    }
+  }
+
+  &__overlay {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: $modal-z-index;
+    opacity: $modal-overlay-opacity;
+
+    &_system {
+      z-index: $modal-system-z-index;
+    }
+
+    &_light {
+      background-color: $modal-overlay-light;
+    }
+
+    &_dark {
+      background-color: $modal-overlay-dark;
+    }
+  }
+
+  &__body {
+    height: 100%;
+  }
+}

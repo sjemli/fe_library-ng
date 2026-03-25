@@ -1,0 +1,33 @@
+@import '~@leveris/library-common/styles/constants';
+
+$guidepost-base-name: "ldb-lib-guidepost";
+
+$guidepost-font-family: $default-font-family !default;
+$guidepost-base-gap: 12px !default;
+$guidepost-text-color: $business-color-2 !default;
+
+$guidepost-boxed-width: columns(3);
+$guidepost-boxed-min-height: 136px;
+$guidepost-boxed-border: 1px solid transparent !default;
+$guidepost-boxed-background-color: $light-color !default;
+$guidepost-boxed-border-radius: 6px !default;
+$guidepost-boxed-box-shadow: $box-shadow-normal !default;
+$guidepost-boxed-box-shadow-hover: none;
+$guidepost-boxed-box-shadow-focus: 0 0 16px rgba(35, 151, 218, 0.3) !default;
+$guidepost-boxed-cursor: pointer !default;
+$guidepost-boxed-padding: 24px 24px 32px 24px !default;
+
+$guidepost-title-padding-top: 0 !default;
+$guidepost-title-font-size: $font-size-xl !default;
+$guidepost-title-icon-width: 15px !default;
+$guidepost-title-icon-height: 21px !default;
+$guidepost-title-icon-background: url(./assets/guidepost-arrow-right-white.svg) no-repeat !default;
+
+$guidepost-tooltip-position: absolute !default;
+$guidepost-tooltip-margin-top: $size-l !default;
+$guidepost-tooltip-border-radius: 1px !default;
+$guidepost-tooltip-background-color: $color-grey !default;
+$guidepost-tooltip-color: $text-color-inverse !default;
+$guidepost-tooltip-padding: $size-xs $size-s !default;
+$guidepost-tooltip-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$guidepost-tooltip-z-index: ldb-map-get($z-index, tooltip);

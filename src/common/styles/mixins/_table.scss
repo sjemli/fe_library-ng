@@ -1,0 +1,42 @@
+@import '../constants';
+
+$table-head-color: $grey-color-1 !default;
+$table-head-border-bottom-color: $separator-color !default;
+$table-head-font-size: $font-size-m !default;
+$table-row-background-color: $light-color !default;
+$table-row-background-color-hover: $grey-color-7 !default;
+$table-row-border-bottom-color: $separator-color !default;
+
+@mixin table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: $font-size-m;
+  margin-bottom: 24px;
+}
+
+@mixin table-head-cell {
+  text-align: left;
+  color: $table-head-color;
+  font-size: $table-head-font-size;
+  font-weight: bold;
+  line-height: 24px;
+  border-bottom: 2px solid $table-head-border-bottom-color;
+  padding: 0px 16px;
+}
+
+@mixin table-row($clickable: false) {
+  background-color: $table-row-background-color;
+
+  &:hover {
+    background-color: $table-row-background-color-hover;
+    @if $clickable {
+      cursor: pointer;
+    }
+  }
+}
+
+@mixin table-body-cell {
+  padding: 10px 16px;
+  border-bottom: 2px solid $table-row-border-bottom-color;
+  line-height: 24px;
+}

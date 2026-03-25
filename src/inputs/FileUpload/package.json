@@ -1,0 +1,32 @@
+{
+  "name": "@leveris/library-file-upload",
+  "version": "1.1.0",
+  "description": "File upload library component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/library-dll": "^2.4.0"
+  },
+  "dependencies": {
+    "@leveris/library-button": "^1.0.0",
+    "@leveris/library-common": "^1.0.0",
+    "@leveris/library-utils": "^1.0.0",
+    "@leveris/library-validation-message": "^1.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+# Navigation logo library component

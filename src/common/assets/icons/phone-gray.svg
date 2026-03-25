@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 44.1 (41455) - http://www.bohemiancoding.com/sketch -->
+    <title>Shape</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon-/-phone" transform="translate(-6.000000, -6.000000)" fill-rule="nonzero" fill="#757575">
+            <g id="Group-4">
+                <path d="M17.5355906,17.5357343 C15.556336,19.5149889 13.2643307,21.4069933 12.3585786,20.5009912 C11.0613256,19.2039882 10.2615737,18.0742356 7.4023171,20.3722409 C4.54281046,22.6712462 6.73906556,24.2029998 7.99556848,25.4600027 C9.44557185,26.9097561 14.8508344,25.5362529 20.1935968,20.1942405 C25.5356092,14.8509781 26.9101124,9.44571553 25.459109,7.99521216 C24.2023561,6.73845924 22.6706026,4.54295414 20.3725972,7.40271078 C18.0740919,10.2612174 19.2033445,11.0612193 20.5008475,12.3584723 C21.4063496,13.2644744 19.5148452,15.5562297 17.5355906,17.5357343 Z" id="Shape" transform="translate(16.000000, 16.000166) rotate(-180.000000) translate(-16.000000, -16.000166) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

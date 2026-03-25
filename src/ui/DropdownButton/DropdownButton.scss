@@ -1,0 +1,93 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-widget/constants';
+
+$lib-dropdown-button-base-name: 'lib-dropdown-button';
+
+$lib-dropdown-button-display: inline-block !default;
+$lib-dropdown-button-outline: none !default;
+$lib-dropdown-button-background: $business-color-3 !default;
+
+$lib-dropdown-button-size: 4px !default;
+$lib-dropdown-button-color: $light-color !default;
+$lib-dropdown-button-padding-right: $size-xl !default;
+$lib-dropdown-button-position: relative !default;
+$lib-dropdown-button-height: $size-2xl !default;
+$lib-dropdown-button-text-align: left !default;
+$lib-dropdown-button-position: relative !default;
+
+$lib-dropdown-button-icon-position: absolute !default;
+$lib-dropdown-button-icon-right: 0 !default;
+$lib-dropdown-button-icon-top: calc(50% - #{$size-m}) !default;
+
+$lib-dropdown-button-menu-display: none !default;
+$lib-dropdown-button-menu-z-index: ldb-map-get($z-index, dropdown) !default;
+$lib-dropdown-button-menu-position: absolute !default;
+$lib-dropdown-button-menu-padding: 0 !default;
+$lib-dropdown-button-menu-margin: 0 !default;
+$lib-dropdown-button-menu-margin-top: $lib-dropdown-button-menu-margin !default;
+$lib-dropdown-button-menu-margin-right: $lib-dropdown-button-menu-margin !default;
+$lib-dropdown-button-menu-margin-bottom: $lib-dropdown-button-menu-margin !default;
+$lib-dropdown-button-menu-margin-left: $lib-dropdown-button-menu-margin !default;
+
+$lib-dropdown-button-menu-list-style: none !default;
+$lib-dropdown-button-menu-border-radius: $inputs-border-radius !default;
+$lib-dropdown-button-menu-background-color: $light-color !default;
+$lib-dropdown-button-menu-box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.16) !default;
+$lib-dropdown-button-menu-text-align: left !default;
+$lib-dropdown-button-menu-min-width: 200px !default;
+
+$lib-dropdown-button-open-display: flex !default;
+$lib-dropdown-button-open-flex-direction: column !default;
+
+.#{$lib-dropdown-button-base-name} {
+  position: $lib-dropdown-button-position;
+  display: $lib-dropdown-button-display;
+  height: $lib-dropdown-button-height;
+  outline: $lib-dropdown-button-outline;
+  background-color: $lib-dropdown-button-background;
+
+  &__button {
+    position: $lib-dropdown-button-position;
+    padding-right: $lib-dropdown-button-padding-right;
+    text-align: $lib-dropdown-button-text-align;
+  }
+
+  &__icon {
+    position: $lib-dropdown-button-icon-position;
+    top: $lib-dropdown-button-icon-top;
+    right: $lib-dropdown-button-icon-right;
+  }
+
+  &__menu {
+    position: $lib-dropdown-button-menu-position;
+    z-index: $lib-dropdown-button-menu-z-index;
+    display: $lib-dropdown-button-menu-display;
+    min-width: $lib-dropdown-button-menu-min-width;
+    padding: $lib-dropdown-button-menu-padding;
+    margin-top: $lib-dropdown-button-menu-margin-top;
+    margin-right: $lib-dropdown-button-menu-margin-right;
+    margin-bottom: $lib-dropdown-button-menu-margin-bottom;
+    margin-left: $lib-dropdown-button-menu-margin-left;
+    text-align: $lib-dropdown-button-menu-text-align;
+    list-style: $lib-dropdown-button-menu-list-style;
+    border-radius: $lib-dropdown-button-menu-border-radius;
+    box-shadow: $lib-dropdown-button-menu-box-shadow;
+    background-color: $lib-dropdown-button-menu-background-color;
+
+    &_open {
+      display: $lib-dropdown-button-open-display;
+      flex-direction: $lib-dropdown-button-open-flex-direction;
+    }
+
+    &_right {
+      right: 0;
+      left: auto;
+      align-items: flex-end;
+    }
+
+    &_left {
+      right: auto;
+      left: 0;
+    }
+  }
+}

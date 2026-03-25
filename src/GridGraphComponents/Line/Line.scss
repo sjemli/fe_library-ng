@@ -1,0 +1,27 @@
+@import '~@leveris/library-common/styles/constants';
+@import './constants';
+
+.lib-grid-graph-line {
+  &__rect {
+    &_gray {
+      fill: $lib-grid-graph-line-background-gray;
+    }
+
+    &_blue {
+      fill: $lib-grid-graph-line-background-blue;
+    }
+  }
+
+  &__arrow {
+    stroke-width: $lib-grid-graph-line-arrow-stroke;
+
+    &_gray {
+      stroke: $lib-grid-graph-line-arrow-stroke-gray;
+    }
+
+    &_blue {
+      stroke: $lib-grid-graph-line-arrow-stroke-blue;
+    }
+  }
+}
+

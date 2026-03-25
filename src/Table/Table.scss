@@ -1,0 +1,357 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import "~@leveris/library-common/styles/mixins/_mixins.scss";
+
+$block-name: 'lib-table';
+
+$table-table-display: table !default;
+$table-table-width: 100% !default;
+$table-border-collapse: collapse !default;
+$table-border-spacing: 0 !default;
+$table-table-layout: auto !default;
+
+$table-thead-border-bottom: 2px solid $grey-color-5 !default;
+$table-thead-scrollable-border-bottom: 1px solid $grey-color-5 !default;
+
+$table-tbody-tr-background-color: $table-background-color !default;
+$table-tbody-tr-hover-background-color: $table-background-hover-color !default;
+
+$table-tr-bottom-border: 1px solid $grey-color-5 !default;
+$table-tr-transition-time: 350ms !default;
+
+$table-td-padding-vertical: 0 !default;
+$table-cell-padding-horizontal: $size-s !default;
+$table-cell-padding-edge-horizontal: $size-m !default;
+
+$table-th-padding: $size-s $table-cell-padding-horizontal !default;
+$table-th-color: $grey-color-1 !default;
+$table-th-text-align: left !default;
+$table-th-font-weight: $font-weight-bold !default;
+
+$table-td-padding: $table-td-padding-vertical $table-cell-padding-horizontal !default;
+$table-td-color: $grey-color-1 !default;
+$table-td-text-align: left !default;
+$table-td-height: $size-2xl !default;
+
+$table-scrollable-parts-width: 100% !default;
+
+$table-scrollable-tr-width: 100% !default;
+$table-scrollable-tr-display: table !default;
+$table-scrollable-tr-table-layout: fixed !default;
+
+$table-scrollable-thead-display: table !default;
+$table-scrollable-thead-table-layout: fixed !default;
+
+$table-scrollable-tbody-display: block !default;
+$table-scrollable-tbody-overflow-x: auto !default;
+
+$table-col-width-xs: 64px;
+$table-col-width-s: 96px;
+$table-col-width-m: 160px;
+$table-col-width-l: 240px;
+$table-col-width-xl: 320px;
+$table-col-default-min-width: $table-col-width-s;
+
+$table-responsive-dots-display: block !default;
+$table-responsive-dots-background-image: linear-gradient(to right, #ccc 50%, transparent 0) !default;
+$table-responsive-dots-background-repeat: repeat-x !default;
+$table-responsive-dots-background-position: top 14px center !default;
+$table-responsive-dots-background-size: 8px 1px !default;
+$table-responsive-dots-margin: 0 $size-xs !default;
+$table-responsive-dots-flex-grow: 1 !default;
+$table-responsive-header-font-weight: normal !default;
+$table-responsive-td-padding: $size-s $size-m !default;
+
+$table-responsive-breakpoint: get($breakpoints, small) !default;
+$table-responsive-max-breakpoint: ($table-responsive-breakpoint - 1 ) !default;
+
+$table-expanded-tbody-tr-background-color: $table-expanded-background-color;
+
+.#{$block-name} {
+  display: $table-table-display;
+  box-sizing: border-box;
+  width: $table-table-width;
+  border-collapse: $table-border-collapse;
+  border-spacing: $table-border-spacing;
+  table-layout: $table-table-layout;
+
+  &__thead {
+    border-bottom: $table-thead-border-bottom;
+  }
+
+  &__tbody &__tr {
+    background-color: $table-tbody-tr-background-color;
+
+    .#{$block-name}__toggle {
+      transform: rotate(0deg);
+      transition: transform $table-tr-transition-time linear;
+    }
+
+    &_clickable {
+      cursor: pointer;
+    }
+
+    &_clickable:hover {
+      background-color: $table-tbody-tr-hover-background-color;
+    }
+  }
+
+  // Styles for expanded table
+  & &__td_expanded {
+    box-sizing: border-box;
+    padding: $size-s $size-m;
+    background-color: $table-expanded-tbody-tr-background-color;
+
+    .#{$block-name} .#{$block-name}__tr {
+      background-color: $table-expanded-tbody-tr-background-color;
+    }
+  }
+
+  &-expanded {
+    &__detail {
+      padding: $size-l;
+    }
+  }
+
+  &__tr {
+    border-bottom: $table-tr-bottom-border;
+
+    &_opened {
+      border-bottom: 0;
+    }
+
+    &_opened#{&}_opened {
+      .#{$block-name}__toggle {
+        transform: rotate(180deg);
+        transition: transform $table-tr-transition-time linear;
+      }
+    }
+  }
+
+  &__th {
+    padding: $table-th-padding;
+    font-weight: $table-th-font-weight;
+    color: $table-th-color;
+    text-align: $table-th-text-align;
+
+    &_left {
+      text-align: left;
+    }
+
+    &_center {
+      text-align: center;
+    }
+
+    &_right {
+      text-align: right;
+    }
+
+    &_sorted-asc {
+      background: url('~@leveris/library-common/assets/icons/sort-asc.svg') no-repeat;
+    }
+
+    &_sorted-desc {
+      background: url('~@leveris/library-common/assets/icons/sort-desc.svg') no-repeat;
+    }
+
+    &_sorted-asc, &_sorted-desc {
+      padding-right: $size-xl;
+      background-position: calc(100% - #{$size-m}) center;
+    }
+  }
+
+  &__td {
+    min-width: $table-col-default-min-width;
+    height: $table-td-height;
+    padding: $table-td-padding;
+    color: $table-td-color;
+    text-align: $table-td-text-align;
+
+    &_left {
+      text-align: left;
+    }
+
+    &_center {
+      text-align: center;
+    }
+
+    &_right {
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    &_header {
+      display: none;
+    }
+  }
+
+  &__td,
+  &__th {
+    box-sizing: border-box;
+
+    &:first-child {
+      padding-left: $table-cell-padding-edge-horizontal;
+    }
+
+    &:last-child {
+      padding-right: $table-cell-padding-edge-horizontal;
+    }
+  }
+
+  /* Set table column width or min-width
+  * Prop `width` on TableCell
+  * constants in contants.js `COLUMN_WIDTH`
+  * When using non-min values, word-break is active
+  * use cautiously and pick big enough sizes,
+  * test how table headings, statuses and buttons break
+  */
+  @include screen($table-responsive-breakpoint) {
+    &__td,
+    &__th {
+      &_min-xs {
+        min-width: $table-col-width-xs;
+      }
+
+      &_min-s {
+        min-width: $table-col-width-s;
+      }
+
+      &_min-m {
+        min-width: $table-col-width-m;
+      }
+
+      &_min-l {
+        min-width: $table-col-width-l;
+      }
+
+      &_min-xl {
+        min-width: $table-col-width-xl;
+      }
+
+      &_xs {
+        width: $table-col-width-xs;
+        word-break: break-word;
+      }
+
+      &_s {
+        width: $table-col-width-s;
+        word-break: break-word;
+      }
+
+      &_m {
+        width: $table-col-width-m;
+        word-break: break-word;
+      }
+
+      &_l {
+        width: $table-col-width-l;
+        word-break: break-word;
+      }
+
+      &_xl {
+        width: $table-col-width-xl;
+        word-break: break-word;
+      }
+    }
+  }
+
+
+  /**
+   * responsive table
+   * disable locally: TableCell prop responsive: false
+   */
+  @include screen-max($table-responsive-max-breakpoint) {
+    &:not(&_not-responsive) {
+      .#{$block-name} {
+        max-width: 93vw;
+
+        &__tbody,
+        &__tfoot,
+        &__tr {
+          display: block;
+        }
+
+        &__th,
+        &__thead {
+          display: none;
+        }
+
+        &__td:not(.#{$block-name}__td_not-responsive) {
+          display: flex;
+          width: 100%;
+          height: auto;
+          padding: $table-responsive-td-padding;
+          font-weight: bold;
+
+          /* stylelint-disable max-nesting-depth */
+          .#{$block-name}__td_content {
+            text-align: right;
+          }
+
+          .#{$block-name}__td_header {
+            display: $table-responsive-dots-display;
+            flex-grow: $table-responsive-dots-flex-grow;
+            margin: $table-responsive-dots-margin;
+            font-weight: $table-responsive-header-font-weight;
+            text-align: left;
+            background-image: $table-responsive-dots-background-image;
+            background-position: $table-responsive-dots-background-position;
+            background-size: $table-responsive-dots-background-size;
+            background-repeat: $table-responsive-dots-background-repeat;
+          }
+          /* stylelint-enable */
+        }
+
+        &__td_not-responsive {
+          padding: 0;
+        }
+      }
+
+      // Mobile Styles for table inside table (added tr for detail) - responsive mode
+      .#{$block-name}__td_expanded {
+        height: auto;
+
+        > .#{$block-name}__td_content,
+        > div {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  /* Modifiers */
+
+  /**
+   * Scrollable – modifier Table.SCROLLABLE
+   * function – vertical scrolling: fixes table header in place and only table body scrolls
+   */
+  @include screen(medium) {
+    &_scrollable {
+      .#{$block-name} {
+        &__thead,
+        &__tbody,
+        &__tfoot {
+          width: $table-scrollable-parts-width;
+
+          /* stylelint-disable max-nesting-depth */
+          tr {
+            display: $table-scrollable-tr-display;
+            width: $table-scrollable-tr-width;
+            table-layout: $table-scrollable-tr-table-layout;
+          }
+          /* stylelint-enable */
+        }
+
+        &__thead {
+          display: $table-scrollable-thead-display;
+          table-layout: $table-scrollable-thead-table-layout;
+          border-bottom: $table-thead-scrollable-border-bottom;
+        }
+
+        &__tbody {
+          display: $table-scrollable-tbody-display;
+          overflow-x: $table-scrollable-tbody-overflow-x;
+        }
+      }
+    }
+  }
+}

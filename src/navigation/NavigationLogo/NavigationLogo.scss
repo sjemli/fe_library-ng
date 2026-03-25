@@ -1,0 +1,16 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$navigation-logo-base-name: "navigation-logo";
+$navigation-logo-float: left !default;
+$navigation-logo-image-height: $size-l !default;
+$navigation-logo-image-padding: $size-sm $size-m !default;
+
+
+.#{$navigation-logo-base-name} {
+  float: $navigation-logo-float;
+
+  &__image {
+    height: $navigation-logo-image-height;
+    padding: $navigation-logo-image-padding;
+  }
+}

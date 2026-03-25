@@ -1,0 +1,263 @@
+@import '../constants';
+@import 'animations';
+
+$inputs-button-font-family: $inputs-font !default;
+$inputs-button-font-size: $font-size-s !default;
+$inputs-button-font-weight: $font-weight-bold !default;
+$inputs-button-text-transform: uppercase !default;
+$inputs-button-line-height: $size-l !default;
+$inputs-button-min-width: 140px !default;
+$inputs-button-height: $size-2xl !default;
+$inputs-button-border: none !default;
+$inputs-button-border-radius: 1px !default;
+$inputs-button-box-sizing: border-box !default;
+$inputs-button-padding: 0 $size-m;
+
+$inputs-button-primary-background: $business-color-3 !default;
+$inputs-button-primary-color: $light-color !default;
+$inputs-button-primary-hover-background: $business-color-5 !default;
+$inputs-button-primary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-primary-focus-shadow: 0 0 10px 0 rgba(28,140,236,0.46) !default;
+$inputs-button-primary-focus-background: $business-color-5 !default;
+$inputs-button-primary-disabled-background: $grey-color-4 !default;
+$inputs-button-primary-disabled-color: $grey-color-7 !default;
+$inputs-button-primary-disabled-hover-shadow: none !default;
+$inputs-button-primary-disabled-focus-shadow: none !default;
+
+$inputs-button-secondary-background: $light-color !default;
+$inputs-button-secondary-color: $business-color-3 !default;
+$inputs-button-secondary-border: 1px solid $business-color-4 !default;
+$inputs-button-secondary-hover-color: $business-color-5 !default;
+$inputs-button-secondary-hover-border: 1px solid $business-color-5 !default;
+$inputs-button-secondary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-secondary-focus-shadow: 0 0 10px 0 rgba(28,140,236,0.46) !default;
+$inputs-button-secondary-focus-color: $business-color-3 !default;
+$inputs-button-secondary-focus-border: 1px solid $business-color-5 !default;
+$inputs-button-secondary-disabled-border: 1px solid $grey-color-4 !default;
+$inputs-button-secondary-disabled-color: $grey-color-4 !default;
+$inputs-button-secondary-disabled-hover-shadow: none !default;
+
+$inputs-button-alert-background: $alert-color !default;
+$inputs-button-alert-color: $light-color !default;
+$inputs-button-alert-hover-background: $alert-color-2 !default;
+$inputs-button-alert-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-alert-focus-shadow: 0 0 8px 0 rgba(241,8,80,0.45) !default;
+$inputs-button-alert-focus-background: $alert-color-2 !default;
+$inputs-button-alert-disabled-background: $grey-color-4 !default;
+$inputs-button-alert-disabled-color: $grey-color-7 !default;
+$inputs-button-alert-disabled-hover-shadow: none !default;
+
+$inputs-button-alert-secondary-background: $light-color !default;
+$inputs-button-alert-secondary-color: $alert-color !default;
+$inputs-button-alert-secondary-border: $border-width-normal solid $alert-color-2 !default;
+$inputs-button-alert-secondary-hover-color:  $color-red-hover !default;
+$inputs-button-alert-secondary-hover-border: $border-width-normal solid $color-red-hover !default;
+$inputs-button-alert-secondary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-alert-secondary-focus-shadow: $inputs-button-alert-focus-shadow !default;
+$inputs-button-alert-secondary-focus-color: $color-red-hover !default;
+$inputs-button-alert-secondary-focus-border: $border-width-normal solid $color-red-hover !default;
+$inputs-button-alert-secondary-disabled-border: $inputs-button-secondary-disabled-border !default;
+$inputs-button-alert-secondary-disabled-color: $inputs-button-secondary-disabled-color !default;
+$inputs-button-alert-secondary-disabled-hover-shadow: $inputs-button-secondary-disabled-hover-shadow !default;
+
+$inputs-button-link-background: transparent !default;
+$inputs-button-link-color: $business-color-3 !default;
+$inputs-button-link-hover-shadow: none !default;
+$inputs-button-link-hover-color: $business-color-5 !default;
+$inputs-button-link-focus-shadow: 0 0 8px rgba(28,140,236,0.5) !default;
+$inputs-button-link-focus-color: $business-color-5 !default;
+$inputs-button-link-disabled-color: $grey-color-4 !default;
+$inputs-button-link-disabled-text-shadow: none !default;
+
+$inputs-button-alert-link-background: transparent !default;
+$inputs-button-alert-link-color: $color-red !default;
+$inputs-button-alert-link-hover-color: $color-red-hover !default;
+$inputs-button-alert-link-focus-shadow: 0 0 8px rgba(241,8,80,0.45) !default;
+$inputs-button-alert-link-focus-color: $color-red-hover !default;
+$inputs-button-alert-link-disabled-color: $grey-color-4 !default;
+
+$inputs-button-cursor: pointer !default;
+
+$inputs-button-outline: none !default;
+
+$button-animation-background-size: 150% !default;
+$button-animation-animation-iteration-count: infinite !default;
+$button-animation-animation-duration: 2s !default;
+$button-animation-animation-timing-function: linear !default;
+$button-animation-animation-direction: reverse !default;
+
+@mixin button-animation() {
+  @include loading-button-animation();
+  background-size: $button-animation-background-size;
+  animation-iteration-count: $button-animation-animation-iteration-count;
+  animation-duration: $button-animation-animation-duration;
+  animation-timing-function: $button-animation-animation-timing-function;
+  animation-direction: $button-animation-animation-direction;
+}
+
+@mixin button() {
+  box-sizing: $inputs-button-box-sizing;
+  min-width: $inputs-button-min-width;
+  height: $inputs-button-height;
+  padding: $inputs-button-padding;
+  font-family: $inputs-button-font-family;
+  font-size: $inputs-button-font-size;
+  font-weight: $inputs-button-font-weight;
+  text-transform: $inputs-button-text-transform;
+  border: $inputs-button-border;
+  border-radius: $inputs-button-border-radius;
+  outline: $inputs-button-outline;
+  cursor: $inputs-button-cursor;
+}
+
+@mixin button-primary-disabled() {
+  color: $inputs-button-primary-disabled-color;
+  background-color: $inputs-button-primary-disabled-background;
+
+  &:hover {
+    box-shadow: $inputs-button-primary-disabled-hover-shadow;
+  }
+
+  &:focus {
+    box-shadow: $inputs-button-primary-disabled-focus-shadow;
+  }
+}
+
+@mixin button-primary() {
+  color: $inputs-button-primary-color;
+  background-color: $inputs-button-primary-background;
+
+  &:focus {
+    box-shadow: $inputs-button-primary-focus-shadow;
+    background-color: $inputs-button-primary-focus-background;
+  }
+
+  &:hover {
+    box-shadow: $inputs-button-primary-hover-shadow;
+    background-color: $inputs-button-primary-hover-background;
+  }
+
+  &:disabled {
+    @include button-primary-disabled;
+  }
+}
+
+@mixin button-secondary-disabled() {
+  color: $inputs-button-secondary-disabled-color;
+  border: $inputs-button-secondary-disabled-border;
+  box-shadow: $inputs-button-secondary-disabled-hover-shadow;
+}
+
+@mixin button-secondary() {
+  color: $inputs-button-secondary-color;
+  border: $inputs-button-secondary-border;
+  background-color: $inputs-button-secondary-background;
+
+  &:focus {
+    color: $inputs-button-secondary-focus-color;
+    border: $inputs-button-secondary-focus-border;
+    box-shadow: $inputs-button-secondary-focus-shadow;
+  }
+
+  &:hover {
+    color: $inputs-button-secondary-hover-color;
+    border: $inputs-button-secondary-hover-border;
+    box-shadow: $inputs-button-secondary-hover-shadow;
+  }
+
+  &:disabled {
+    @include button-secondary-disabled;
+  }
+}
+
+@mixin button-alert-disabled() {
+  color: $inputs-button-alert-disabled-color;
+  box-shadow: $inputs-button-alert-disabled-hover-shadow;
+  background-color: $inputs-button-alert-disabled-background;
+}
+
+@mixin button-alert {
+  color: $inputs-button-alert-color;
+  background-color: $inputs-button-alert-background;
+
+  &:focus {
+    box-shadow: $inputs-button-alert-focus-shadow;
+    background-color: $inputs-button-alert-focus-background;
+  }
+
+  &:hover {
+    box-shadow: $inputs-button-alert-hover-shadow;
+    background-color: $inputs-button-alert-hover-background;
+  }
+
+  &:disabled {
+    @include button-alert-disabled;
+  }
+}
+
+@mixin button-alert-secondary() {
+  color: $inputs-button-alert-secondary-color;
+  border: $inputs-button-alert-secondary-border;
+  background-color: $inputs-button-alert-secondary-background;
+
+  &:focus {
+    color: $inputs-button-alert-secondary-focus-color;
+    border: $inputs-button-alert-secondary-focus-border;
+    box-shadow: $inputs-button-alert-secondary-focus-shadow;
+  }
+
+  &:hover {
+    color: $inputs-button-alert-secondary-hover-color;
+    border: $inputs-button-alert-secondary-hover-border;
+    box-shadow: $inputs-button-alert-secondary-hover-shadow;
+  }
+
+  &:disabled {
+    color: $inputs-button-alert-secondary-disabled-color;
+    border: $inputs-button-alert-secondary-disabled-border;
+    box-shadow: $inputs-button-alert-secondary-disabled-hover-shadow;
+  }
+}
+
+@mixin button-link-disabled() {
+  color: $inputs-button-link-disabled-color;
+  text-shadow: $inputs-button-link-disabled-text-shadow;
+}
+
+@mixin button-link {
+  color: $inputs-button-link-color;
+  background-color: $inputs-button-link-background;
+
+  &:focus {
+    color: $inputs-button-link-focus-color;
+    text-shadow: $inputs-button-link-focus-shadow;
+  }
+
+  &:hover {
+    color: $inputs-button-link-hover-color;
+    text-shadow: $inputs-button-link-hover-shadow;
+  }
+
+  &:disabled {
+    @include button-link-disabled;
+  }
+}
+
+@mixin button-alert-link {
+  color: $inputs-button-alert-link-color;
+  background-color: $inputs-button-alert-link-background;
+
+  &:focus {
+    color: $inputs-button-alert-link-focus-color;
+    text-shadow: $inputs-button-alert-link-focus-shadow;
+  }
+
+  &:hover {
+    color: $inputs-button-alert-link-hover-color;
+    text-shadow: $inputs-button-alert-link-focus-shadow;
+  }
+
+  &:disabled {
+    color: $inputs-button-alert-link-disabled-color;
+  }
+}

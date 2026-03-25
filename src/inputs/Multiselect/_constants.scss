@@ -1,0 +1,103 @@
+@import '~@leveris/library-common/styles/constants';
+
+$inputs-multiselect-base-name: 'multiselect' !default;
+
+$inputs-multiselect-small-width: $inputs-small-width !default;
+$inputs-multiselect-medium-width: $inputs-medium-width !default;
+$inputs-multiselect-large-width: $inputs-large-width !default;
+
+$inputs-multiselect-has-error-border: $inputs-has-error-border !default;
+$inputs-multiselect-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-multiselect-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+$inputs-multiselect-inline-label-container-width: $inputs-label-inline-width !default;
+
+$inputs-multiselect-label-display: $inputs-label-display !default;
+$inputs-multiselect-label-display-inline: $inputs-label-display-inline !default;
+$inputs-multiselect-label-font: $inputs-label-font !default;
+$inputs-multiselect-label-font-size: $inputs-label-font-size !default;
+$inputs-multiselect-label-font-weight: $inputs-label-font-weight !default;
+$inputs-multiselect-label-line-height: $inputs-label-line-height !default;
+$inputs-multiselect-label-inline-text-align: $inputs-label-inline-text-align !default;
+$inputs-multiselect-label-inline-width: $inputs-label-inline-width !default;
+$inputs-multiselect-label-inline-margin-right: $inputs-label-inline-margin-right !default;
+$inputs-multiselect-label-inline-vertical-align: $inputs-label-inline-vertical-align !default;
+$inputs-multiselect-label-inline-line-height: $inputs-label-inline-line-height !default;
+
+$inputs-multiselect-inline-small-width: $inputs-inline-small-width !default;
+$inputs-multiselect-inline-medium-width: $inputs-inline-medium-width !default;
+$inputs-multiselect-inline-large-width: $inputs-inline-large-width !default;
+$inputs-multiselect-inline-full-width: $inputs-inline-full-width !default;
+
+$inputs-multiselect-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-multiselect-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+$inputs-multiselect-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+$inputs-multiselect-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-multiselect-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-multiselect-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-multiselect-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-multiselect-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-multiselect-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-multiselect-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+$inputs-multiselect-secondary-label-display: $inputs-secondary-label-display !default;
+$inputs-multiselect-secondary-label-font: $inputs-secondary-label-font !default;
+$inputs-multiselect-secondary-label-font-size: $inputs-secondary-label-font-size !default;
+$inputs-multiselect-secondary-label-font-weight: $inputs-secondary-label-font-weight !default;
+$inputs-multiselect-secondary-label-line-height: $inputs-secondary-label-line-height !default;
+
+$inputs-multiselect-display: $inputs-display !default;
+$inputs-multiselect-display-inline: $inputs-display-inline !default;
+$inputs-multiselect-box-sizing: $inputs-box-sizing !default;
+$inputs-multiselect-border: $inputs-border !default;
+$inputs-multiselect-border-radius: $inputs-border-radius !default;
+
+$inputs-multiselect-min-height: $inputs-height !default;
+$inputs-multiselect-width: $inputs-width !default;
+$inputs-multiselect-small-padding: $inputs-small-padding !default;
+$inputs-multiselect-small-min-height: $inputs-small-height !default;
+$inputs-multiselect-inline-margin-top: $inputs-inline-margin-top !default;
+$inputs-multiselect-inline-width: $inputs-inline-width !default;
+
+$inputs-multiselect-color: $inputs-color !default;
+$inputs-multiselect-background-color: $light-color !default;
+$inputs-multiselect-font: $inputs-font !default;
+$inputs-multiselect-font-weight: $inputs-font-weight !default;
+$inputs-multiselect-font-size: $inputs-font-size !default;
+$inputs-multiselect-padding: 7px 30px 7px $size-xs + 2 !default;
+
+$inputs-multiselect-placeholder-color: $inputs-placeholder-color !default;
+$inputs-multiselect-placeholder-font-weight: $inputs-placeholder-font-weight !default;
+$inputs-multiselect-placeholder-font-style: $inputs-placeholder-font-style !default;
+
+$inputs-multiselect-focus-border: $inputs-focus-border !default;
+$inputs-multiselect-focus-shadow: $inputs-focus-shadow !default;
+
+$inputs-multiselect-disabled-color: $inputs-disabled-color !default;
+$inputs-multiselect-disabled-background: $inputs-disabled-background !default;
+$inputs-multiselect-disabled-border: none !default;
+
+$inputs-multiselect-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-multiselect-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+$inputs-multiselect-group-table-margin-bottom: $inputs-group-table-margin-bottom !default;
+$inputs-multiselect-group-table-height: $inputs-group-table-height !default;
+
+$inputs-multiselect-validation-container-min-height: $inputs-validation-container-min-height !default;
+$inputs-multiselect-validation-message-margin-top: $inputs-validation-message-margin-top !default;
+
+$inputs-multiselect-dropdown-position: absolute !default;
+$inputs-multiselect-dropdown-background-color: $light-color !default;
+$inputs-multiselect-dropdown-border-radius: 1px !default;
+$inputs-multiselect-dropdown-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-multiselect-dropdown-z-index: ldb-map-get($z-index, dropdown) !default;
+$inputs-multiselect-dropdown-left: 0 !default;
+$inputs-multiselect-dropdown-top: calc(2px + 100%) !default;
+$inputs-multiselect-dropdown-padding-left: $size-m !default;
+$inputs-multiselect-dropdown-max-height: $size-2-m !default;
+$inputs-multiselect-dropdown-gradient-for-scroll: $size-m !default;
+
+$inputs-multiselect-checkbox-group-position: relative !default;
+$inputs-multiselect-checkbox-group-height: 30px !default;
+$inputs-multiselect-checkbox-group-margin-bottom: 8px !default;
+
+$inputs-multiselect-small-height: $inputs-small-height !default;

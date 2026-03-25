@@ -1,0 +1,122 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '~@leveris/library-common/styles/constants';
+
+$stepper-steps-display: flex !default;
+$stepper-steps-justify-content: center !default;
+$stepper-steps-wrap: wrap !default;
+
+$stepper-step-display: flex !default;
+$stepper-step-flex-basis: auto !default;
+$stepper-step-margin-bottom: $size-m !default;
+
+$stepper-step-content-display: inline-block !default;
+$stepper-step-content-width: 178px !default;
+
+$stepper-step-pill-color: $business-color-3 !default;
+$stepper-step-pill-next-color: $color-grey !default;
+
+$stepper-step-title-font-size: $font-size-xl !default;
+$stepper-step-title-font-weight: $font-weight-bold !default;
+$stepper-step-title-color: $color-black !default;
+$stepper-step-title-line-height: $size-xl !default;
+$stepper-step-title-next-color: $grey-color-10 !default;
+$stepper-step-title-next-font-weight: $font-weight-normal !default;
+
+$stepper-step-description-margin: $size-s 0 0 0 !default;
+$stepper-step-description-font-size: $font-size-m !default;
+$stepper-step-description-line-height: $size-ml !default;
+
+$stepper-step-arrow-display: flex !default;
+$stepper-step-arrow-content: '' !default;
+$stepper-step-arrow-width: 32px !default;
+$stepper-step-arrow-height: 32px !default;
+$stepper-step-arrow-margin-horizontal: $size-m !default;
+$stepper-step-arrow-background: url(~@leveris/library-common/assets/icons/breadcrumbs-arrow-right.svg) no-repeat !default;
+$stepper-step-arrow-background-position: center center !default;
+$stepper-step-arrow-margin: 12px $stepper-step-arrow-margin-horizontal !default;
+$stepper-step-arrow-last-display: none !default;
+
+$stepper-content-margin: $size-xl 0 0 0 !default;
+
+$stepper-footer-buttons-text-align: center !default;
+
+$block-name: 'lib-tabs-stepper';
+
+.#{$block-name} {
+  display: $stepper-steps-display;
+  flex-wrap: $stepper-steps-wrap;
+  justify-content: $stepper-steps-justify-content;
+
+  &__step {
+    display: $stepper-step-display;
+    flex-basis: $stepper-step-flex-basis;
+    margin-bottom: $stepper-step-margin-bottom;
+
+    &-content {
+      display: $stepper-step-content-display;
+      flex-basis: $stepper-step-content-width;
+      line-height: normal;
+    }
+
+    &-title {
+      font-size: $stepper-step-title-font-size;
+      font-weight: $stepper-step-title-font-weight;
+      color: $stepper-step-title-color;
+      line-height: $stepper-step-title-line-height;
+
+      &_prev {
+        color: $inputs-button-link-color;
+      }
+    }
+
+    &_next {
+      .#{$block-name}__step-title {
+        font-weight: $stepper-step-title-next-font-weight;
+        color: $stepper-step-title-next-color;
+      }
+    }
+
+    &_prev:hover {
+      .#{$block-name}__step-title,
+      .#{$block-name}__step-description {
+        color: $inputs-button-link-hover-color;
+      }
+    }
+
+    &-description {
+      margin: $stepper-step-description-margin;
+      font-size: $stepper-step-description-font-size;
+      color: $grey-color-1;
+      line-height: $stepper-step-description-line-height;
+    }
+
+    &-pill {
+      background-color: $stepper-step-pill-color;
+
+      &_next {
+        background-color: $stepper-step-pill-next-color;
+      }
+    }
+
+    &::after {
+      content: $stepper-step-arrow-content;
+      display: $stepper-step-arrow-display;
+      flex-basis: $stepper-step-arrow-width;
+      width: $stepper-step-arrow-width;
+      height: $stepper-step-arrow-height;
+      margin: $stepper-step-arrow-margin;
+      background: $stepper-step-arrow-background;
+      background-position: $stepper-step-arrow-background-position;
+    }
+
+    &_last {
+      &::after {
+        display: $stepper-step-arrow-last-display;
+      }
+    }
+  }
+
+  &__content {
+    margin: $stepper-content-margin;
+  }
+}

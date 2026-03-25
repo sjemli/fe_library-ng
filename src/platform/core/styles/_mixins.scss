@@ -1,0 +1,53 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import './constants';
+
+/* Deprecated - new ones in Library NG: mixins/media-queries - use @include screen */
+@mixin breakpoint-to($breakpoint: xlarge) {
+  $value: map-get($breakpoints, $breakpoint);
+
+  @if $value != null {
+    @media (max-width: $value) {
+      @content;
+    }
+  }
+}
+
+@mixin breakpoint-from($breakpoint: xlarge) {
+  $value: map-get($breakpoints, $breakpoint);
+
+  @if $value != null {
+    @media (min-width: $value) {
+      @content;
+    }
+  }
+}
+
+/* end of legacy mixins */
+
+@mixin grid-widget-section() {
+  grid-column: 1 / -1;
+  margin-top: -$container-grid-row-gap;
+}
+
+@mixin login-box() {
+  width: $login-box-max-width;
+  min-width: $login-box-min-width;
+  max-width: $login-box-max-width;
+  height: $login-box-height;
+  padding: $login-box-padding-small;
+  margin: $login-box-margin;
+  border-radius: $login-box-border-radius;
+  box-shadow: $login-box-shadow;
+  background-color: $login-box-background-color;
+
+  @include screen(xsmall) {
+    padding: $login-box-padding;
+  }
+
+  @include screen(small) {
+    height: $login-box-height-small;
+    margin: $login-box-margin-small;
+  }
+}
+

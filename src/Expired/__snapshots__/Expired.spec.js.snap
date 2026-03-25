@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Expired /> render() should be rendered 1`] = `
+<Connect(ErrorPage)
+  description={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="The link to this page is no longer available."
+      description="Expired link"
+      id="ldb.bo.library.expired.description"
+    />
+  }
+  title={
+    <InjectIntl(FormattedMessage)
+      defaultMessage="Unexpected error 410"
+      description="Expired link"
+      id="ldb.bo.library.expired.title"
+    />
+  }
+/>
+`;

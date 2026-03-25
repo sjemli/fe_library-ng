@@ -1,0 +1,36 @@
+@import '~@leveris/library-navigation/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import './constants';
+
+$block-name: 'ldb-lib-page-sidebar';
+
+
+.#{$block-name} {
+  box-sizing: border-box;
+  width: $page-sidebar-width-s;
+  padding: $page-sidebar-padding-s;
+  background-color: $page-sidebar-background-color;
+
+  @include screen($page-sidebar-breakpoint-m) {
+    position: absolute;
+    top: $page-sidebar-position-top;
+    right: 0;
+    bottom: 0;
+    width: $page-sidebar-width-m;
+    height: 100%;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: $page-sidebar-padding-m;
+    padding-top: $page-sidebar-padding-top-m;
+
+    &__content {
+      position: $page-sidebar-content-position;
+    }
+  }
+
+  @include screen($page-sidebar-breakpoint-l) {
+    width: $page-sidebar-width-l;
+    padding: $page-sidebar-padding-l;
+    padding-top: $page-sidebar-padding-top-l;
+  }
+}

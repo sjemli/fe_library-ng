@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Stepper /> render() should rendered nothing without props 1`] = `
+<div
+  className="lib-ldb-stepper"
+>
+  <TabsStepper
+    currentStepIndex={1}
+    showDescriptionUnderStepTitle={false}
+    steps={Array []}
+  />
+  <div
+    className="lib-ldb-stepper__content"
+  >
+    <ModalBoxContainer>
+      <ModalBox
+        className=""
+        headingClassName=""
+        modifiers={Array []}
+      >
+        <h2 />
+      </ModalBox>
+    </ModalBoxContainer>
+  </div>
+</div>
+`;

@@ -1,0 +1,6 @@
+$box-shadow-normal: 0 3px 8px 0 $shadow-color;
+$box-shadow-error: 0 0 6px 0 $shadow-color-alert, inset 0 1px 4px 0 $shadow-color-dark;
+$box-shadow-focus:
+  inset 0 0 0 1px $business-color-5,
+  inset 0 1px 4px 1px $shadow-color-dark,
+  0 0 6px 0 $shadow-color-focus;

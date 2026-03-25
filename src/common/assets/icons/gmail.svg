@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="29px" viewBox="0 0 38 29" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50.2 (55047) - http://www.bohemiancoding.com/sketch -->
+    <title>Icon 48 / Gmail</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-0.00277793211%" y1="50.0006371%" x2="100%" y2="50.0006371%" id="linearGradient-1">
+            <stop stop-color="#C8C8C8" offset="0%"></stop>
+            <stop stop-color="#CDCDCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-0.00234356691%" y1="49.9996311%" x2="100%" y2="49.9996311%" id="linearGradient-2">
+            <stop stop-color="#D9D9D9" offset="0%"></stop>
+            <stop stop-color="#E2E2E2" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Client-portal---FASTBANK" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="onboarding---email" transform="translate(-36.000000, -351.000000)">
+            <g id="Group-5" transform="translate(31.000000, 341.000000)">
+                <g id="Icon-48-/-Gmail">
+                    <g id="Gmail_Icon" transform="translate(5.000000, 10.000000)">
+                        <path d="M35.625,29 L2.375,29 C1.06320833,29 0,27.9181389 0,26.5833333 L0,2.41666667 C0,1.08186111 1.06320833,0 2.375,0 L35.625,0 C36.9367917,0 38,1.08186111 38,2.41666667 L38,26.5833333 C38,27.9181389 36.9367917,29 35.625,29 Z" id="Shape" fill="#EAEAEA" fill-rule="nonzero"></path>
+                        <path d="M5,29 L2.5,29 C1.11916667,29 0,27.9181389 0,26.5833333 L0,2.41666667 C0,1.08186111 1.11916667,0 2.5,0 C3.88083333,0 5,1.08186111 5,2.41666667 L5,29 Z" id="Shape" fill="#D54C3F" fill-rule="nonzero"></path>
+                        <path d="M33,29 L35.5,29 C36.8808333,29 38,27.9181389 38,26.5833333 L38,2.41666667 C38,1.08186111 36.8808333,0 35.5,0 C34.1191667,0 33,1.08186111 33,2.41666667 L33,29 Z" id="Shape" fill="#B63524" fill-rule="nonzero"></path>
+                        <path d="M36.9850833,4.46727273 C37.598625,4.023 38,3.28745455 38,2.45454545 C38,1.09881818 36.9367917,0 35.625,0 C35.119125,0 34.6496667,0.163636364 34.2649167,0.441818182 C34.2649167,0.441818182 19.0015833,11.9266364 19.0015833,11.9266364 L19,11.9274545 L18.9984167,11.9266364 L3.73508333,0.441818182 C3.35033333,0.163636364 2.880875,0 2.375,0 C1.06320833,0 0,1.09881818 0,2.45454545 C0,3.28745455 0.401375,4.023 1.01491667,4.46727273 L0.951583333,4.419 L19,18" id="Shape" fill="#DE5145" fill-rule="nonzero"></path>
+                        <path d="M37,4 L19,17" id="Shape" fill="#DE5145" fill-rule="nonzero"></path>
+                        <path d="M35,0 C34.4979286,0 34.032,0.164631637 33.6501429,0.444505419 C33.6501429,0.444505419 18.5015714,11.9991768 18.5015714,11.9991768 L18.5,12 L18.4984286,11.9991768 L3.34985714,0.444505419 C2.968,0.164631637 2.50207143,0 2,0 L35,0 Z" id="Shape" fill="#EFEFEF" fill-rule="nonzero"></path>
+                        <path d="M4.99920933,7.97145123 L1.00158134,4 L1,4.00317209 C1.08381103,4.08247423 1.17315675,4.1554322 1.26803716,4.222046 L1.20478355,4.17525773 L5,6.94686757 L4.99920933,8" id="Shape" fill="#C64132" fill-rule="nonzero"></path>
+                        <polyline id="Shape" fill="#E3E3E3" fill-rule="nonzero" points="17 19.7626557 5 29 5.00081811 8 16.9975457 19.759417"></polyline>
+                        <polygon id="Shape" fill="url(#linearGradient-1)" fill-rule="nonzero" points="16.4083005 20 19 17.8539025 5 7 5 7.96661357 16.405967 19.9966868"></polygon>
+                        <polygon id="Shape" fill="url(#linearGradient-2)" fill-rule="nonzero" points="25.0804781 29 33 29 33 7 18.6573705 17.6367829 16 19.7365431"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

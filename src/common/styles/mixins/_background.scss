@@ -1,0 +1,16 @@
+@mixin logo-background() {
+  background-image: $logo-background-image;
+  background-repeat: $logo-background-repeat;
+  background-size: $logo-background-size;
+  background-position: $logo-background-position;
+}
+
+@mixin project-background() {
+  background-image: $project-background-image;
+  background-color: $project-background-color;
+  background-repeat: $project-background-repeat;
+  background-size: $project-background-size;
+  background-attachment: $project-background-attachment;
+  background-position: $project-background-position;
+}
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="26px" height="14px" viewBox="0 0 26 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 46.2 (44496) - http://www.bohemiancoding.com/sketch -->
+    <title>Icon / eye nv hover</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Styleguide" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Breadcrumbs" transform="translate(-842.000000, -894.000000)">
+            <g id="Icon-/-eye-nv-hover" transform="translate(839.000000, 885.000000)">
+                <rect id="Rectangle-Copy" x="0" y="0" width="32" height="32"></rect>
+                <path d="M16,23 C7.06787109,23 3,16 3,16 C3,16 7.46850586,9 16,9 C24.5314941,9 29,16 29,16 C29,16 24.9321289,23 16,23 Z M16,17 C20.418278,17 24,16 24,16 C24,16 20.418278,15 16,15 C11.581722,15 8,16 8,16 C8,16 11.581722,17 16,17 Z" id="Combined-Shape" fill="#1C8CEC" fill-rule="evenodd"></path>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$inputs-validation-message-color: $alert-color !default;
+$inputs-validation-message-font: $default-font-family !default;
+$inputs-validation-message-font-weight: $font-weight-bold !default;
+$inputs-validation-message-font-size: $font-size-m !default;
+
+.validation-message {
+  color: $inputs-validation-message-color;
+  font-family: $inputs-validation-message-font;
+  font-weight: $inputs-validation-message-font-weight;
+  font-size: $inputs-validation-message-font-size;
+}

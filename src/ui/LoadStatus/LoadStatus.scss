@@ -1,0 +1,82 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$lib-ui-load-status-base-name: "lib-ui-load-status";
+$lib-ui-load-status-error-icon: url(~@leveris/library-common/assets/sad-emoji-red.svg) !default;
+$lib-ui-load-status-margin-left: 0 !default;
+
+.#{$lib-ui-load-status-base-name} {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+
+  &_center {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    @include screen(small) {
+      margin-left: $lib-ui-load-status-margin-left;
+    }
+  }
+
+  &__error-icon {
+    display: inline-block;
+    width: 56px;
+    height: 30px;
+    margin: 0 auto;
+    background-image: $lib-ui-load-status-error-icon;
+  }
+
+  &__error-text {
+    margin-top: $size-m;
+    font-size: $font-size-xl;
+    color: $color-red;
+    line-height: $size-xl;
+  }
+
+  &__refresh-link {
+    font-size: $font-size-m;
+    color: $business-color-3;
+    line-height: $size-ml;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  &_search {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin-top: 20px;
+    transform: translateY(-50%);
+
+    &.#{$lib-ui-load-status-base-name}_error {
+      position: static;
+      top: 0;
+      left: 0;
+      display: block;
+      transform: none;
+    }
+
+    .#{$lib-ui-load-status-base-name}__error-icon {
+      display: block;
+      width: 46px;
+      height: 25px;
+      margin: 0 auto;
+      background-size: cover;
+    }
+
+    .#{$lib-ui-load-status-base-name}__error-text {
+      font-size: $font-size-m;
+      line-height: $size-ml;
+    }
+
+    .#{$lib-ui-load-status-base-name}__refresh-button {
+      margin-top: $size-m;
+    }
+  }
+}
+

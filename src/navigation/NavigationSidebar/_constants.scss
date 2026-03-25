@@ -1,0 +1,58 @@
+@use '~@leveris/library-common/styles/constants';
+@use '~@leveris/library-common/styles/functions';
+
+$navigation-sidebar-width: 280px !default;
+$navigation-sidebar-navigation-height: 48px !default;
+$navigation-sidebar-navigation-border-width: 1px !default;
+$navigation-sidebar-navigation-border: $navigation-sidebar-navigation-border-width solid #e9e9e9 !default;
+$navigation-sidebar-navigation-background-color: #fff !default;
+$navigation-sidebar-navigation-box-shaddow-small: 0 8px 8px 0 rgba(0, 0, 0, 0.16) !default;
+$navigation-sidebar-z-index: functions.get(constants.$z-index, navigation-sidebar) !default;
+$navigation-sidebar-navigation-user-menu-width: constants.$size-3xl !default;
+$navigation-sidebar-user-menu-background-color-hover:  rgba(0, 0, 0, 0.04) !default;
+$navigation-sidebar-user-menu-background-color-focus: #e9e9e9 !default;
+$navigation-sidebar-user-menu-open-background-color-hover: #f8f8f8 !default;
+$navigation-sidebar-user-menu-item-z-index: functions.ldb-map-get(constants.$z-index, dropdown) !default;
+
+$navigation-sidebar-user-menu-display: inline-block !default;
+$navigation-sidebar-user-menu-relative: relative !default;
+$navigation-sidebar-user-menu-outline: none !default;
+
+$navigation-sidebar-user-menu-position: absolute !default;
+$navigation-sidebar-user-menu-min-width: 100% !default;
+$navigation-sidebar-user-menu-padding: 0 !default;
+$navigation-sidebar-user-menu-margin: 0 !default;
+$navigation-sidebar-user-menu-list-style: none !default;
+$navigation-sidebar-user-menu-border-radius: 6px !default;
+$navigation-sidebar-user-menu-background-color: constants.$light-color !default;
+$navigation-sidebar-user-menu-box-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$navigation-sidebar-user-menu-z-index: functions.ldb-map-get(constants.$z-index, dropdown) !default;
+
+$navigation-sidebar-user-open-display: block !default;
+$navigation-sidebar-user-open-width: 264px !default;
+$navigation-sidebar-user-open-padding: 6px 0 !default;
+
+$navigation-sidebar-user-content-padding: constants.$size-sm constants.$size-l !default;
+
+$navigation-sidebar-user-menu-additional-content-line-height: constants.$size-ml !default;
+$navigation-sidebar-user-menu-additional-content-font-size: constants.$font-size-base !default;
+$navigation-sidebar-user-menu-additional-content-font-weight: constants.$font-weight-medium !default;
+
+$navigation-sidebar-logo-padding: constants.$size-sm constants.$size-m !default;
+$navigation-sidebar-logo-padding-left-small: constants.$size-xl !default;
+
+$navigation-sidebar-dropdown-menu-link-padding: constants.$size-s constants.$size-l !default;
+$navigation-sidebar-dropdown-menu-link-color: #000 !default;
+$navigation-sidebar-dropdown-menu-link-background-color: #fff !default;
+$navigation-sidebar-dropdown-menu-link-color-active: #0377bb !default;
+$navigation-sidebar-dropdown-menu-link-background-color-active: #eff9ff !default;
+$navigation-sidebar-dropdown-menu-link-color-hover: #000 !default;
+$navigation-sidebar-dropdown-menu-link-background-color-hover: rgba(0, 0, 0, 0.02) !default;
+$navigation-sidebar-dropdown-menu-link-color-focus: #000 !default;
+$navigation-sidebar-dropdown-menu-link-background-color-focus: #fff !default;
+$navigation-sidebar-dropdown-menu-link-box-shaddow-focus: 0px 0px 16px rgba(35, 151, 218, 0.3) !default;
+
+$navigation-sidebar-icon-selected-background-color: #2397da !default;
+$navigation-sidebar-icon-margin-left: 16px !default;
+$navigation-sidebar-icon-width: 18px !default;
+$navigation-sidebar-icon-height: 18px !default;

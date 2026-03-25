@@ -1,0 +1,11 @@
+@import '../constants';
+
+$dropdown-arrow: "%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath  d='M1.33333 0.666735L0 2.00007L6 8.00007L12.0001 1.99911L10.6668 0.665771L5.99959 5.33299L1.33333 0.666735Z'%3E%3C/path%3E%3C/svg%3E";
+
+@mixin icon-dropdown-arrow($icon-background: black) {
+  mask: url("data:image/svg+xml, #{$dropdown-arrow}");
+  background-color: $icon-background;
+  mask-size: cover;
+  width: 12px;
+  height: 8px;
+}

@@ -1,0 +1,140 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<RecordStatus /> render() should be rendered with classname 1`] = `
+<RecordStatus
+  className="testClassName"
+  status="current"
+>
+  <Status
+    className="lib-record-status testClassName"
+    config={
+      Object {
+        "ACTIVE": Object {
+          "message": Object {
+            "defaultMessage": "Current",
+            "description": "Status name - Current",
+            "id": "ldb.status.statusCurrent",
+          },
+          "modifier": "current",
+        },
+        "CLOSED": Object {
+          "message": Object {
+            "defaultMessage": "Expired",
+            "description": "Status name - Expired",
+            "id": "ldb.status.statusExpired",
+          },
+          "modifier": "expired",
+        },
+        "CURRENT": Object {
+          "message": Object {
+            "defaultMessage": "Current",
+            "description": "Status name - Current",
+            "id": "ldb.status.statusCurrent",
+          },
+          "modifier": "current",
+        },
+        "DEFAULT": Object {
+          "message": undefined,
+          "modifier": "default",
+        },
+        "EXPIRED": Object {
+          "message": Object {
+            "defaultMessage": "Expired",
+            "description": "Status name - Expired",
+            "id": "ldb.status.statusExpired",
+          },
+          "modifier": "expired",
+        },
+        "FUTURE": Object {
+          "message": Object {
+            "defaultMessage": "Planned",
+            "description": "Status name - Planned",
+            "id": "ldb.status.statusPlanned",
+          },
+          "modifier": "planned",
+        },
+        "PLANNED": Object {
+          "message": Object {
+            "defaultMessage": "Planned",
+            "description": "Status name - Planned",
+            "id": "ldb.status.statusPlanned",
+          },
+          "modifier": "planned",
+        },
+      }
+    }
+    status="current"
+    usage="table"
+  >
+    <div
+      className="lib-status__table lib-status__table_current lib-record-status testClassName"
+    >
+      current
+    </div>
+  </Status>
+</RecordStatus>
+`;
+
+exports[`<RecordStatus /> render() should be rendered with status current 1`] = `
+<Status
+  className="lib-record-status"
+  config={
+    Object {
+      "ACTIVE": Object {
+        "message": Object {
+          "defaultMessage": "Current",
+          "description": "Status name - Current",
+          "id": "ldb.status.statusCurrent",
+        },
+        "modifier": "current",
+      },
+      "CLOSED": Object {
+        "message": Object {
+          "defaultMessage": "Expired",
+          "description": "Status name - Expired",
+          "id": "ldb.status.statusExpired",
+        },
+        "modifier": "expired",
+      },
+      "CURRENT": Object {
+        "message": Object {
+          "defaultMessage": "Current",
+          "description": "Status name - Current",
+          "id": "ldb.status.statusCurrent",
+        },
+        "modifier": "current",
+      },
+      "DEFAULT": Object {
+        "message": undefined,
+        "modifier": "default",
+      },
+      "EXPIRED": Object {
+        "message": Object {
+          "defaultMessage": "Expired",
+          "description": "Status name - Expired",
+          "id": "ldb.status.statusExpired",
+        },
+        "modifier": "expired",
+      },
+      "FUTURE": Object {
+        "message": Object {
+          "defaultMessage": "Planned",
+          "description": "Status name - Planned",
+          "id": "ldb.status.statusPlanned",
+        },
+        "modifier": "planned",
+      },
+      "PLANNED": Object {
+        "message": Object {
+          "defaultMessage": "Planned",
+          "description": "Status name - Planned",
+          "id": "ldb.status.statusPlanned",
+        },
+        "modifier": "planned",
+      },
+    }
+  }
+  status="current"
+  usage="table"
+/>
+`;

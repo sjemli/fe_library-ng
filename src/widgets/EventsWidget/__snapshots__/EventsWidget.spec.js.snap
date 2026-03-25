@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<EventsWidget /> render() should be rendered with loading 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="lib-events-widget"
+  error={false}
+  hideBorderLine={false}
+  loading={true}
+  modifiers={
+    Array [
+      "width-9",
+      "height-1",
+      "scrollable",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  title="Some Title"
+  withHeadingBackground={false}
+>
+  <EventsWidgetContent
+    entityType="TEST"
+    getEndpoint={Object {}}
+    searchEndpoint={Object {}}
+  />
+</Widget>
+`;
+
+exports[`<EventsWidget /> render() should be rendered with types loaded 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="lib-events-widget"
+  error={false}
+  hideBorderLine={false}
+  loading={true}
+  modifiers={
+    Array [
+      "width-9",
+      "height-1",
+      "scrollable",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  title="Some Title"
+  withHeadingBackground={false}
+>
+  <EventsWidgetContent
+    entityType="TEST"
+    getEndpoint={Object {}}
+    searchEndpoint={Object {}}
+    types={
+      Immutable.Map {
+        "SOME_TYPE": "Some type transaltion",
+      }
+    }
+  />
+</Widget>
+`;

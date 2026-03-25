@@ -1,0 +1,33 @@
+{
+  "name": "@leveris/theme-typhoon-backoffice",
+  "version": "1.0.0",
+  "description": "Typhoon Backoffice Theme",
+  "main": "index.scss",
+  "private": false,
+  "repository": "git@git.finfactory.com:fe_library-ng.git",
+  "publishConfig": {
+    "registry": "https://repository.lsdn.io/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean"
+  },
+  "keywords": [
+    "fe",
+    "react",
+    "redux",
+    "leveris",
+    "typhoon"
+  ],
+  "author": "fe@leveris.com",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@leveris/theme-leveris": "^2.7.0"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/stylelint-config": "^1.1.0"
+  }
+}

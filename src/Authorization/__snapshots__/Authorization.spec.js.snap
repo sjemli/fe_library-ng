@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Authorization /> should be render with required props only 1`] = `
+<selectScenarioComponent
+  availableScenarios={Immutable.List []}
+  setActiveScenario={[Function]}
+/>
+`;

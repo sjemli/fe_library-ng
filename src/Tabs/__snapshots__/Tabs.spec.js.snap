@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Tabs /> render() should be rendered with no tabs 1`] = `
+<ContextConsumer>
+  <Component />
+</ContextConsumer>
+`;
+
+exports[`<Tabs /> render() should be rendered with some tabs 1`] = `
+<ContextConsumer>
+  <Component />
+</ContextConsumer>
+`;

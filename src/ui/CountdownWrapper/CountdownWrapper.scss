@@ -1,0 +1,23 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-countdown-wrapper-blockname: 'lib-countdown-wrapper';
+
+.#{$lib-countdown-wrapper-blockname} {
+  &_inline {
+    display: inline;
+  }
+
+  &__countdown-message {
+    margin-bottom: $size-m;
+
+    &_inline {
+      display: inline;
+    }
+  }
+
+  &__countdown-content {
+    &_inline {
+      display: inline;
+    }
+  }
+}

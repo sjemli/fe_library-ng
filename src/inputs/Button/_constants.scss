@@ -1,0 +1,155 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$inputs-button-base-name: "inputs__button" !default;
+
+$inputs-button-font-family: $inputs-font !default;
+$inputs-button-font-size: $font-size-s !default;
+$inputs-button-font-weight: $font-weight-bold !default;
+$inputs-button-text-transform: uppercase !default;
+$inputs-button-line-height: $size-l !default;
+$inputs-button-letter-spacing: normal !default;
+
+$inputs-button-min-width: 140px !default;
+$inputs-button-height: $size-2xl !default;
+$inputs-button-small-height: $size-xl !default;
+$inputs-button-border: none !default;
+$inputs-button-border-radius: 1px !default;
+$inputs-button-box-sizing: border-box !default;
+$inputs-button-padding: 0 $size-m;
+
+$inputs-button-primary-background: $business-color-3 !default;
+$inputs-button-primary-color: $light-color !default;
+$inputs-button-primary-hover-background: $business-color-5 !default;
+$inputs-button-primary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-primary-focus-shadow: 0 0 10px 0 rgba(28,140,236,0.46) !default;
+$inputs-button-primary-disabled-background: $grey-color-4 !default;
+$inputs-button-primary-disabled-color: $grey-color-7 !default;
+$inputs-button-primary-disabled-hover-shadow: none !default;
+$inputs-button-primary-disabled-focus-shadow: none !default;
+$inputs-button-primary-submitting-background: linear-gradient(to right, $business-color-3 27%, $business-color-5 27%) !default;
+
+$inputs-button-secondary-background: $light-color !default;
+$inputs-button-secondary-color: $business-color-3 !default;
+$inputs-button-secondary-border: 1px solid $business-color-4 !default;
+$inputs-button-secondary-hover-color: $business-color-5 !default;
+$inputs-button-secondary-hover-border: 1px solid $business-color-5 !default;
+$inputs-button-secondary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-secondary-focus-shadow: 0 0 10px 0 rgba(28,140,236,0.46) !default;
+$inputs-button-secondary-focus-border: 1px solid $business-color-5 !default;
+$inputs-button-secondary-disabled-border: 1px solid $grey-color-4 !default;
+$inputs-button-secondary-disabled-color: $grey-color-4 !default;
+$inputs-button-secondary-disabled-hover-shadow: none !default;
+$inputs-button-secondary-submitting-background: linear-gradient(to right, $grey-color-12 27%, $light-color 27%) !default;
+
+$inputs-button-alert-background: $alert-color !default;
+$inputs-button-alert-color: $light-color !default;
+$inputs-button-alert-hover-background: $alert-color-2 !default;
+$inputs-button-alert-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-alert-focus-shadow: 0 0 8px 0 rgba(241,8,80,0.45) !default;
+$inputs-button-alert-disabled-background: $grey-color-4 !default;
+$inputs-button-alert-disabled-color: $grey-color-7 !default;
+$inputs-button-alert-disabled-hover-shadow: none !default;
+$inputs-button-alert-submitting-background: linear-gradient(to right, $alert-color 27%, $alert-color-2 27%) !default;
+
+$inputs-button-alert-secondary-background: $light-color !default;
+$inputs-button-alert-secondary-color: $alert-color !default;
+$inputs-button-alert-secondary-border: $border-width-normal solid $alert-color-2 !default;
+$inputs-button-alert-secondary-hover-color:  $color-red-hover !default;
+$inputs-button-alert-secondary-hover-border: $border-width-normal solid $color-red-hover !default;
+$inputs-button-alert-secondary-hover-shadow: 0 3px 8px 0 rgba(0,0,0,0.16) !default;
+$inputs-button-alert-secondary-focus-shadow: $inputs-button-alert-focus-shadow !default;
+$inputs-button-alert-secondary-focus-border: $border-width-normal solid $color-red-hover !default;
+$inputs-button-alert-secondary-disabled-border: $inputs-button-secondary-disabled-border !default;
+$inputs-button-alert-secondary-disabled-color: $inputs-button-secondary-disabled-color !default;
+$inputs-button-alert-secondary-disabled-hover-shadow: $inputs-button-secondary-disabled-hover-shadow !default;
+$inputs-button-alert-secondary-submitting-background: linear-gradient(to right, $grey-color-12 27%, $light-color 27%) !default;
+
+$inputs-button-link-background: transparent !default;
+$inputs-button-link-color: $business-color-3 !default;
+$inputs-button-link-hover-color: $business-color-5 !default;
+$inputs-button-link-focus-shadow: 0 0 8px rgba(28,140,236,0.5) !default;
+$inputs-button-link-disabled-color: $grey-color-4 !default;
+$inputs-button-link-disabled-text-shadow: none !default;
+
+$inputs-button-alert-link-background: transparent !default;
+$inputs-button-alert-link-color: $color-red !default;
+$inputs-button-alert-link-hover-color: $color-red-hover !default;
+$inputs-button-alert-link-focus-shadow: 0 0 8px rgba(241,8,80,0.45) !default;
+$inputs-button-alert-link-disabled-color: $grey-color-4 !default;
+
+$inputs-button-cursor: pointer !default;
+$inputs-button-disabled-cursor: not-allowed !default;
+
+$inputs-button-outline: none !default;
+
+$button-animation-background-size: 150% !default;
+$button-animation-animation-iteration-count: infinite !default;
+$button-animation-animation-duration: 2s !default;
+$button-animation-animation-timing-function: linear !default;
+$button-animation-animation-direction: reverse !default;
+
+
+@mixin button-animation() {
+  @include loading-button-animation();
+  background-size: $button-animation-background-size;
+  animation-iteration-count: $button-animation-animation-iteration-count;
+  animation-duration: $button-animation-animation-duration;
+  animation-timing-function: $button-animation-animation-timing-function;
+  animation-direction: $button-animation-animation-direction;
+}
+
+/* new variables */
+
+/* For mixins */
+$inputs-button-primary-focus-background: $business-color-5 !default;
+$inputs-button-secondary-focus-color: $business-color-3 !default;
+$inputs-button-alert-focus-background: $alert-color-2 !default;
+$inputs-button-alert-secondary-focus-color: $color-red-hover !default;
+$inputs-button-link-focus-color: $business-color-5 !default;
+$inputs-button-link-hover-shadow: none !default;
+$inputs-button-alert-link-focus-color: $color-red-hover !default;
+
+/* For button scss */
+$inputs-button-primary-disabled-dark-color: transparent !default;
+$inputs-button-secondary-dark-color: transparent !default;
+$inputs-button-secondary-dark-border: 0 solid transparent !default;
+$inputs-button-secondary-dark-background: transparent !default;
+$inputs-button-secondary-dark-focus-color: transparent !default;
+$inputs-button-secondary-dark-focus-border: 0 solid transparent !default;
+$inputs-button-secondary-dark-focus-shadow: none !default;
+$inputs-button-secondary-dark-hover-color: transparent !default;
+$inputs-button-secondary-dark-hover-border: 0 solid transparent !default;
+$inputs-button-secondary-dark-hover-shadow: none !default;
+$inputs-button-secondary-dark-disabled-color: transparent !default;
+$inputs-button-secondary-dark-disabled-border: 0 solid transparent !default;
+$inputs-button-secondary-dark-disabled-hover-shadow: none !default;
+$inputs-button-link-dark-color: transparent !default;
+$inputs-button-link-dark-background: transparent !default;
+$inputs-button-link-dark-focus-color: transparent !default;
+$inputs-button-link-dark-focus-shadow: none !default;
+$inputs-button-link-dark-hover-color: transparent !default;
+$inputs-button-link-dark-disabled-color: transparent !default;
+$inputs-button-alert-dark-disabled-color: transparent !default;
+$inputs-button-alert-dark-disabled-hover-shadow: none !default;
+$inputs-button-alert-dark-disabled-background: transparent !default;
+$inputs-button-alert-secondary-dark-color: transparent !default;
+$inputs-button-alert-secondary-dark-border: 0 solid transparent !default;
+$inputs-button-alert-secondary-dark-background: transparent !default;
+$inputs-button-alert-secondary-dark-focus-color: transparent !default;
+$inputs-button-alert-secondary-dark-focus-border: 0 solid transparent !default;
+$inputs-button-alert-secondary-dark-focus-shadow: none !default;
+$inputs-button-alert-secondary-dark-hover-color: transparent !default;
+$inputs-button-alert-secondary-dark-hover-border: 0 solid transparent !default;
+$inputs-button-alert-secondary-dark-hover-shadow: none !default;
+$inputs-button-alert-secondary-dark-disabled-color: transparent !default;
+$inputs-button-alert-secondary-dark-disabled-border: 0 solid transparent !default;
+$inputs-button-alert-secondary-dark-disabled-hover-shadow: none !default;
+$inputs-button-alert-link-dark-color: transparent !default;
+$inputs-button-alert-link-dark-background: transparent !default;
+$inputs-button-alert-link-dark-focus-color: transparent !default;
+$inputs-button-alert-link-dark-focus-shadow: none !default;
+$inputs-button-alert-link-dark-hover-color: transparent !default;
+$inputs-button-alert-link-dark-hover-shadow: none !default;
+$inputs-button-alert-link-dark-disabled-color: transparent !default;
+$inputs-button-primary-disabled-dark-background: transparent !default;

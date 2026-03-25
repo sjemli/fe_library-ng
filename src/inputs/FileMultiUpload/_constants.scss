@@ -1,0 +1,36 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$inputs-multiupload-small-width: $inputs-small-width !default;
+$inputs-multiupload-medium-width: $inputs-medium-width !default;
+$inputs-multiupload-large-width: $inputs-large-width !default;
+$inputs-multiupload-xlarge-width: $inputs-xlarge-width !default;
+$inputs-multiupload-full-width: $inputs-full-width !default;
+$inputs-multiupload-label-container-display: table !default;
+$inputs-multiupload-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+
+$inputs-multiupload-label-display: $inputs-label-display !default;
+$inputs-multiupload-label-color: $inputs-label-color !default;
+$inputs-multiupload-label-display-inline: $inputs-label-display-inline !default;
+$inputs-multiupload-label-font: $inputs-label-font !default;
+$inputs-multiupload-label-font-size: $inputs-label-font-size !default;
+$inputs-multiupload-label-font-weight: $inputs-label-font-weight !default;
+$inputs-multiupload-label-line-height: $inputs-label-line-height !default;
+$inputs-multiupload-label-margin-bottom: $size-xs !default;
+
+$inputs-multiupload-validation-container-display: $inputs-inline-validation-container-display !default;
+$inputs-multiupload-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+$inputs-multiupload-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-multiupload-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-multiupload-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-multiupload-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-multiupload-validation-container-margin-bottom: $size-s !default;
+$inputs-multiupload-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-multiupload-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-multiupload-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+$inputs-multiupload-upload-display: block !default;
+$inputs-multiupload-small-padding: $inputs-small-padding !default;
+$inputs-multiupload-small-height: $inputs-small-height !default;
+$inputs-multiupload-group-margin-bottom: $inputs-group-margin-bottom !default;
+
+$inputs-multiupload-description-margin-left: $size-s !default;

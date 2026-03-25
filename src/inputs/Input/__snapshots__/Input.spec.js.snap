@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Input /> With formProps Pass value to InputElement via formProsp 1`] = `
+<InputLayout
+  afterAddon=""
+  baseClassName="input"
+  beforeAddon=""
+  formProps={
+    Object {
+      "value": "test-value",
+    }
+  }
+  groupClassName=""
+  label=""
+  labelClassName=""
+  modifiers=""
+  noValidation={false}
+  secondaryLabel=""
+  secondaryLabelClassName=""
+  validationClassName=""
+>
+  <InputElement
+    baseClassName="input"
+    formProps={
+      Object {
+        "value": "test-value",
+      }
+    }
+    inputClassName=""
+    isPassword={false}
+    modifiers=""
+    noValidation={false}
+  />
+</InputLayout>
+`;
+
+exports[`<Input /> render() should component be rendered without props 1`] = `
+<InputLayout
+  afterAddon=""
+  baseClassName="input"
+  beforeAddon=""
+  formProps={Object {}}
+  groupClassName=""
+  label=""
+  labelClassName=""
+  modifiers=""
+  noValidation={false}
+  secondaryLabel=""
+  secondaryLabelClassName=""
+  validationClassName=""
+>
+  <InputElement
+    baseClassName="input"
+    formProps={Object {}}
+    inputClassName=""
+    isPassword={false}
+    modifiers=""
+    noValidation={false}
+  />
+</InputLayout>
+`;

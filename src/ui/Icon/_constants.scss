@@ -1,0 +1,23 @@
+$lib-icon: "lib-icon";
+$overlay-icon: #{$lib-icon}-overlay;
+
+$lib-icon-display: inline-block !default;
+$lib-icon-vertical-align: middle !default;
+$lib-icon-background-repeat: no-repeat !default;
+$lib-icon-background-position: 50% !default;
+
+$lib-icon-size-xsmall-square: 16px !default;
+$lib-icon-size-small-square: 32px !default;
+$lib-icon-size-medium-square: 48px !default;
+$lib-icon-size-large-square: 120px !default;
+
+$overlay-icon-display: inline-block !default;
+
+$overlay-icon-after-display: block !default;
+$overlay-icon-after-size: 16px !default;
+$overlay-icon-after-width: $overlay-icon-after-size !default;
+$overlay-icon-after-height: $overlay-icon-after-size !default;
+$overlay-icon-after-background-position: $lib-icon-background-position !default;
+$overlay-icon-after-background-size: contain !default;
+$overlay-icon-after-background-repeat: $lib-icon-background-repeat !default;
+

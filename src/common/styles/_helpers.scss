@@ -1,0 +1,21 @@
+@import 'constants';
+
+%grid-container {
+  display: grid;
+  grid-template-columns: $container-grid-template-columns;
+  grid-column-gap: $container-grid-column-gap;
+}
+
+%flex-container {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: flex-start;
+  align-items: flex-start;
+}
+
+%full-view-with-grid {
+  @extend %grid-container;
+
+  grid-column: 1 / -1;
+}
+

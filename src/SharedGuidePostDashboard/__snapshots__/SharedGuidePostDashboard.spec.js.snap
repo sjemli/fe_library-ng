@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-shared-guide-post-dashboard render() should be render without props 1`] = `
+<Connect(RequiredRights)
+  className="lib-shared-guide-post-dashboard__dashboard"
+  data={Array []}
+  heading={
+    Object {
+      "defaultMessage": "Teast heading message",
+      "id": "test.id",
+    }
+  }
+  rootPathName="test"
+/>
+`;

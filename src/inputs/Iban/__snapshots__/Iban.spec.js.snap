@@ -1,0 +1,148 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Iban /> render() should component be rendered with value - mount 1`] = `
+<Iban
+  defaultValue="nonformattediban"
+  formProps={Object {}}
+>
+  <Input
+    defaultValue="nonformattediban"
+    formProps={Object {}}
+    groupClassName=""
+    inputClassName=""
+    isPassword={false}
+    labelClassName=""
+    maskProps={
+      Object {
+        "guide": false,
+        "mask": [Function],
+        "unMask": [Function],
+      }
+    }
+    modifiers=""
+    noValidation={false}
+    onBlur={[Function]}
+    onFocus={[Function]}
+    secondaryLabelClassName=""
+    validationClassName=""
+    value="NONFORMATTEDIBAN"
+  >
+    <InputLayout
+      afterAddon=""
+      baseClassName="input"
+      beforeAddon=""
+      formProps={Object {}}
+      groupClassName=""
+      label=""
+      labelClassName=""
+      modifiers=""
+      noValidation={false}
+      secondaryLabel=""
+      secondaryLabelClassName=""
+      validationClassName=""
+    >
+      <div
+        className="input__group input__group_addon"
+      >
+        <InputElement
+          baseClassName="input"
+          defaultValue="nonformattediban"
+          formProps={Object {}}
+          inputClassName=""
+          isPassword={false}
+          maskProps={
+            Object {
+              "guide": false,
+              "mask": [Function],
+              "unMask": [Function],
+            }
+          }
+          modifiers=""
+          noValidation={false}
+          onBlur={[Function]}
+          onFocus={[Function]}
+          value="NONFORMATTEDIBAN"
+        >
+          <t
+            className="input__input"
+            defaultValue="nonformattediban"
+            guide={false}
+            mask={[Function]}
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            render={[Function]}
+            type="text"
+            value="NONFORMATTEDIBAN"
+          >
+            <input
+              className="input__input"
+              defaultValue="nonformattediban"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onFocus={[Function]}
+              type="text"
+            />
+          </t>
+        </InputElement>
+        <div
+          className="input__validation-container"
+        >
+          <ValidationMessage
+            className=""
+            show={false}
+          />
+        </div>
+      </div>
+    </InputLayout>
+  </Input>
+</Iban>
+`;
+
+exports[`<Iban /> render() should component be rendered with value - shallow 1`] = `
+<Input
+  formProps={Object {}}
+  groupClassName=""
+  inputClassName=""
+  isPassword={false}
+  labelClassName=""
+  maskProps={
+    Object {
+      "guide": false,
+      "mask": [Function],
+      "unMask": [Function],
+    }
+  }
+  modifiers=""
+  noValidation={false}
+  onBlur={[Function]}
+  onFocus={[Function]}
+  secondaryLabelClassName=""
+  validationClassName=""
+  value="nonformattediban"
+/>
+`;
+
+exports[`<Iban /> render() should component be rendered without props 1`] = `
+<Input
+  formProps={Object {}}
+  groupClassName=""
+  inputClassName=""
+  isPassword={false}
+  labelClassName=""
+  maskProps={
+    Object {
+      "guide": false,
+      "mask": [Function],
+      "unMask": [Function],
+    }
+  }
+  modifiers=""
+  noValidation={false}
+  onBlur={[Function]}
+  onFocus={[Function]}
+  secondaryLabelClassName=""
+  validationClassName=""
+  value=""
+/>
+`;

@@ -1,0 +1,9 @@
+@import '~@leveris/library-common/styles/constants';
+
+$ldb-lib-modal-widget-footer-buttons: "ldb-lib-modal-widget-footer-buttons";
+
+$ldb-lib-modal-widget-footer-buttons-margin-top: $size-xl !default;
+
+.#{$ldb-lib-modal-widget-footer-buttons} {
+  margin-top: $ldb-lib-modal-widget-footer-buttons-margin-top;
+}

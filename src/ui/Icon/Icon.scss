@@ -1,0 +1,58 @@
+@import './mixins';
+
+
+.#{$lib-icon} {
+  position: relative;
+  display: $lib-icon-display;
+  vertical-align: $lib-icon-vertical-align;
+  background-position: $lib-icon-background-position;
+  background-repeat: $lib-icon-background-repeat;
+
+  .#{$overlay-icon} {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: $overlay-icon-display;
+    margin: 0;
+
+    &::after {
+      content: '';
+      display: $overlay-icon-after-display;
+      width: $overlay-icon-after-width;
+      height: $overlay-icon-after-height;
+      background-position: $overlay-icon-after-background-position;
+      background-size: $overlay-icon-after-background-size;
+      background-repeat: $overlay-icon-after-background-repeat;
+    }
+
+    &_failed::after {
+      background-image: $lib-overlay-failed;
+    }
+
+    &_not-verified::after {
+      background-image: $lib-overlay-not-verified;
+    }
+
+    &_unable-verify::after {
+      background-image: $lib-overlay-unable-verify;
+    }
+
+    &_verified::after {
+      background-image: $lib-overlay-verified;
+    }
+  }
+
+  @include lib-icon-sizes();
+
+  &_button {
+    border: 0;
+    outline: none;
+  }
+
+  &_clickable {
+    cursor: pointer;
+  }
+}
+
+@include lib-icon-masks();
+@include lib-icons();

@@ -1,0 +1,6 @@
+@use '~@leveris/library-common/styles/constants';
+
+$lib-tree-item-border-left: 2px solid #e9e9e9 !default;
+$lib-tree-item-content-padding: constants.$size-sm constants.$size-s !default;
+$lib-tree-item-color: #000 !default;
+$lib-tree-item-first-lever-border-left: 2px solid transparent !default;

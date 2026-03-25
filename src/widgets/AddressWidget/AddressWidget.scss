@@ -1,0 +1,37 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-widget/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+.lib-address-widget {
+  overflow: hidden;
+
+  &__widget-header {
+    > hr {
+      margin-left: calc(50% + #{$size-m});
+    }
+
+    &_single > hr {
+      margin-left: 0;
+    }
+  }
+
+  &__widget-content {
+    padding: 0;
+  }
+
+  &__widget-footer {
+    left: 0;
+
+    @include screen(small) {
+      left: 50%;
+    }
+
+    &_single {
+      left: 0;
+
+      @include screen(small) {
+        left: 0;
+      }
+    }
+  }
+}

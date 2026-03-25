@@ -1,0 +1,22 @@
+@import '~@leveris/library-input/constants';
+
+$block-name: 'lib-formatted-form-text';
+
+.#{$block-name} {
+  display: flex;
+  align-items: center;
+  height: $inputs-input-height;
+  margin-bottom: $inputs-input-label-container-margin-bottom;
+
+  &__label {
+    width: $inputs-input-inline-label-container-width;
+    margin-right: $inputs-input-label-inline-margin-right;
+    font-family: $inputs-input-label-font;
+    font-size: $inputs-input-label-font-size;
+    font-weight: $inputs-input-label-font-weight;
+    color: $inputs-input-label-color;
+    line-height: $inputs-input-label-line-height;
+    vertical-align: $inputs-input-label-inline-vertical-align;
+    text-align: $inputs-input-label-inline-text-align;
+  }
+}

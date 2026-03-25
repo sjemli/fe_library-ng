@@ -1,0 +1,102 @@
+@import '~@leveris/library-common/styles/_constants.scss';
+
+$base-name: 'lib-progress-stepper';
+$lib-progress-stepper-width: 100% !default;
+$lib-progress-stepper-margin-bottom: $size-l !default;
+$lib-progress-stepper-line-height: 2px !default;
+$lib-progress-stepper-line-z-index: ldb-map-get($z-index, base) !default;
+$lib-progress-stepper-line-top: $size-m !default;
+$lib-progress-stepper-step-z-index: ldb-map-get($z-index, stepper) !default;
+$lib-progress-stepper-step-min-width: 90px !default;
+$lib-progress-stepper-step-icon-width: $icon-size !default;
+$lib-progress-stepper-step-icon-height: $icon-size !default;
+$lib-progress-stepper-step-icon-font-weight: $font-weight-bold !default;
+$lib-progress-stepper-step-icon-outline-width: $size-xs !default;
+$lib-progress-stepper-step-icon-outline-color: transparent !default;
+$lib-progress-stepper-step-label-width: 80px !default;
+$lib-progress-stepper-step-label-font-size: $font-size-m !default;
+$lib-progress-stepper-step-label-margin-top: $size-xs !default;
+$lib-progress-stepper-step-label-font-weight: $font-weight-bold !default;
+$lib-progress-stepper-step-sublabel-font-style: italic !default;
+
+.#{$base-name} {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  max-width: $lib-progress-stepper-width;
+  margin-bottom: $lib-progress-stepper-margin-bottom;
+  text-align: center;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: $lib-progress-stepper-line-top;
+    z-index: $lib-progress-stepper-line-z-index;
+    display: block;
+    width: $lib-progress-stepper-width;
+    height: $lib-progress-stepper-line-height;
+    background-image: url('./assets/dotted-line.svg');
+    background-repeat: repeat-x;
+  }
+
+  &__step {
+    z-index: $lib-progress-stepper-step-z-index;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: $lib-progress-stepper-step-min-width;
+    margin-bottom: 10px;
+    text-align: center;
+
+    &_clickable {
+      cursor: pointer;
+    }
+  }
+
+  &__step-icon {
+    width: $lib-progress-stepper-step-icon-width;
+    height: $lib-progress-stepper-step-icon-height;
+    font-size: $font-size-xl;
+    font-weight: $lib-progress-stepper-step-icon-font-weight;
+    line-height: $lib-progress-stepper-step-icon-height;
+    border: 2px solid;
+    border-radius: 50%;
+    outline-style: solid;
+    outline-color: $lib-progress-stepper-step-icon-outline-color;
+    outline-width: $lib-progress-stepper-step-icon-outline-width;
+    background-color: $light-color;
+
+    &_complete {
+      border-color: $grey-color-6;
+      background-image: url('./assets/tick-black.svg');
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    &_pending {
+      color: $color-black;
+      border-color: $business-color-2;
+    }
+
+    &_uncomplete {
+      color: $grey-color-4;
+      border-color: $grey-color-4;
+    }
+  }
+
+  &__step-label {
+    min-width: $lib-progress-stepper-step-label-width;
+    margin: $lib-progress-stepper-step-label-margin-top 0 0;
+    font-size: $lib-progress-stepper-step-label-font-size;
+    font-weight: $lib-progress-stepper-step-label-font-weight;
+  }
+
+  &__step-sublabel {
+    font-size: $font-size-s;
+    font-style: $lib-progress-stepper-step-sublabel-font-style;
+    color: $info-color;
+  }
+}

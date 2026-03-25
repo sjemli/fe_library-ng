@@ -1,0 +1,39 @@
+{
+  "name": "@leveris/library-widget-section",
+  "version": "1.0.1",
+  "description": "Library widget section component",
+  "main": "index.js",
+  "repository": "git@git.finfactory.com:fe_library-ng",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "^1.3.1",
+    "@leveris/eslint-config-apollo": "^1.12.0",
+    "@leveris/jest-config": "^3.9.0"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.19.0",
+    "@leveris/library-dropdown-button": "^2.3.2",
+    "@leveris/library-formatted-message": "^1.2.1",
+    "@leveris/library-section-line": "^1.0.3",
+    "@leveris/library-utils": "^2.8.0",
+    "@leveris/library-widget-dashboard": "^1.0.1"
+  }
+}

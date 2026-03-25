@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-forrmatted-interval/FormattedInterval render should be change tagName 1`] = `
+<InjectIntl(FormattedMessage)
+  className="lib-formatted-interval"
+  defaultMessage="{from} - {to}"
+  description="Library interval formater"
+  id="lib.formattedInterval.interval"
+  tagName="div"
+  values={
+    Object {
+      "from": <span>
+        3.40
+      </span>,
+      "to": <span>
+        5.40
+      </span>,
+    }
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedInterval render should be changed className 1`] = `
+<InjectIntl(FormattedMessage)
+  className="lib-formatted-interval test-classes"
+  defaultMessage="{from} - {to}"
+  description="Library interval formater"
+  id="lib.formattedInterval.interval"
+  tagName="span"
+  values={
+    Object {
+      "from": <span>
+        3.40
+      </span>,
+      "to": <span>
+        5.40
+      </span>,
+    }
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedInterval render should be render with required props 1`] = `
+<InjectIntl(FormattedMessage)
+  className="lib-formatted-interval"
+  defaultMessage="{from} - {to}"
+  description="Library interval formater"
+  id="lib.formattedInterval.interval"
+  tagName="span"
+  values={
+    Object {
+      "from": <span>
+        3.40
+      </span>,
+      "to": <span>
+        5.40
+      </span>,
+    }
+  }
+/>
+`;

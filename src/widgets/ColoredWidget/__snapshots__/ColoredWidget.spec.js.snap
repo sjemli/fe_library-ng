@@ -1,0 +1,169 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ColoredWidget /> render() should be rendered 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="lib-colored-widget lib-colored-widget_grey"
+  error={false}
+  hideBorderLine={true}
+  intl={
+    Object {
+      "defaultFormats": Object {},
+      "defaultLocale": "en",
+      "formatDate": [Function],
+      "formatHTMLMessage": [Function],
+      "formatMessage": [Function],
+      "formatNumber": [Function],
+      "formatPlural": [Function],
+      "formatRelative": [Function],
+      "formatTime": [Function],
+      "formats": Object {},
+      "formatters": Object {
+        "getDateTimeFormat": [Function],
+        "getMessageFormat": [Function],
+        "getNumberFormat": [Function],
+        "getPluralFormat": [Function],
+        "getRelativeFormat": [Function],
+      },
+      "locale": "en",
+      "messages": Object {},
+      "now": [Function],
+      "onError": [Function],
+      "textComponent": "span",
+      "timeZone": null,
+    }
+  }
+  loading={false}
+  modifiers={
+    Array [
+      "width-3",
+      "no-padding",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  withHeadingBackground={true}
+>
+  <ColoredWidgetContent
+    topContent={
+      <div>
+        Top content
+      </div>
+    }
+  >
+    Content
+  </ColoredWidgetContent>
+</Widget>
+`;
+
+exports[`<ColoredWidget /> render() should be rendered with different color 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="lib-colored-widget lib-colored-widget_indigo"
+  error={false}
+  hideBorderLine={true}
+  intl={
+    Object {
+      "defaultFormats": Object {},
+      "defaultLocale": "en",
+      "formatDate": [Function],
+      "formatHTMLMessage": [Function],
+      "formatMessage": [Function],
+      "formatNumber": [Function],
+      "formatPlural": [Function],
+      "formatRelative": [Function],
+      "formatTime": [Function],
+      "formats": Object {},
+      "formatters": Object {
+        "getDateTimeFormat": [Function],
+        "getMessageFormat": [Function],
+        "getNumberFormat": [Function],
+        "getPluralFormat": [Function],
+        "getRelativeFormat": [Function],
+      },
+      "locale": "en",
+      "messages": Object {},
+      "now": [Function],
+      "onError": [Function],
+      "textComponent": "span",
+      "timeZone": null,
+    }
+  }
+  loading={false}
+  modifiers={
+    Array [
+      "width-3",
+      "no-padding",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  withHeadingBackground={true}
+>
+  <ColoredWidgetContent
+    topContent={
+      <div>
+        Top content
+      </div>
+    }
+  >
+    Content
+  </ColoredWidgetContent>
+</Widget>
+`;
+
+exports[`<ColoredWidget /> render() should be rendered with empty content 1`] = `
+<Widget
+  blockName="ldb-lib-widget"
+  className="lib-colored-widget lib-colored-widget_grey"
+  error={false}
+  hideBorderLine={false}
+  intl={
+    Object {
+      "defaultFormats": Object {},
+      "defaultLocale": "en",
+      "formatDate": [Function],
+      "formatHTMLMessage": [Function],
+      "formatMessage": [Function],
+      "formatNumber": [Function],
+      "formatPlural": [Function],
+      "formatRelative": [Function],
+      "formatTime": [Function],
+      "formats": Object {},
+      "formatters": Object {
+        "getDateTimeFormat": [Function],
+        "getMessageFormat": [Function],
+        "getNumberFormat": [Function],
+        "getPluralFormat": [Function],
+        "getRelativeFormat": [Function],
+      },
+      "locale": "en",
+      "messages": Object {},
+      "now": [Function],
+      "onError": [Function],
+      "textComponent": "span",
+      "timeZone": null,
+    }
+  }
+  loading={false}
+  modifiers={
+    Array [
+      "width-3",
+      "no-padding",
+    ]
+  }
+  showTitleIcon={false}
+  showTooltip={false}
+  withHeadingBackground={true}
+>
+  <ColoredWidgetContent
+    emptyContent={
+      <div>
+        Empty content
+      </div>
+    }
+  >
+    Content
+  </ColoredWidgetContent>
+</Widget>
+`;

@@ -1,0 +1,11 @@
+@import './mixins';
+
+$block-name: 'lib-widget-columns';
+
+.#{$block-name} {
+  @include widget-columns-container;
+
+  &__column {
+    @include widget-column;
+  }
+}

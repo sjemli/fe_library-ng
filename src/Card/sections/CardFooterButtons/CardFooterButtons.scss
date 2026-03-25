@@ -1,0 +1,11 @@
+@import '../../constants';
+
+$block-name: 'lib-card-footer-buttons';
+
+$primary-button-margin-right: $size-s !default;
+
+.#{$block-name} {
+  &__primary-button {
+    margin-right: $primary-button-margin-right;
+  }
+}

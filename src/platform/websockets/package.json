@@ -1,0 +1,33 @@
+{
+  "name": "@leveris/platform-websockets",
+  "version": "2.0.0",
+  "description": "Websockets",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@leveris.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "^1.13.0",
+    "@leveris/library-dll": "^3",
+    "@leveris/stylelint-config": "latest",
+    "rimraf": "^3"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.15.0",
+    "@leveris/library-utils": "^2.8.0",
+    "@leveris/platform-session": "^2.0.0"
+  }
+}

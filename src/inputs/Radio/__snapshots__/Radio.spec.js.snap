@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Radio /> render() should component be rendered without props 1`] = `
+<div
+  className="radio__group radio_simple"
+>
+  <input
+    className="radio__input"
+    id="123456789"
+    name=""
+    onBlur={[Function]}
+    onChange={[Function]}
+    onFocus={[Function]}
+    type="radio"
+  />
+  <label
+    className="radio__label radio__label_no-label"
+    htmlFor="123456789"
+  >
+    <div
+      className="radio__label-container"
+    />
+  </label>
+  <div
+    className="radio__check"
+  />
+</div>
+`;

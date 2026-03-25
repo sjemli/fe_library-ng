@@ -1,0 +1,103 @@
+@import "../styles/constants.scss";
+
+$block-name: 'div-table';
+
+$table-table-display: table !default;
+$table-table-width: 100% !default;
+$table-border-collapse: collapse !default;
+$table-border-spacing: 0 !default;
+
+$table-thead-border-bottom: 2px solid $grey-color-5 !default;
+
+$table-tbody-tr-background-color: $light-color !default;
+$table-tbody-tr-hover-background-color: $grey-color-7 !default;
+
+$table-tr-bottom-border: 1px solid $grey-color-5 !default;
+
+$table-cell-padding: $size-s $size-m !default;
+$table-cell-color: $grey-color-1 !default;
+$table-cell-text-align: left !default;
+$table-cell-box-sizing: border-box !default;
+
+$table-th-font-weight: $font-weight-bold !default;
+
+$table-td-height: $size-2xl !default;
+
+$table-scrollable-parts-width: 100% !default;
+
+$table-scrollable-tr-width: 100% !default;
+$table-scrollable-tr-display: table !default;
+$table-scrollable-tr-table-layout: fixed !default;
+
+$table-scrollable-thead-display: table !default;
+$table-scrollable-thead-table-layout: fixed !default;
+
+$table-scrollable-tbody-display: block !default;
+$table-scrollable-tbody-overflow-x: auto !default;
+
+$table-responsive-dots-display: block !default;
+$table-responsive-dots-background-image: linear-gradient(to right, #ccc 50%, transparent 0) !default;
+$table-responsive-dots-background-repeat: repeat-x !default;
+$table-responsive-dots-background-position: top 14px center !default;
+$table-responsive-dots-background-size: 8px 1px !default;
+$table-responsive-dots-margin: 0 $size-xs !default;
+$table-responsive-dots-flex-grow: 1 !default;
+$table-responsive-header-font-weight: normal !default;
+$table-responsive-td-padding: $size-s $size-m !default;
+
+$table-responsive-breakpoint-max-width: 770px !default;
+
+.#{$block-name} {
+  display: $table-table-display;
+  width: $table-table-width;
+  border-collapse: $table-border-collapse;
+  border-spacing: $table-border-spacing;
+  &-section {
+    display: table-row-group;
+    &_thead {
+      border-bottom: $table-thead-border-bottom;
+      .#{$block-name}-row {
+        &:hover {
+          background-color: inherit;
+        }
+      }
+    }
+    &_tbody {
+      .#{$block-name}-row {
+        background-color: $table-tbody-tr-background-color;
+        border-bottom: $table-tr-bottom-border;
+      }
+    }
+  }
+  &-row {
+    display: table-row;
+    &_clickable {
+      cursor: pointer;
+      &:hover {
+        background-color: $table-tbody-tr-hover-background-color;
+      }
+    }
+  }
+  &-cell {
+    display: table-cell;
+    padding: $table-cell-padding;
+    text-align: $table-cell-text-align;
+    color: $table-cell-color;
+    box-sizing: $table-cell-box-sizing;
+    &_th {
+      font-weight: $table-th-font-weight;
+    }
+
+    &_td {
+      height: $table-td-height;
+    }
+
+    &_center {
+      text-align: center;
+    }
+
+    &_right {
+      text-align: right;
+    }
+  }
+}

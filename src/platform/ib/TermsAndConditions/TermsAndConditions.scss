@@ -1,0 +1,20 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '../common/styles/constants';
+
+$base_classname: 'sign-up-custom-tac';
+
+$sign-up-form-submit-margin: $sign-up-submit-margin !default;
+
+.#{$base_classname} {
+  @include login-box;
+
+  &__button {
+    &_submit {
+      margin: $sign-up-form-submit-margin;
+    }
+  }
+
+  &__acceptance-text {
+    margin: $size-xl 0;
+  }
+}

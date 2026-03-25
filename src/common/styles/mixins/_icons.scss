@@ -1,0 +1,16 @@
+@import '../constants';
+
+@mixin icon-container($size: $icon-size) {
+  display: inline-block;
+  background: inherit;
+  vertical-align: middle;
+  background-repeat: no-repeat;
+  background-position: center center;
+  width: $size;
+  height: $size;
+}
+
+@mixin icon($image-path, $size: $icon-size) {
+  @include icon-container($size);
+  background-image: $image-path;
+}

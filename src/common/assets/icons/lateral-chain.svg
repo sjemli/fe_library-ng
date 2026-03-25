@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 54 (76480) - https://sketchapp.com -->
+    <title>icon / outline / lateral</title>
+    <desc>Created with Sketch.</desc>
+    <g id="icon-/-outline-/-lateral" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="Rectangle" fill-rule="nonzero" x="0" y="0" width="32" height="32"></rect>
+        <path d="M16,28 C9.372583,28 4,22.627417 4,16 C4,9.372583 9.372583,4 16,4 C22.627417,4 28,9.372583 28,16 C28,22.627417 22.627417,28 16,28 Z M16,26 C21.5228475,26 26,21.5228475 26,16 C26,10.4771525 21.5228475,6 16,6 C10.4771525,6 6,10.4771525 6,16 C6,21.5228475 10.4771525,26 16,26 Z M15.25,19.748079 L19,19.748079 C19.6903559,19.748079 20.25,20.307723 20.25,20.998079 C20.25,21.6884349 19.6903559,22.248079 19,22.248079 L14,22.248079 C13.3096441,22.248079 12.75,21.6884349 12.75,20.998079 L12.75,9.99807897 C12.75,9.30772303 13.3096441,8.74807897 14,8.74807897 C14.6903559,8.74807897 15.25,9.30772303 15.25,9.99807897 L15.25,19.748079 Z" id="Shape" fill="#BDBDBD"></path>
+    </g>
+</svg>

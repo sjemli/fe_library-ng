@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<NavigationMenuItem /> render() Active MenuItem with props 1`] = `
+<li
+  className="navigation-menu-item navigation-menu-item_active"
+  onClick={[MockFunction]}
+  role="presentation"
+>
+  <Link
+    className="navigation-menu-item__link"
+    disabled={false}
+  />
+</li>
+`;
+
+exports[`<NavigationMenuItem /> render() MenuItem with no props 1`] = `
+<li
+  className="navigation-menu-item"
+  onClick={[Function]}
+  role="presentation"
+>
+  <Link
+    className="navigation-menu-item__link"
+    disabled={false}
+  />
+</li>
+`;
+
+exports[`<NavigationMenuItem /> render() Responsive MenuItem with props 1`] = `
+<li
+  className="navigation-menu-item navigation-menu-item_responsive-dropdown"
+  onClick={[MockFunction]}
+  role="presentation"
+>
+  <Link
+    className="navigation-menu-item__link"
+    disabled={false}
+  />
+</li>
+`;
+
+exports[`<NavigationMenuItem /> render() Separator MenuItem 1`] = `
+<li
+  className="navigation-menu-item navigation-menu-item__divider"
+  onClick={[MockFunction]}
+  role="divider"
+/>
+`;

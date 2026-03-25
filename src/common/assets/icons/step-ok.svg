@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.3 (51167) - http://www.bohemiancoding.com/sketch -->
+    <title>step ok</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Client-portal---FASTBANK" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="card-overview-dispatched" transform="translate(-38.000000, -200.000000)">
+            <g id="Group-2" transform="translate(10.000000, 200.000000)">
+                <g id="step-ok" transform="translate(28.000000, 0.000000)">
+                    <circle id="Oval" fill="#43A047" opacity="0.9" cx="16" cy="16" r="16"></circle>
+                    <g id="Icon-/-thicker-white">
+                        <rect id="Rectangle" x="0" y="0" width="32" height="32"></rect>
+                        <path d="M11.8434679,16.0680048 C11.1965121,15.421049 10.1421897,15.422022 9.49130324,16.0729085 C8.83587895,16.7283328 8.83822137,17.7768949 9.48639959,18.4250731 L13.0860277,22.0247012 C13.4961818,22.4348553 14.0700667,22.5845907 14.6010814,22.4734016 C14.9314096,22.4179977 15.2481789,22.2622971 15.5033724,22.0071036 L23.2933298,12.8463032 C23.9414221,12.1982108 23.9433219,11.1410157 23.2924355,10.4901292 C22.6370112,9.83470492 21.586654,9.83884239 20.9362615,10.4892349 L14.2859012,18.5104382 L11.8434679,16.0680048 Z" id="Combined-Shape" fill="#FFFFFF" fill-rule="evenodd"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

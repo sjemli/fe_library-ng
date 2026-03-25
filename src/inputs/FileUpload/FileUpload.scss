@@ -1,0 +1,114 @@
+@import '~@leveris/library-common/styles/constants';
+
+$inputs-upload-base-name: 'file-upload';
+
+$inputs-upload-has-error-border: $inputs-has-error-border !default;
+$inputs-upload-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-upload-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-upload-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+$inputs-upload-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+$inputs-upload-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-upload-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-upload-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-upload-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-upload-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-upload-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-upload-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+$inputs-upload-input-display-inline: $inputs-display-inline !default;
+$inputs-upload-input-min-height: $inputs-height !default;
+
+$inputs-upload-small-min-height: $inputs-small-height !default;
+
+$inputs-upload-input-focus-border: $inputs-focus-border !default;
+$inputs-upload-input-focus-box-shadow: $inputs-focus-shadow !default;
+
+$inputs-upload-input-disabled-border: none !default;
+
+$inputs-upload-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-upload-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+$inputs-upload-group-table-margin-bottom: $inputs-group-table-margin-bottom !default;
+
+.#{$inputs-upload-base-name} {
+  &__group {
+    margin-bottom: $inputs-upload-group-margin-bottom;
+  }
+
+  &__input {
+    min-height: $inputs-upload-input-min-height;
+  }
+
+}
+
+.has-error {
+
+  .#{$inputs-upload-base-name}__input {
+    border: $inputs-upload-has-error-border;
+    box-shadow: $inputs-upload-has-error-shadow;
+
+    &:focus {
+      border: $inputs-upload-input-focus-border;
+      box-shadow: $inputs-upload-input-focus-box-shadow;
+    }
+  }
+}
+
+.inputs_small {
+
+  .#{$inputs-upload-base-name}__input {
+    min-height: $inputs-upload-small-min-height;
+    margin-top: $size-xs;
+  }
+}
+
+.inputs_inline {
+
+  .#{$inputs-upload-base-name}__group {
+    margin-bottom: $inputs-upload-group-inline-margin-bottom;
+  }
+
+  .#{$inputs-upload-base-name}__input {
+    display: $inputs-upload-input-display-inline;
+    margin-top: 0;
+  }
+
+  .#{$inputs-upload-base-name}__file-name {
+    position: $inputs-upload-inline-validation-container-position;
+    display: $inputs-upload-inline-validation-container-display;
+    margin-left: $inputs-upload-inline-validation-container-margin-left;
+    margin-top: $inputs-upload-inline-validation-container-margin-top;
+    min-height: $inputs-upload-inline-validation-container-min-height;
+    max-width: $inputs-upload-inline-validation-container-max-width;
+  }
+
+  .#{$inputs-upload-base-name}__validation-container {
+    z-index: $inputs-inline-validation-container-z-index;
+    position: $inputs-upload-inline-validation-container-position;
+    display: $inputs-upload-inline-validation-container-display;
+    background-color: $inputs-upload-inline-validation-container-background-color;
+    border-radius: $inputs-upload-inline-validation-container-border-radius;
+    box-shadow: $inputs-upload-inline-validation-container-box-shadow;
+    margin-left: $inputs-upload-inline-validation-container-margin-left;
+    margin-top: $inputs-upload-inline-validation-container-margin-top;
+    min-height: $inputs-upload-inline-validation-container-min-height;
+    max-width: $inputs-upload-inline-validation-container-max-width;
+
+    .validation-message {
+      margin: $inputs-upload-inline-validation-message-margin;
+    }
+  }
+
+  &.inputs_small {
+    .#{$inputs-upload-base-name}__validation-container {
+      margin-top: 0;
+    }
+  }
+}
+
+.inputs_table {
+
+  .#{$inputs-upload-base-name}__group {
+    margin-bottom: $inputs-upload-group-table-margin-bottom;
+  }
+}

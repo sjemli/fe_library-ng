@@ -1,0 +1,53 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '~@leveris/library-widget/mixins';
+
+$base-name: 'lib-status';
+
+$lib-status-color-planned: $color-cyan !default;
+$lib-status-color-current: $color-green !default;
+$lib-status-color-expired: $color-grey !default;
+$lib-status-color-default: $color-grey !default;
+$lib-status-color-new: $color-cyan !default;
+$lib-status-color-active: $color-green !default;
+$lib-status-color-rejected: $color-red !default;
+$lib-status-color-accelerated: $color-purple !default;
+$lib-status-color-late: $color-orange !default;
+$lib-status-color-approved: $color-indigo !default;
+$lib-status-color-posted: $color-lime !default;
+
+
+$colors-list: (
+  planned: $lib-status-color-planned,
+  current: $lib-status-color-current,
+  expired: $lib-status-color-expired,
+  new: $lib-status-color-new,
+  active: $lib-status-color-active,
+  rejected: $lib-status-color-rejected,
+  accelerated: $lib-status-color-accelerated,
+  late: $lib-status-color-late,
+  approved: $lib-status-color-approved,
+  posted: $lib-status-color-posted,
+);
+
+.#{$base-name} {
+  &__widget {
+    @include text-label($lib-status-color-default);
+    @include widget-status-font-size();
+
+    @each $key, $value in $colors-list {
+      &_#{$key} {
+        color: $value;
+      }
+    }
+  }
+
+  &__table {
+    @include text-label($lib-status-color-default);
+
+    @each $key, $value in $colors-list {
+      &_#{$key} {
+        color: $value;
+      }
+    }
+  }
+}

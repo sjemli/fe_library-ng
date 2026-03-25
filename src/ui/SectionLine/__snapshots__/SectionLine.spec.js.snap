@@ -1,0 +1,74 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<SectionLine /> render() should be rendered with all classes 1`] = `
+<div
+  className="ldb-lib-ui-section-line test__class_name"
+>
+  <Line
+    className="ldb-lib-ui-section-line__line test__lineClass_name"
+  />
+  <span
+    className="ldb-lib-ui-section-line__label test__labelClass_name"
+  >
+    Section line
+  </span>
+</div>
+`;
+
+exports[`<SectionLine /> render() should be rendered with className 1`] = `
+<div
+  className="ldb-lib-ui-section-line test__class_name"
+>
+  <Line
+    className="ldb-lib-ui-section-line__line"
+  />
+  <span
+    className="ldb-lib-ui-section-line__label"
+  >
+    Section line
+  </span>
+</div>
+`;
+
+exports[`<SectionLine /> render() should be rendered with labelClassName 1`] = `
+<div
+  className="ldb-lib-ui-section-line"
+>
+  <Line
+    className="ldb-lib-ui-section-line__line"
+  />
+  <span
+    className="ldb-lib-ui-section-line__label test__lineClass_name"
+  >
+    Section line
+  </span>
+</div>
+`;
+
+exports[`<SectionLine /> render() should be rendered with lineClassName 1`] = `
+<div
+  className="ldb-lib-ui-section-line"
+>
+  <Line
+    className="ldb-lib-ui-section-line__line test__lineClass_name"
+  />
+  <span
+    className="ldb-lib-ui-section-line__label"
+  >
+    Section line
+  </span>
+</div>
+`;
+
+exports[`<SectionLine /> render() should be rendered without props 1`] = `
+<div
+  className="ldb-lib-ui-section-line"
+>
+  <Line
+    className="ldb-lib-ui-section-line__line"
+  />
+  <span
+    className="ldb-lib-ui-section-line__label"
+  />
+</div>
+`;

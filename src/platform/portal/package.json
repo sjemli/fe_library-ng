@@ -1,0 +1,36 @@
+{
+  "name": "@leveris/platform-portal",
+  "version": "1.1.0",
+  "description": "Platform for documentation portals",
+  "main": "index.js",
+  "author": "fe@leveris.com",
+  "license": "UNLICENSED",
+  "private": false,
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "repository": "git@git.finfactory.com:fe_library-ng.git",
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "prepack": "yarn run clean && eslint ./ --max-warnings 0 --ext .jsx,.js"
+  },
+  "dependencies": {
+    "@leveris/library-common": "^2.19.0",
+    "@leveris/library-pending": "^1.2.0",
+    "@leveris/library-utils": "^2.8.0",
+    "@leveris/middleware-side-effect": "^1.2.0",
+    "@leveris/middleware-storage": "^1.1.0",
+    "@leveris/platform-api": "^1.26.0",
+    "@leveris/platform-core": "^7.2.0",
+    "@leveris/platform-i18n": "^1.2.3",
+    "@leveris/platform-modules": "^2.1.0",
+    "@leveris/platform-router": "^2.2.0",
+    "@leveris/platform-shared": "^1.4.0"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/stylelint-config": "latest"
+  }
+}

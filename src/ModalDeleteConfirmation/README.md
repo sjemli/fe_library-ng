@@ -1,0 +1,1 @@
+# Modal delete confirmation component

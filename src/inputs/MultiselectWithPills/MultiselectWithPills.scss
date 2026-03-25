@@ -1,0 +1,36 @@
+
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$multiselect-base-name: 'ldb-lib-multiselect' !default;
+
+.#{$multiselect-base-name} {
+  &__group {
+    height: auto;
+
+    &.input_table {
+      height: auto;
+      min-height: $inputs-group-table-height;
+
+      .#{$multiselect-base-name}__input {
+        height: auto;
+      }
+    }
+  }
+
+  &__input {
+    line-height: 0;
+  }
+
+  &__selected-text {
+    line-height: $size-l;
+  }
+
+  &__pill {
+    display: inline-block;
+    width: auto;
+    max-width: calc(100% - #{$size-l});
+    margin: 2px;
+    text-align: left;
+  }
+}

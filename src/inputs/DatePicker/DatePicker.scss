@@ -1,0 +1,14 @@
+$block-name: 'lib-date-picker';
+
+.#{$block-name} {
+  .input__input {
+    background-image: url(./assets/icon-calendar.svg);
+    background-position: calc(100% - 16px) center;
+    background-repeat: no-repeat;
+  }
+
+  &__custom-buttons {
+    flex-grow: 1;
+    text-align: left;
+  }
+}

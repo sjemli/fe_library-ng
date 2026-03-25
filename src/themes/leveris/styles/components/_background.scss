@@ -1,0 +1,20 @@
+$project-background-image: none;
+$project-background-color: $background-color-2;
+$project-background-repeat: no-repeat;
+$project-background-size: cover;
+$project-background-attachment: scroll;
+$project-background-position: center center;
+
+$logo-background-image: url(~@leveris/theme-leveris/assets/public-layout-logo.svg);
+$logo-background-repeat: no-repeat;
+$logo-background-size: contain;
+$logo-background-position: center center;
+
+$backoffice-layout-background-image: url(~@leveris/theme-leveris/assets/background.svg);
+$backoffice-layout-background-color: $color-leveris-onyx;
+$backoffice-layout-nav-padding: 0 24px;
+$backoffice-layout-nav-padding-small: 0 24px;
+$backoffice-layout-nav-padding-large: 0 16px;
+$backoffice-layout-breadcrumb-box-sizing: content-box;
+
+$backoffice-layout-content-padding: 0;

@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ModalDeleteConfirmation /> render should render only with required props 1`] = `""`;
+
+exports[`<ModalDeleteConfirmation /> render should render with others props 1`] = `""`;
+
+exports[`<ModalDeleteConfirmation /> render should render with others props 2`] = `
+<Confirm
+  cancelHandler={[Function]}
+  className="lib-modal-delete-confirmation test"
+  confirmHandler={[MockFunction]}
+  dismissButton={true}
+  dismissButtonClass="lib-modal-delete-confirmation__dismiss-button"
+  footerButtonsProps={
+    Object {
+      "cancelClick": [Function],
+      "cancelText": <InjectIntl(FormattedMessage)
+        defaultMessage="test cancel"
+        id="test.cancel"
+      />,
+      "confirmButtonProps": Object {
+        "option": "alert",
+        "type": "button",
+      },
+      "confirmClick": [Function],
+      "confirmText": <InjectIntl(FormattedMessage)
+        defaultMessage="test confirm"
+        id="test.comnfirm"
+      />,
+    }
+  }
+  headerText={
+    <InjectIntl(FormattedMessage)
+      className="lib-modal-delete-confirmation__title test-title"
+      defaultMessage="test title"
+      id="test.title"
+    />
+  }
+  hideFooterButtons={false}
+  hideModal={[MockFunction]}
+  id="test-confirmation-modal"
+  sectionHeader={true}
+  size="big"
+/>
+`;

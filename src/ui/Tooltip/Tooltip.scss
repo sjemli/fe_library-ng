@@ -1,0 +1,152 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'tooltip';
+$tooltip-arrow-size: 6px !default;
+$tooltip-font-size: $font-size-m !default;
+$tooltip-line-height: $size-l !default;
+$tooltip-background-color: $color-grey !default;
+$tooltip-padding: $size-xs $size-m !default;
+$tooltip-position-top: 10px !default;
+$tooltip-border-radius: 0 !default;
+$tooltip-overlay-z-index: ldb-map-get($z-index, tooltip-overlay) !default;
+
+.#{$base-name} {
+  display: inline-block;
+
+  &__overlay {
+    position: absolute;
+    z-index: $tooltip-overlay-z-index;
+    max-width: 300px;
+    padding: $tooltip-padding;
+    font-size: $tooltip-font-size;
+    color: $text-color-inverse;
+    line-height: $tooltip-line-height;
+    border-radius: $tooltip-border-radius;
+    background-color: $tooltip-background-color;
+    word-break: break-word;
+
+    &_bottom {
+      margin-top: $size-l;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: -$tooltip-arrow-size;
+        left: calc(50% - #{$tooltip-arrow-size});
+        display: block;
+        width: 0;
+        height: 0;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-bottom: $tooltip-arrow-size solid $tooltip-background-color;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_bottomRight {
+      margin-top: $size-l;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: -$tooltip-arrow-size;
+        left: calc(100% - 20px);
+        display: block;
+        width: 0;
+        height: 0;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-bottom: $tooltip-arrow-size solid $tooltip-background-color;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_bottomLeft {
+      margin-top: $size-l;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: -$tooltip-arrow-size;
+        left: 10px;
+        display: block;
+        width: 0;
+        height: 0;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-bottom: $tooltip-arrow-size solid $tooltip-background-color;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_top {
+      margin-top: 10px;
+      border-bottom: 0;
+
+      &::after {
+        content: '';
+        position: relative;
+        top: $tooltip-position-top;
+        left: calc(50% - #{$tooltip-arrow-size});
+        display: block;
+        width: 0;
+        height: 0;
+        border-top: $tooltip-arrow-size solid $tooltip-background-color;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_topRight {
+      margin-top: 10px;
+      border-bottom: 0;
+
+      &::after {
+        content: '';
+        position: relative;
+        top: $tooltip-position-top;
+        left: calc(100% - 10px);
+        display: block;
+        width: 0;
+        height: 0;
+        border-top: $tooltip-arrow-size solid $tooltip-background-color;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_topLeft {
+      margin-top: 10px;
+      border-bottom: 0;
+
+      &::after {
+        content: '';
+        position: relative;
+        top: $tooltip-position-top;
+        left: 10px;
+        display: block;
+        width: 0;
+        height: 0;
+        border-top: $tooltip-arrow-size solid $tooltip-background-color;
+        border-right: $tooltip-arrow-size solid transparent;
+        border-left: $tooltip-arrow-size solid transparent;
+      }
+    }
+
+    &_left {
+      margin-top: 10px;
+      margin-right: 10px;
+      border-bottom: 0;
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: calc(50% - #{$tooltip-arrow-size});
+        left: 100%;
+        display: block;
+        width: 0;
+        height: 0;
+        border-top: $tooltip-arrow-size solid transparent;
+        border-bottom: $tooltip-arrow-size solid transparent;
+        border-left: $tooltip-arrow-size solid $tooltip-background-color;
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+@use '~@leveris/library-common/styles/mixins/mixins';
+
+@import '~@leveris/library-common/styles/constants';
+
+$base_classname: 'ldb-login-form-layout';
+
+$ldb-login-forgotten-password-font-size: $login-link-forgotten-password-font-size !default;
+$ldb-login-forgotten-password-text-transform: $login-link-forgotten-password-text-transform !default;
+$ldb-login-forgotten-password-margin-bottom: $login-link-forgotten-password-margin-bottom !default;
+
+
+.#{$base_classname} {
+  &__title {
+    margin-bottom: $size-l;
+  }
+
+  &__login-steps {
+    margin-bottom: $size-l;
+  }
+
+  &__link_forgotten-password {
+    margin-bottom: $ldb-login-forgotten-password-margin-bottom;
+    font-size: $ldb-login-forgotten-password-font-size;
+    text-transform: $ldb-login-forgotten-password-text-transform;
+  }
+
+  &__footer {
+    margin-top: $size-2xl;
+
+    @include mixins.responsive-buttons-container;
+  }
+}

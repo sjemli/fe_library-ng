@@ -1,0 +1,13 @@
+@import '~@leveris/library-formatted-split-value/_constants.scss';
+
+$base-class: "iban";
+
+$lib-iban-formatter-space-size: $lib-split-formatter-space-size !default;
+
+.#{$base-class} {
+  white-space: nowrap;
+
+  &__chunk + &__chunk {
+    margin-left: $lib-iban-formatter-space-size;
+  }
+}

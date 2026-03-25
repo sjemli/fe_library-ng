@@ -1,0 +1,17 @@
+@import '~@leveris/library-common/styles/constants';
+
+$block-name: 'lib-key-performance-indicator';
+
+$key-performance-indicator-margin-bottom: $size-s !default;
+$key-performance-indicator-integer-line-height: $size-3xl !default;
+$key-performance-indicator-symbol-line-height: $size-2xl !default;
+
+$key-performance-indicator-margin-bottom: $size-s !default;
+
+.#{$block-name} {
+  margin-bottom: $key-performance-indicator-margin-bottom;
+
+  &__title {
+    margin-bottom: $key-performance-indicator-margin-bottom;
+  }
+}

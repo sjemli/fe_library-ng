@@ -1,0 +1,115 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-ui-icon-text render() should be Icon render with overlay 1`] = `
+<div
+  className="ldb-lib-icon-text ldb-lib-icon-text_hover ldb-lib-icon-text_row"
+>
+  <Icon
+    className="ldb-lib-icon-text__icon ldb-lib-icon-text__icon_small"
+    disabled={false}
+    failed={false}
+    icon="email"
+    noHover={false}
+    notVerified={false}
+    size="small"
+    tagName="i"
+    unableVerify={false}
+    verified={true}
+  />
+  <div
+    className="ldb-lib-icon-text__content"
+  />
+</div>
+`;
+
+exports[`@leveris/library-ui-icon-text render() should be change className 1`] = `
+<div
+  className="ldb-lib-icon-text ldb-lib-icon-text_hover ldb-lib-icon-text_row some-test-class-name"
+>
+  <Icon
+    className="ldb-lib-icon-text__icon ldb-lib-icon-text__icon_small"
+    disabled={false}
+    failed={false}
+    icon="email"
+    noHover={false}
+    notVerified={false}
+    size="small"
+    tagName="i"
+    unableVerify={false}
+    verified={false}
+  />
+  <div
+    className="ldb-lib-icon-text__content"
+  />
+</div>
+`;
+
+exports[`@leveris/library-ui-icon-text render() should be change iconClassName 1`] = `
+<div
+  className="ldb-lib-icon-text ldb-lib-icon-text_hover ldb-lib-icon-text_row"
+>
+  <Icon
+    className="ldb-lib-icon-text__icon ldb-lib-icon-text__icon_small some-test-icon-class-name"
+    disabled={false}
+    failed={false}
+    icon="email"
+    noHover={false}
+    notVerified={false}
+    size="small"
+    tagName="i"
+    unableVerify={false}
+    verified={false}
+  />
+  <div
+    className="ldb-lib-icon-text__content"
+  />
+</div>
+`;
+
+exports[`@leveris/library-ui-icon-text render() should be render only with required props 1`] = `
+<div
+  className="ldb-lib-icon-text ldb-lib-icon-text_hover ldb-lib-icon-text_row"
+>
+  <Icon
+    className="ldb-lib-icon-text__icon ldb-lib-icon-text__icon_small"
+    disabled={false}
+    failed={false}
+    icon="email"
+    noHover={false}
+    notVerified={false}
+    size="small"
+    tagName="i"
+    unableVerify={false}
+    verified={false}
+  />
+  <div
+    className="ldb-lib-icon-text__content"
+  />
+</div>
+`;
+
+exports[`@leveris/library-ui-icon-text render() shuld be render with children 1`] = `
+<div
+  className="ldb-lib-icon-text ldb-lib-icon-text_hover ldb-lib-icon-text_row"
+>
+  <Icon
+    className="ldb-lib-icon-text__icon ldb-lib-icon-text__icon_small"
+    disabled={false}
+    failed={false}
+    icon="email"
+    noHover={false}
+    notVerified={false}
+    size="small"
+    tagName="i"
+    unableVerify={false}
+    verified={false}
+  />
+  <div
+    className="ldb-lib-icon-text__content"
+  >
+    <div>
+      Hello world
+    </div>
+  </div>
+</div>
+`;

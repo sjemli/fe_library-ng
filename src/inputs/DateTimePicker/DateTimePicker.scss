@@ -1,0 +1,54 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$base-name: 'lib-date-time-picker';
+
+$rc-calendar-prefix: 'rc-calendar';
+$rc-time-picker-prefix: 'rc-time-picker';
+
+$time-picker-background-color: $background-color-2 !default;
+
+// general picker settings
+.#{$base-name} .#{$rc-calendar-prefix} {
+  &-my-select,
+  &-my-select .#{$rc-calendar-prefix} {
+    &-year-select,
+    &-month-select,
+    &-day-select {
+      font-weight: $font-weight-semibold;
+      text-transform: uppercase;
+    }
+  }
+}
+
+
+// Panel with seconds - modifier showSecond
+.#{$rc-calendar-prefix}-time-picker-panel {
+  background-color: $time-picker-background-color;
+
+  .#{$rc-time-picker-prefix}-panel-select {
+    width: 81px;
+    min-height: 260px;
+    background-color: $time-picker-background-color;
+  }
+}
+
+.#{$base-name}_show-second .#{$rc-calendar-prefix}-time-picker-panel {
+  .#{$rc-time-picker-prefix}-panel-select {
+    width: 80px;
+  }
+}
+
+.#{$base-name} .#{$rc-calendar-prefix}-footer {
+  .#{$rc-calendar-prefix}-footer-btn {
+    display: flex;
+    align-items: center;
+
+    .#{$rc-calendar-prefix}-time-picker-btn {
+      padding-right: $size-m;
+    }
+  }
+
+  .lib-date-picker__button {
+    min-width: auto;
+  }
+}

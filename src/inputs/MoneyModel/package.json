@@ -1,0 +1,42 @@
+{
+  "name": "@leveris/library-input-money-model",
+  "version": "2.2.0",
+  "description": "Money Model input component",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "^1.13.0",
+    "@leveris/jest-config": "^3.0.0",
+    "@leveris/library-dll": "^3.1.4",
+    "@storybook/addon-knobs": "^3.4.8",
+    "@storybook/react": "^3.4.8",
+    "storybook-addon-jsx": "^5.3.0"
+  },
+  "dependencies": {
+    "@leveris/form": "^3.0.2",
+    "@leveris/library-common": "^2.13.0",
+    "@leveris/library-money": "^1.6.1",
+    "@leveris/library-select": "^1.13.0",
+    "@leveris/library-utils": "^2.4.0"
+  }
+}

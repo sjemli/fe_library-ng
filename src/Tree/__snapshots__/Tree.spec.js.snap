@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Tree /> render() should be rendered tree 1`] = `
+<ul
+  aria-label="Tree view"
+  className="lib-tree"
+  role="tree"
+>
+  <TreeItem
+    addNode={[Function]}
+    getChildren={[Function]}
+    isFirstLevelNode={true}
+    key="fruits"
+    node={
+      Object {
+        "children": Array [
+          Object {
+            "id": "orange",
+            "label": "Orange",
+          },
+          Object {
+            "children": Array [],
+            "id": "pineapple",
+            "label": "Pineapple",
+          },
+          Object {
+            "children": Array [
+              Object {
+                "id": "macintosh",
+                "label": "Macintosh",
+              },
+              Object {
+                "id": "fuji",
+                "label": "Fuji",
+              },
+            ],
+            "id": "apples",
+            "label": "Apples",
+          },
+          Object {
+            "id": "bananas",
+            "label": "Bananas",
+          },
+          Object {
+            "id": "test",
+            "label": "Test",
+          },
+        ],
+        "id": "fruits",
+        "label": "Fruits",
+      }
+    }
+    onClick={[Function]}
+    onKeyDown={[Function]}
+  />
+  <TreeItem
+    addNode={[Function]}
+    getChildren={[Function]}
+    isFirstLevelNode={true}
+    key="vegetables"
+    node={
+      Object {
+        "id": "vegetables",
+        "label": "Vegetables",
+      }
+    }
+    onClick={[Function]}
+    onKeyDown={[Function]}
+  />
+</ul>
+`;

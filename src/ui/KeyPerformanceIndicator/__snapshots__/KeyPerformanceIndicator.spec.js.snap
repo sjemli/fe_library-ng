@@ -1,0 +1,85 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-ui-key-performance-indicator render() should be add own className 1`] = `
+<div
+  className="lib-key-performance-indicator own-class-name"
+>
+  <strong
+    className="lib-key-performance-indicator__title"
+  >
+    <span>
+      Title
+    </span>
+  </strong>
+  <div
+    className="lib-key-performance-indicator__value"
+  >
+    value
+  </div>
+  <div
+    className="lib-key-performance-indicator__additional-value"
+  >
+    <span>
+      additionalValue
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-ui-key-performance-indicator render() should be render with aditional value 1`] = `
+<div
+  className="lib-key-performance-indicator"
+>
+  <strong
+    className="lib-key-performance-indicator__title"
+  >
+    <span>
+      Title
+    </span>
+  </strong>
+  <div
+    className="lib-key-performance-indicator__value"
+  >
+    value
+  </div>
+  <div
+    className="lib-key-performance-indicator__additional-value"
+  >
+    <span>
+      additionalValue
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-ui-key-performance-indicator render() should be render with title and value 1`] = `
+<div
+  className="lib-key-performance-indicator"
+>
+  <strong
+    className="lib-key-performance-indicator__title"
+  >
+    <span>
+      Title
+    </span>
+  </strong>
+  <div
+    className="lib-key-performance-indicator__value"
+  >
+    value
+  </div>
+</div>
+`;
+
+exports[`@leveris/library-ui-key-performance-indicator render() should be render without props 1`] = `
+<div
+  className="lib-key-performance-indicator"
+>
+  <strong
+    className="lib-key-performance-indicator__title"
+  />
+  <div
+    className="lib-key-performance-indicator__value"
+  />
+</div>
+`;

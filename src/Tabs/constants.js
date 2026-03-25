@@ -1,0 +1,8 @@
+export const LIB_TABS_SET_ACTIVE = 'LIB_TABS_SET_ACTIVE'
+export const LIB_TABS_SET_PREVIOUS = 'LIB_TABS_SET_PREVIOUS'
+export const LIB_TABS_RESET = 'LIB_TABS_RESET'
+export const LIB_TABS_RESET_ACTIVE = 'LIB_TABS_RESET_ACTIVE'
+
+export const MODIFIERS = {
+  DARK_BACKGROUND: 'dark-background',
+}

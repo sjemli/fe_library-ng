@@ -1,0 +1,62 @@
+@import '~@leveris/library-common/styles/constants';
+
+$blockName: "ldb-lib-search";
+
+.#{$blockName} {
+  &__form_search {
+    margin-bottom: $size-2xl;
+  }
+
+  &_no-spacing {
+    .#{$blockName}__form_search {
+      margin-bottom: 0;
+    }
+  }
+
+  &__input_fulltext {
+    display: inline-block;
+    margin-right: $size-m;
+    vertical-align: top;
+
+    &_no-label {
+      margin-top: 28px;
+    }
+  }
+
+  &__filter {
+    display: inline-block;
+    margin-right: $size-m;
+    vertical-align: top;
+
+    &_no-label {
+      margin-top: 28px;
+    }
+  }
+
+  &__container_buttons {
+    display: inline-block;
+    margin-top: 28px;
+  }
+
+  &__container_result {
+    overflow: auto;
+  }
+
+  &__button_submit,
+  &__button_reset {
+    display: inline-block;
+  }
+
+  &__result-alert_bottom {
+    margin-top: $size-s;
+  }
+
+  &__result-records-count {
+    margin-bottom: $size-l;
+    font-weight: $font-weight-bold;
+  }
+
+  &__count {
+    font-weight: $font-weight-bold;
+  }
+}

@@ -1,0 +1,19 @@
+@import './constants.scss';
+
+@mixin formatted-text-m() {
+  font-size: $formatted-text-m-font-size;
+  font-weight: $formatted-text-m-font-weight;
+  line-height: $formatted-text-m-line-height;
+}
+
+@mixin formatted-text-xl {
+  font-size: $formatted-text-xl-font-size;
+  font-weight: $formatted-text-xl-font-weight;
+  line-height: $formatted-text-xl-line-height;
+}
+
+@mixin formatted-text-xxl {
+  font-size: $formatted-text-xxl-font-size;
+  font-weight: $formatted-text-xxl-font-weight;
+  line-height: $formatted-text-xxl-line-height;
+}

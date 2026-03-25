@@ -1,0 +1,3 @@
+{
+  "extends": "@leveris/stylelint-config"
+}

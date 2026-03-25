@@ -1,0 +1,206 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<NavigationResponsiveDropdown /> render() Dropdown container with only required props 1`] = `
+<div
+  className="navigation-responsive-dropdown"
+  tabIndex="1"
+>
+  <button
+    className="navigation-responsive-dropdown__toggle"
+    onClick={[Function]}
+  >
+    <Icon
+      className="navigation-responsive-dropdown__toggle__icon"
+      disabled={false}
+      failed={false}
+      icon="three-dots-white"
+      noHover={false}
+      notVerified={false}
+      size="small"
+      tagName="i"
+      unableVerify={false}
+      verified={false}
+    />
+  </button>
+  <div
+    className="navigation-responsive-dropdown__dropdown"
+  >
+    <ul
+      className="navigation-responsive-dropdown__menu_primary"
+    />
+    <div
+      className="navigation-responsive-dropdown__bottom-block"
+    >
+      <div
+        className="navigation-responsive-dropdown__bottom-block__heading"
+      >
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__content"
+        />
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__date"
+        >
+          <CurrentDate
+            dateFormat="dddd l"
+          />
+        </div>
+      </div>
+      <ul
+        className="navigation-responsive-dropdown__menu_secondary"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<NavigationResponsiveDropdown /> render() Dropdown with props - closed 1`] = `
+<div
+  className="navigation-responsive-dropdown test-class-name"
+  tabIndex="1"
+>
+  <button
+    className="navigation-responsive-dropdown__toggle"
+    onClick={[Function]}
+  >
+    <Icon
+      className="navigation-responsive-dropdown__toggle__icon"
+      disabled={false}
+      failed={false}
+      icon="three-dots-white"
+      noHover={false}
+      notVerified={false}
+      size="small"
+      tagName="i"
+      unableVerify={false}
+      verified={false}
+    />
+  </button>
+  <div
+    className="navigation-responsive-dropdown__dropdown"
+  >
+    <ul
+      className="navigation-responsive-dropdown__menu_primary test-primary-menu-class-name"
+    >
+      <NavigationMenuItem
+        active={true}
+        className="navigation-responsive-dropdown__item navigation-responsive-dropdown__item_home"
+        disabled={false}
+        hasResponsiveDropdownStyles={true}
+        hasSubItems={false}
+        href="/operator"
+        key="navigation-menu-item-home"
+        onClick={[Function]}
+        separator={false}
+      />
+      <NavigationMenuItem
+        active={false}
+        className="navigation-responsive-dropdown__item navigation-responsive-dropdown__item_loans"
+        disabled={false}
+        hasResponsiveDropdownStyles={true}
+        hasSubItems={false}
+        href="/operator/loans"
+        key="navigation-menu-item-loans"
+        onClick={[Function]}
+        separator={false}
+      />
+    </ul>
+    <div
+      className="navigation-responsive-dropdown__bottom-block"
+    >
+      <div
+        className="navigation-responsive-dropdown__bottom-block__heading"
+      >
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__content"
+        />
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__date"
+        >
+          <CurrentDate
+            dateFormat="dddd l"
+          />
+        </div>
+      </div>
+      <ul
+        className="navigation-responsive-dropdown__menu_secondary test-secondar-menu-class-name"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<NavigationResponsiveDropdown /> render() Dropdown with props - open 1`] = `
+<div
+  className="navigation-responsive-dropdown test-class-name"
+  tabIndex="1"
+>
+  <button
+    className="navigation-responsive-dropdown__toggle"
+    onClick={[Function]}
+  >
+    <Icon
+      className="navigation-responsive-dropdown__toggle__icon navigation-responsive-dropdown__toggle__icon_open"
+      disabled={false}
+      failed={false}
+      icon="close-white"
+      noHover={false}
+      notVerified={false}
+      size="small"
+      tagName="i"
+      unableVerify={false}
+      verified={false}
+    />
+  </button>
+  <div
+    className="navigation-responsive-dropdown__dropdown navigation-responsive-dropdown__dropdown_open"
+  >
+    <ul
+      className="navigation-responsive-dropdown__menu_primary test-primary-menu-class-name"
+    >
+      <NavigationMenuItem
+        active={true}
+        className="navigation-responsive-dropdown__item navigation-responsive-dropdown__item_home"
+        disabled={false}
+        hasResponsiveDropdownStyles={true}
+        hasSubItems={false}
+        href="/operator"
+        key="navigation-menu-item-home"
+        onClick={[Function]}
+        separator={false}
+      />
+      <NavigationMenuItem
+        active={false}
+        className="navigation-responsive-dropdown__item navigation-responsive-dropdown__item_loans"
+        disabled={false}
+        hasResponsiveDropdownStyles={true}
+        hasSubItems={false}
+        href="/operator/loans"
+        key="navigation-menu-item-loans"
+        onClick={[Function]}
+        separator={false}
+      />
+    </ul>
+    <div
+      className="navigation-responsive-dropdown__bottom-block"
+    >
+      <div
+        className="navigation-responsive-dropdown__bottom-block__heading"
+      >
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__content"
+        />
+        <div
+          className="navigation-responsive-dropdown__bottom-block__heading__date"
+        >
+          <CurrentDate
+            dateFormat="dddd l"
+          />
+        </div>
+      </div>
+      <ul
+        className="navigation-responsive-dropdown__menu_secondary test-secondar-menu-class-name"
+      />
+    </div>
+  </div>
+</div>
+`;

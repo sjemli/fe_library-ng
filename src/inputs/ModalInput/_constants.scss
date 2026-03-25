@@ -1,0 +1,104 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$inputs-modal-input-small-width: $inputs-small-width !default;
+$inputs-modal-input-medium-width: $inputs-medium-width !default;
+$inputs-modal-input-large-width: $inputs-large-width !default;
+$inputs-modal-input-xlarge-width: $inputs-xlarge-width !default;
+$inputs-modal-input-full-width: $inputs-full-width !default;
+
+$inputs-modal-input-has-error-border: $inputs-has-error-border !default;
+$inputs-modal-input-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-modal-input-label-container-display: table !default;
+$inputs-modal-input-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+$inputs-modal-input-inline-label-container-width: $inputs-label-inline-width !default;
+
+$inputs-modal-input-label-display: $inputs-label-display !default;
+$inputs-modal-input-label-color: $inputs-label-color !default;
+$inputs-modal-input-label-display-inline: $inputs-label-display-inline !default;
+$inputs-modal-input-label-font: $inputs-label-font !default;
+$inputs-modal-input-label-font-size: $inputs-label-font-size !default;
+$inputs-modal-input-label-font-weight: $inputs-label-font-weight !default;
+$inputs-modal-input-label-line-height: $inputs-label-line-height !default;
+$inputs-modal-input-label-inline-text-align: $inputs-label-inline-text-align !default;
+$inputs-modal-input-label-inline-width: $inputs-label-inline-width !default;
+$inputs-modal-input-label-inline-margin-right: $inputs-label-inline-margin-right !default;
+$inputs-modal-input-label-inline-vertical-align: $inputs-label-inline-vertical-align !default;
+$inputs-modal-input-label-inline-line-height: $inputs-label-inline-line-height !default;
+
+$inputs-modal-input-inline-small-width: $inputs-inline-small-width !default;
+$inputs-modal-input-inline-medium-width: $inputs-inline-medium-width !default;
+$inputs-modal-input-inline-large-width: $inputs-inline-large-width !default;
+$inputs-modal-input-inline-xlarge-width: $inputs-inline-xlarge-width !default;
+$inputs-modal-input-inline-full-width: $inputs-inline-full-width !default;
+
+$inputs-modal-input-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-modal-input-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+/* stylelint-disable-next-line max-line-length */
+$inputs-modal-input-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+/* stylelint-disable-next-line max-line-length */
+$inputs-modal-input-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-modal-input-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-modal-input-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-modal-input-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-modal-input-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-modal-input-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-modal-input-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+$inputs-modal-input-secondary-label-display: $inputs-secondary-label-display !default;
+$inputs-modal-input-secondary-label-font: $inputs-secondary-label-font !default;
+$inputs-modal-input-secondary-label-font-size: $inputs-secondary-label-font-size !default;
+$inputs-modal-input-secondary-label-font-weight: $inputs-secondary-label-font-weight !default;
+$inputs-modal-input-secondary-label-line-height: $inputs-secondary-label-line-height !default;
+$inputs-modal-input-secondary-inline-label: none !default;
+
+$inputs-modal-input-inline-secondary-label-display: none !default;
+$inputs-modal-input-inline-secondary-inline-label-margin-top: $size-xs !default;
+$inputs-modal-input-inline-secondary-inline-label-display: block !default;
+
+$inputs-modal-input-display: $inputs-display !default;
+$inputs-modal-input-display-inline: $inputs-display-inline !default;
+$inputs-modal-input-box-sizing: $inputs-box-sizing !default;
+$inputs-modal-input-border: $inputs-border !default;
+$inputs-modal-input-border-radius: $inputs-border-radius !default;
+
+$inputs-modal-input-height: $inputs-height !default;
+$inputs-modal-input-width: $inputs-width !default;
+$inputs-modal-input-padding: $size-s $size-xl $size-s $size-m !default;
+$inputs-modal-input-small-padding: $inputs-small-padding !default;
+$inputs-modal-input-small-height: $inputs-small-height !default;
+$inputs-modal-input-inline-margin-top: $inputs-inline-margin-top !default;
+$inputs-modal-input-inline-width: $inputs-inline-width !default;
+
+$inputs-modal-input-color: $inputs-color !default;
+$inputs-modal-input-font: $inputs-font !default;
+$inputs-modal-input-font-weight: $inputs-font-weight !default;
+$inputs-modal-input-font-size: $inputs-font-size !default;
+
+$inputs-modal-input-placeholder-color: $inputs-placeholder-color !default;
+$inputs-modal-input-placeholder-font-weight: $inputs-placeholder-font-weight !default;
+$inputs-modal-input-placeholder-font-style: $inputs-placeholder-font-style !default;
+
+$inputs-modal-input-focus-border: $inputs-focus-border !default;
+$inputs-modal-input-focus-shadow: $inputs-focus-shadow !default;
+
+$inputs-modal-input-disabled-color: $inputs-disabled-color !default;
+$inputs-modal-input-disabled-background: $inputs-disabled-background !default;
+$inputs-modal-input-disabled-border: none !default;
+
+$inputs-modal-input-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-modal-input-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+$inputs-modal-input-group-table-margin-bottom: $inputs-group-table-margin-bottom !default;
+$inputs-modal-input-group-table-height: $inputs-group-table-height !default;
+$inputs-modal-input-group-addon-position: relative !default;
+$inputs-modal-input-group-addon-display: inline-block !default;
+
+$inputs-modal-input-validation-container-min-height: $inputs-validation-container-min-height !default;
+$inputs-modal-input-validation-message-margin-top: $inputs-validation-message-margin-top !default;
+
+$inputs-modal-input-outline: none !default;
+
+$inputs-modal-input-background: url(~@leveris/library-common/assets/icons/selectpicker-input-icon.svg) no-repeat !default;
+$inputs-modal-input-background-disabled: url(~@leveris/library-common/assets/icons/selectpicker-input-icon-disabled.svg) no-repeat !default;
+$inputs-modal-input-background-position: calc(100% - #{$size-s}) center !default;
+$inputs-modal-input-background-color: $background-color-2 !default;

@@ -1,0 +1,37 @@
+$size-half-xs: 2px !default;
+
+$tabs-active-border-size: $size-half-xs !default;
+$tabs-font-size: 14px !default;
+$tabs-line-height: $size-ml !default;
+$tabs-font-weight: 600 !default;
+$tabs-padding-left: $size-m !default;
+$tabs-padding-right: $size-m !default;
+$tabs-margin-right: 0 !default;
+$tabs-margin-left: 0 !default;
+$tabs-label-color: $business-color-3 !default;
+$tabs-border-size: $size-half-xs !default;
+$tabs-border-type: solid !default;
+$tabs-border-color: $grey-color-5 !default;
+$tabs-active-label-color: $business-color-3 !default;
+$tabs-active-border-color: $business-color-3 !default;
+$tabs-disabled-label-color: $grey-color-5 !default;
+
+$tabs-focus-label-color: $business-color-5 !default;
+$tabs-hover-label-color: $business-color-3 !default;
+$tabs-hover-text-shadow: 0 0 $size-m rgba(0, 0, 0, 0.3);
+$tabs-hover-border-size: $size-half-xs !default;
+$tabs-hover-border-type: solid !default;
+$tabs-hover-border-color: $grey-color-5 !default;
+$tabs-badge-background-color: $business-color-3 !default;
+$tabs-active-badge-background-color: $color-tabs-active-badge-background;
+
+// rebranding dark background
+$tabs-dark-label-color: $color-dark-secondary-color !default;
+$tabs-dark-border-color: $color-grey !default;
+$tabs-active-dark-label-color: $color-dark-secondary-color !default;
+$tabs-active-dark-border-color: $color-dark-secondary-color !default;
+$tabs-disabled-dark-label-color: $color-grey !default;
+$tabs-focus-dark-label-color: $color-secondary-dark-focus-color !default;
+$tabs-hover-dark-label-color: $color-dark-secondary-color !default;
+$tabs-badge-dark-background-color: $business-color-3 !default;
+$tabs-active-badge-dark-background-color: $color-tabs-active-badge-background !default;

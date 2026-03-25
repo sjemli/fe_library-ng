@@ -1,0 +1,287 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EmptyList should be rendered withoud props 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change classname 1`] = `
+<div
+  className="ldb-lib-empty-list test"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change footerAddon 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    >
+      <span>
+        test
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change image 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_happy-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change image 2`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change image 3`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_neutral-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change imageClassName 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji test"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change message 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      test
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change size 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change size 2`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_medium ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_medium"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;
+
+exports[`EmptyList should change titleClassName 1`] = `
+<div
+  className="ldb-lib-empty-list"
+>
+  <div
+    className="ldb-lib-empty-list__content"
+  >
+    <div
+      className="ldb-lib-empty-list__image ldb-lib-empty-list__image_small ldb-lib-empty-list__image_sad-emoji"
+    />
+    <div
+      className="ldb-lib-empty-list__title ldb-lib-empty-list__title_small test"
+    >
+      <InjectIntl(FormattedMessage)
+        defaultMessage="Empty list"
+        description="Empty list"
+        id="ldb.bo.library.emptyList.defaultMessage"
+      />
+    </div>
+    <div
+      className="ldb-lib-empty-list__footer-addon"
+    />
+  </div>
+</div>
+`;

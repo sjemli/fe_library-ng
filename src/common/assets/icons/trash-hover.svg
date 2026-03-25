@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="20px" viewBox="0 0 16 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 46.2 (44496) - http://www.bohemiancoding.com/sketch -->
+    <title>Icon / trash hover</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Styleguide" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Breadcrumbs" transform="translate(-1114.000000, -1009.000000)">
+            <g id="Icon-/-trash-hover" transform="translate(1106.000000, 1003.000000)">
+                <rect id="Rectangle-Copy" x="0" y="0" width="32" height="32"></rect>
+                <path d="M24,10 L8,10 L8,9.37218919 C8,8.87453882 8.36592991,8.45261809 8.85857864,8.3822397 L14,7.50489379 C14,5.48277415 18,5.51402415 18,7.50489379 L23.1414214,8.3822397 C23.6340701,8.45261809 24,8.87453882 24,9.37218919 L24,10 Z M8,12 L24,12 L22.1693866,25.2095291 C22.0705857,25.6705999 21.663122,26 21.1915842,26 L10.8084158,26 C10.336878,26 9.92941426,25.6705999 9.83061338,25.2095291 L8,12 Z M10.8084158,14 L12,24 L15,24 L15,14 L10.8084158,14 Z M17,14 L17,24 L20,24 L21,14 L17,14 Z" id="Combined-Shape-Copy" fill="#FF483B" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

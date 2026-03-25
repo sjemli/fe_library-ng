@@ -1,0 +1,22 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '../../constants';
+
+$block-name: 'lib-card-body';
+
+$card-body-padding: ($card-base-padding / 2) !default;
+
+.#{$block-name} {
+  flex: 1;
+  order: 50;
+  overflow: hidden;
+  padding: $card-body-padding;
+
+  &__content {
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+    padding-bottom: $size-l;
+  }
+
+  @include scrollable-gradient;
+}

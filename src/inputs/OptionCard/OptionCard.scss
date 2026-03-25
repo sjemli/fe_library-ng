@@ -1,0 +1,54 @@
+$blockName: "lib-option-card";
+
+$lib-option-card-subheader-color: $color-grey !default;
+
+.#{$blockName} {
+  min-height: auto;
+
+  &__box {
+    padding: 16px;
+  }
+
+  &__checkbox-label {
+    &.checkbox__label {
+      padding: 8px 0 0 32px;
+    }
+  }
+
+  &__container {
+    display: grid;
+    height: 100%;
+    grid-template-columns: 0.1fr 1.9fr;
+    grid-template-rows: 0.1fr 1.9fr;
+    grid-template-areas:
+      "check header"
+      "space content";
+
+    &_collapsed {
+      grid-template-rows: 1fr;
+    }
+  }
+
+  &__check {
+    align-self: center;
+    justify-content: start;
+    grid-area: check;
+  }
+
+  &__header {
+    align-self: center;
+    grid-area: header;
+    cursor: pointer;
+  }
+
+  &__description {
+    color: $lib-option-card-subheader-color;
+  }
+
+  &__space { grid-area: space; }
+
+  &__content {
+    grid-area: content;
+    padding-top: 32px;
+  }
+}

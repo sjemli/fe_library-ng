@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Card /> render() should be rendered without props 1`] = `
+<div
+  className="lib-card"
+>
+  <div
+    className="lib-card__content"
+  />
+</div>
+`;

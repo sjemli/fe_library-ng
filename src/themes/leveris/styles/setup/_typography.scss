@@ -1,0 +1,30 @@
+$default-font-family: $font-leveris-default;
+$font-family-heading: $font-leveris-heading;
+
+$font-size-base: $font-size-leveris-base;
+
+$font-size-4xl: $font-size-leveris-13; // 56 -> 54px
+$font-size-3xl: $font-size-leveris-9;  // 32px
+$font-size-2xl: $font-size-leveris-8; // 32 -> 28px
+$font-size-xl: $font-size-leveris-4; // 18px
+$font-size-l: $font-size-leveris-3; // 16px
+$font-size-m: $font-size-base; // 14px
+$font-size-s: $font-size-leveris-1; // 12px
+// $font-size-xs: 10px !default;
+$font-size-2xs: 10px; // 9 -> 10px
+
+$font-weight-light: $font-leveris-heading-thin; // 300, heading only
+$font-weight-normal: $font-leveris-default-normal; // 400, default font only
+$font-weight-medium: $font-leveris-heading-normal; // 500. heading only
+$font-weight-semibold: $font-leveris-default-bold; // 600
+$font-weight-bold: $font-leveris-default-bold; // 600
+$font-weight-bolder: $font-leveris-default-bold; // 600
+
+$heading-weight: $font-leveris-heading-normal;
+$heading-letter-spacing: $font-leveris-heading-letter-spacing;
+$heading-color: $color-leveris-black;
+
+$line-height-increment: 6px;
+
+$font-line-height-base: ($font-size-base + $line-height-increment);
+$font-weight-semibold: $font-leveris-default-bold;

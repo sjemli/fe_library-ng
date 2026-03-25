@@ -1,0 +1,7 @@
+@import '../common/styles/constants';
+
+$base-name: 'ib-onboarding';
+
+.#{$base-name} {
+  margin-top: $size-xl;
+}

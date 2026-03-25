@@ -1,0 +1,34 @@
+{
+  "name": "@leveris/library-forrmatted-interval",
+  "version": "1.0.0",
+  "description": "Library formatted interval package",
+  "main": "index.js",
+  "repository": "ssh://git@gitlab.t8wealth.cloud:fe/fe_library-ng.git",
+  "author": "fe@finfactory.com",
+  "license": "UNLICENCED",
+  "private": false,
+  "publishConfig": {
+    "registry": "https://repository.t8wealth.cloud/api/npm/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf doc",
+    "doc": "yarn run clean && esdoc -c ./.esdoc.js",
+    "eslint": "eslint ./ --max-warnings 0 --ext .jsx,.js",
+    "prepack": "yarn run clean && yarn run eslint && yarn run test",
+    "test": "NODE_ENV=test jest --config=./jest.config.js --verbose",
+    "test:coverage": "yarn run test --coverage",
+    "test:watch": "yarn run test --watch",
+    "test:ci": "NODE_ENV=test jest --config=./jest.config.js --bail"
+  },
+  "dependencies": {
+    "@leveris/library-common": ">=2.8.1",
+    "@leveris/library-formatted-message": "*",
+    "@leveris/library-utils": "*"
+  },
+  "devDependencies": {
+    "@leveris/esdoc-config": "latest",
+    "@leveris/eslint-config-apollo": "latest",
+    "@leveris/jest-config": "latest",
+    "@leveris/library-dll": "^3.4.0"
+  }
+}

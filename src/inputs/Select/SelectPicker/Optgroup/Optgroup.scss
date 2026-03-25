@@ -1,0 +1,33 @@
+@import '~@leveris/library-common/styles/constants';
+
+$lib-select-select-picker-optgroup-label-padding: $size-s 0 !default;
+$lib-select-select-picker-optgroup-label-margin: 0 $size-sm !default;
+$lib-select-select-picker-optgroup-label-color: #9c9c9c !default;
+$lib-select-select-picker-optgroup-label-font-size: $font-size-s !default;
+$lib-select-select-picker-optgroup-label-font-weight: $font-weight-medium !default;
+$lib-select-select-picker-optgroup-label-border-top: 1px solid #e9e9e9 !default;
+
+.lib-select-select-picker-optgroup {
+  padding: 0;
+  cursor: initial;
+
+  &:active,
+  &:hover,
+  &:focus {
+    background-color: inherit;
+  }
+
+  &__label {
+    padding: $lib-select-select-picker-optgroup-label-padding;
+    margin: $lib-select-select-picker-optgroup-label-margin;
+    font-size: $lib-select-select-picker-optgroup-label-font-size;
+    font-weight: $lib-select-select-picker-optgroup-label-font-weight;
+    color: $lib-select-select-picker-optgroup-label-color;
+    text-transform: uppercase;
+    border-top: $lib-select-select-picker-optgroup-label-border-top;
+  }
+
+  &__options {
+    margin: 0;
+  }
+}

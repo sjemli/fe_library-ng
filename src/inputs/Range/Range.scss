@@ -1,0 +1,183 @@
+@import '~@leveris/library-common/styles/constants';
+
+$inputs-range-small-width: $inputs-small-width !default;
+$inputs-range-medium-width: $inputs-medium-width !default;
+$inputs-range-large-width: $inputs-large-width !default;
+$inputs-range-xlarge-width: $inputs-xlarge-width !default;
+$inputs-range-full-width: $inputs-full-width !default;
+
+$inputs-range-base-name: 'lib-range';
+$inputs-range-inputs-base-name: 'lib-range-inputs';
+
+
+$inputs-range-inputs-container-display-flex: inline-flex !default;
+
+$inputs-range-inputs-border-focus: $inputs-focus-border !default;
+$inputs-range-inputs-border-radius-focus: $border-radius-normal !default;
+$inputs-range-inputs-border-error: 1px solid $alert-color !default;
+$inputs-range-inputs-box-shadow-error: 0 0 6px 0 $shadow-color-alert, inset 0 1px 4px 0 $shadow-color-dark, 0px 0px 0 1px $alert-color !default;
+$inputs-range-inputs-border-radius-error: $border-radius-normal !default;
+
+$inputs-range-input-error-default-border: $inputs-border !default;
+
+$inputs-range-first-input-box-shadow: inset -1px 0px 0 0px $grey-color-5 !default;
+$inputs-range-first-input-box-shadow-focus: inset 0 0 0 1px $business-color-5, inset -1px 0 0 1px $business-color-5, inset 0 1px 4px 1px $shadow-color-dark, 0 0 6px 0 $shadow-color-focus !default;
+$inputs-range-first-input-box-shadow-range-error-focus: 0 0 0 1px $business-color-5, 0 0 6px 0 $shadow-color-focus, inset -1px 0px 0 0px $business-color-5 !default;
+$inputs-range-first-input-box-shadow-error: inset 0 0 0 1px $alert-color, inset -1px 0 0 1px $alert-color, inset 0 1px 4px 1px $shadow-color-dark, 0 0 6px 0 $shadow-color-alert !default;
+$inputs-range-first-input-border-radius: $border-radius-normal 0 0 $border-radius-normal !default;
+
+$inputs-range-second-input-box-shadow-focus: inset -1px 0 0 0px $business-color-5, inset 0px 2px 0 -1px $business-color-5, inset 0px -2px 0 -1px $business-color-5, -2px 0 0 0px $business-color-5, inset 0 1px 4px 1px $shadow-color-dark, 0 0 6px 0 $shadow-color-focus !default;
+$inputs-range-second-input-box-shadow-range-error-focus: 0px 0px 0 1px $business-color-5, -1px 0 0 1px $business-color-5, 2px 0 6px 0 $shadow-color-focus !default;
+$inputs-range-second-input-box-shadow-error: inset -1px 0 0 0px $alert-color, inset 0px 2px 0 -1px $alert-color, inset 0px -2px 0 -1px $alert-color, -2px 0 0 0px $alert-color, inset 0 1px 4px 1px $shadow-color-dark, 0 0 6px 0 $shadow-color-alert !default;
+$inputs-range-second-input-border-radius: 0 $border-radius-normal $border-radius-normal 0 !default;
+
+.#{$inputs-range-inputs-base-name} {
+    display: $inputs-range-inputs-container-display-flex;
+    width: 100%;
+
+    .input__group {
+      margin-bottom: 0;
+      flex: 1;
+    }
+
+    .#{$inputs-range-inputs-base-name}__from {
+      border-right: none;
+      box-shadow: $inputs-range-first-input-box-shadow;
+      border-radius: $inputs-range-first-input-border-radius;
+    }
+
+    .#{$inputs-range-inputs-base-name}__upTo {
+      border-left: none;
+      border-radius: $inputs-range-second-input-border-radius;
+    }
+
+    .#{$inputs-range-inputs-base-name}__from:focus {
+      border: $inputs-range-inputs-border-focus;
+      box-shadow: $inputs-range-first-input-box-shadow-focus;
+      border-right: none;
+    }
+
+    .#{$inputs-range-inputs-base-name}__upTo:focus {
+      border: $inputs-range-inputs-border-focus;
+      box-shadow: $inputs-range-second-input-box-shadow-focus;
+      border-left: none;
+    }
+}
+
+.has-error {
+  .#{$inputs-range-inputs-base-name} {
+    .input__input {
+      border: $inputs-range-input-error-default-border;
+      box-shadow: none;
+    }
+
+    &__from.input__input.range-input-error {
+      border: $inputs-range-inputs-border-error;
+      box-shadow: $inputs-range-first-input-box-shadow-error;
+      border-right: none;
+    }
+
+    &__upTo.input__input.range-input-error {
+      border: $inputs-range-inputs-border-error;
+      border-left: none;
+      box-shadow: $inputs-range-second-input-box-shadow-error;
+    }
+
+    &__from.input__input {
+      border-right: none;
+      box-shadow: $inputs-range-first-input-box-shadow;
+    }
+
+    &__upTo.input__input {
+      border-left: none;
+    }
+
+    &__from.input__input:focus {
+      border: $inputs-range-inputs-border-focus;
+      box-shadow: $inputs-range-first-input-box-shadow-focus;
+      position: relative;
+      border-right: none;
+    }
+
+    &__upTo.input__input:focus {
+      border: $inputs-range-inputs-border-focus;
+      box-shadow: $inputs-range-second-input-box-shadow-focus;
+      border-left: none;
+    }
+  }
+}
+
+.has-error.range-error {
+  .#{$inputs-range-inputs-base-name} {
+      border-radius: $inputs-range-inputs-border-radius-error;
+      box-shadow: $inputs-range-inputs-box-shadow-error;
+
+      .input__input {
+        border: $inputs-range-inputs-border-error;
+        border-radius: 0;
+      }
+
+      &__from.input__input {
+        border-right: none;
+        box-shadow: $inputs-range-first-input-box-shadow;
+      }
+
+      &__upTo.input__input {
+        border-left: none;
+      }
+
+      .input__input:focus {
+        border: $inputs-range-inputs-border-focus;
+        border-radius: $inputs-range-inputs-border-radius-focus;
+      }
+
+      &__from.input__input:focus {
+        box-shadow: $inputs-range-first-input-box-shadow-range-error-focus;
+        border-right: none;
+      }
+
+      &__upTo.input__input:focus {
+        box-shadow: $inputs-range-second-input-box-shadow-range-error-focus;
+        border-left: none;
+      }
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-range-inputs-base-name} {
+    .input__input {
+      width: 100%;
+    }
+  }
+
+  .input_s {
+    .#{$inputs-range-inputs-base-name} {
+      width: $inputs-range-small-width;
+    }
+  }
+  .input_m {
+    .#{$inputs-range-inputs-base-name} {
+      width: $inputs-range-medium-width;
+    }
+  }
+  .input_l {
+    .#{$inputs-range-inputs-base-name} {
+      width: $inputs-range-large-width;
+    }
+  }
+  .input_xl {
+    .#{$inputs-range-inputs-base-name} {
+      width: $inputs-range-xlarge-width;
+    }
+  }
+  .input_full {
+    .#{$inputs-range-inputs-base-name} {
+      width: $inputs-range-full-width;
+
+      &__input {
+        width: $inputs-range-full-width;
+      }
+    }
+  }
+
+}

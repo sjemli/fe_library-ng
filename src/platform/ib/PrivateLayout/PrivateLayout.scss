@@ -1,0 +1,141 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '../common/styles/constants';
+
+$base-class-name: 'client-private-container';
+$private-navigation-height: 48px !default;
+
+.#{$base-class-name} {
+
+  &__nav {
+    display: flex;
+    justify-content: space-between;
+
+    @include screen(xlarge) {
+      max-width: $container-width-xlarge;
+      margin-right: auto;
+      margin-left: auto;
+    }
+  }
+
+  &__nav-content {
+
+    &_right {
+      @include screen-max(xsmall) {
+        display: none;
+      }
+    }
+  }
+
+  margin: 0 auto;
+  height: 100vh;
+  background-color: #F6F6F6;
+  overflow: scroll;
+
+  // color: #7C7C81;
+  line-height: normal;
+
+  &__navigation {
+    background-color: $color-green-cover;
+
+    &_wrapper {
+      width: 100%;
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.21);
+    }
+
+    &_aligner {
+      @include screen(xlarge) {
+        height: $private-navigation-height;
+        max-width: map-get($page-widths, xlarge);
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    &_messages {
+      float: right;
+      padding: $size-m 0;
+    }
+
+    &_logo {
+      margin: 12px 16px;
+      height: 24px;
+      width: 78px;
+      background-color: $color-green-cover;
+      background-image: url('../assets/fastBank-logo.svg');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 78px 16px;
+      display: inline-block;
+      box-shadow: none;
+    }
+
+    &_right {
+      float: right;
+      display: inline-block;
+    }
+  }
+
+  &__navigation-link {
+    font-size: 12px;
+    color: $light-color;
+    line-height: 48px;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 0 16px;
+    cursor: pointer;
+    box-shadow: none;
+
+    &:hover {
+      background-color: $color-green-cover-hover;
+    }
+  }
+
+  &__content {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 3%;
+
+    @include screen(xsmall) {
+      max-width: map-get($page-widths, xsmall);
+    }
+
+    @include screen(small) {
+      max-width: map-get($page-widths, small);
+    }
+
+    @include screen(medium) {
+      max-width: map-get($page-widths, medium);
+    }
+
+    @include screen(large) {
+      max-width: map-get($page-widths, large);
+    }
+
+    @include screen(xlarge) {
+      max-width: map-get($page-widths, xlarge);
+    }
+  }
+
+  &__footer {
+    min-height: 10vh;
+  }
+
+  &__bread-crumbs {
+    margin: auto;
+    margin-bottom: $size-xs;
+    padding: 0px;
+    margin-top: $size-xl;
+  }
+
+  &__onboarding-status {
+    padding-top: $size-xl;
+  }
+}
+
+$dashboard-block-name: 'ldb-ib-private-dashboard';
+
+.#{$dashboard-block-name} {
+  display: flex;
+  justify-content: center;
+}

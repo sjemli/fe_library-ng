@@ -1,0 +1,11 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-class-name: 'uw-loan-documents-widget';
+
+.#{$base-class-name} {
+  &__column-content {
+    &_highlight {
+      color: $color-red;
+    }
+  }
+}

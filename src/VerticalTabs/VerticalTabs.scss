@@ -1,0 +1,46 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$vertical-tabs-tab-border: 1px solid $business-color-4 !default;
+$vertical-tabs-margin-level-0: 0 !default;
+$vertical-tabs-margin-level-1: 24px !default;
+$vertical-tabs-margin-level-2: 48px !default;
+$vertical-tabs-margin-level-3: 70px !default;
+$vertical-tabs-tab-verical-padding: 12px !default;
+$vertical-tabs-tab-horizontal-padding: 16px !default;
+$vertical-tabs-tab-bottom-margin: 8px !default;
+$vertical-tabs-tab-active-background-color: $business-color-5 !default;
+$vertical-tabs-tab-active-text-color: $light-color !default;
+
+.vertical-tabs {
+  &__tab {
+    padding: $vertical-tabs-tab-verical-padding $vertical-tabs-tab-horizontal-padding;
+    margin-bottom: $vertical-tabs-tab-bottom-margin;
+    border: $vertical-tabs-tab-border;
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    &_level-0 {
+      margin-left: $vertical-tabs-margin-level-0;
+    }
+
+    &_level-1 {
+      margin-left: $vertical-tabs-margin-level-1;
+    }
+
+    &_level-2 {
+      margin-left: $vertical-tabs-margin-level-2;
+    }
+
+    &_level-3 {
+      margin-left: $vertical-tabs-margin-level-3;
+    }
+
+    &_active {
+      color: $vertical-tabs-tab-active-text-color;
+      background-color: $vertical-tabs-tab-active-background-color;
+    }
+  }
+}
+

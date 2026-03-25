@@ -1,0 +1,95 @@
+@import '../constants';
+
+$currncy-block-name: 'lib-formatted-currency' !default;
+
+$currency-font-size: $font-size-m !default;
+$currency-font-weight: $font-weight-bold !default;
+$currency-color: $grey-color-3 !default;
+
+$currency-m-integer-font-size: $font-size-xl !default;
+$currency-m-symbol-font-size: $font-size-m !default;
+$currency-m-symbol-font-weight: $font-weight-normal !default;
+$currency-m-symbol-color: $grey-color-1 !default;
+
+$currency-xl-integer-font-size: $font-size-3xl !default;
+$currency-xl-symbol-font-size: $font-size-xl !default;
+$currency-xl-symbol-font-weight: $font-weight-normal !default;
+$currency-xl-symbol-color: $grey-color-10 !default;
+
+$currency-xxl-integer-font-size: $font-size-4xl !default;
+$currency-xxl-symbol-font-size: $font-size-xl !default;
+$currency-xxl-symbol-font-weight: $font-weight-normal !default;
+$currency-xxl-symbol-color: $grey-color-10 !default;
+
+@mixin currency() {
+  font-size: $currency-font-size;
+  font-weight: $currency-font-weight;
+  color: $currency-color;
+  line-height: 24px;
+}
+
+@mixin currency-m() {
+  @include currency();
+
+  .minus,
+  .integer {
+    font-size: $currency-m-integer-font-size;
+    line-height: 32px;;
+  }
+
+  .symbol,
+  .decimal {
+    font-size: $currency-m-symbol-font-size;
+    font-weight: $currency-m-symbol-font-weight;
+    color: $currency-m-symbol-color;
+    line-height: 20px;
+  }
+
+  .symbol {
+    padding: 0 4px;
+  }
+}
+
+@mixin currency-xl() {
+  @include currency();
+
+  .minus,
+  .integer {
+    font-size: $currency-xl-integer-font-size;
+    line-height: 48px;
+  }
+
+  .symbol,
+  .decimal {
+    font-size: $currency-xl-symbol-font-size;
+    font-weight: $currency-xl-symbol-font-weight;
+    color: $currency-xl-symbol-color;
+    line-height: 24px;
+  }
+
+  .symbol {
+    padding: 0 8px;
+  }
+}
+
+@mixin currency-xxl() {
+  @include currency();
+
+  .minus,
+  .integer {
+    font-size: $currency-xxl-integer-font-size;
+    line-height: 48px;
+  }
+
+  .symbol,
+  .decimal {
+    font-size: $currency-xxl-symbol-font-size;
+    font-weight: $currency-xxl-symbol-font-weight;
+    color: $currency-xxl-symbol-color;
+    line-height: 24px;
+  }
+
+  .symbol {
+    padding: 0 8px;
+  }
+}

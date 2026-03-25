@@ -1,0 +1,14 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-class-name: 'ldb-lib-ui-widget-section';
+$widget-section-action-button-button-margin: $size-m;
+
+.#{$base-class-name} {
+    width: 100%;
+
+    &__actions-button-wrapper {
+      display: flex;
+      flex-direction: row-reverse;
+      margin-bottom: $widget-section-action-button-button-margin;
+    }
+}

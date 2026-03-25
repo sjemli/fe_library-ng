@@ -1,0 +1,85 @@
+@use '~@leveris/library-common/styles/mixins/media-queries' as mixins;
+@use '~@leveris/library-common/styles/constants' as comConstants;
+@use './constants';
+
+$base-name: "lib-navigation-sidebar-user-menu";
+
+.#{$base-name} {
+  display: constants.$navigation-sidebar-user-menu-display;
+  position: constants.$navigation-sidebar-user-menu-relative;
+  outline: constants.$navigation-sidebar-user-menu-outline;
+
+  &__content {
+    flex: 1;
+    padding: constants.$navigation-sidebar-user-content-padding;
+    border-bottom: constants.$navigation-sidebar-navigation-border;
+  }
+
+  &__additional-content {
+    line-height: constants.$navigation-sidebar-user-menu-additional-content-line-height;
+    font-size: constants.$navigation-sidebar-user-menu-additional-content-font-size;
+    font-weight: constants.$navigation-sidebar-user-menu-additional-content-font-weight;
+  }
+
+  &__menu {
+    display: none;
+    z-index: constants.$navigation-sidebar-user-menu-z-index;
+    position: constants.$navigation-sidebar-user-menu-position;
+    margin: constants.$navigation-sidebar-user-menu-margin;
+    border-radius: constants.$navigation-sidebar-user-menu-border-radius;
+    background-color: constants.$navigation-sidebar-user-menu-background-color;
+    box-shadow: constants.$navigation-sidebar-user-menu-box-shadow;
+    min-width: constants.$navigation-sidebar-user-menu-min-width;
+    padding: constants.$navigation-sidebar-user-menu-padding;
+    list-style: constants.$navigation-sidebar-user-menu-list-style;
+
+    &_open {
+      display: constants.$navigation-sidebar-user-open-display;
+    }
+
+    .#{$base-name}_right & {
+      right: 0;
+      top: comConstants.$size-3xl;
+      max-width: constants.$navigation-sidebar-user-open-width;
+      padding: constants.$navigation-sidebar-user-open-padding;
+      margin: 0 comConstants.$size-s;
+
+      @include mixins.screen(small) {
+        width: constants.$navigation-sidebar-user-open-width;
+        margin: comConstants.$size-s;
+      }
+    }
+  }
+
+  &__user-menu {
+    width: comConstants.$size-3xl;
+    height: comConstants.$size-3xl;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(~@leveris/library-common/assets/icons/profile.svg);
+
+    &_opened {
+      background-image: url(~@leveris/library-common/assets/icons/close-black.svg);
+    }
+
+    @include mixins.screen(small) {
+      background-image: url(~@leveris/library-icon/icons/person.svg);
+
+      &:hover {
+        background-color: constants.$navigation-sidebar-user-menu-background-color-hover;
+      }
+
+      &:focus {
+        background-color: constants.$navigation-sidebar-user-menu-background-color-focus;
+      }
+
+      &_opened {
+        &:hover {
+          background-color: constants.$navigation-sidebar-user-menu-open-background-color-hover;
+        }
+      }
+    }
+
+  }
+}

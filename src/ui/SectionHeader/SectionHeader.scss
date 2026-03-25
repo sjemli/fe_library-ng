@@ -1,0 +1,11 @@
+@import '~@leveris/library-common/styles/constants';
+
+$base-name: 'lib-section-header';
+
+$section-header-padding-bottom: $size-l !default;
+$section-header-padding-top: $size-3xl !default;
+
+.#{$base-name} {
+  padding-top: $section-header-padding-top;
+  padding-bottom: $section-header-padding-bottom;
+}

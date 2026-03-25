@@ -1,0 +1,31 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+@import "~@leveris/library-date-time-picker/DateTimePicker.scss";
+
+$base-name: 'lib-date-time-range-picker';
+$picker-base-name: 'lib-date-time-picker';
+
+$rc-calendar-prefix: 'rc-calendar';
+$rc-time-picker-prefix: 'rc-time-picker';
+
+$time-range-picker-z-index: z-index(shape) !default;
+
+// Panel with seconds - modifier showSecond
+.#{$base-name} .#{$rc-calendar-prefix}-time-picker {
+  z-index: $time-range-picker-z-index;
+  width: 101%;
+  min-height: 270px;
+}
+
+.#{$base-name}.#{$picker-base-name} {
+  // footer ok & select date/time btns
+  .#{$rc-calendar-prefix}-footer {
+    .#{$rc-calendar-prefix}-footer-btn {
+      display: block;
+      margin: 0;
+    }
+  }
+
+  .#{$rc-calendar-prefix}-time-picker-panel .#{$rc-time-picker-prefix}-btn {
+    margin: 0 $size-s;
+  }
+}

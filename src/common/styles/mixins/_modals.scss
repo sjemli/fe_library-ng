@@ -1,0 +1,14 @@
+@mixin modal-inner-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 206px;
+}
+
+@mixin modal-inner-content {
+  flex: 1 1 auto;
+  margin-bottom: 40px;
+}
+
+@mixin modal-inner-footer {
+  flex-basis: 40px;
+}

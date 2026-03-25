@@ -1,0 +1,15 @@
+@import '~@leveris/library-common/styles/constants';
+
+$modal-confirm-body-padding-top: $size-xl;
+
+$block-name: lib-confirm;
+
+.#{$block-name} {
+  &__buttons {
+    margin-top: $size-2xl;
+  }
+
+  .modal__body {
+    padding-top: $modal-confirm-body-padding-top;
+  }
+}

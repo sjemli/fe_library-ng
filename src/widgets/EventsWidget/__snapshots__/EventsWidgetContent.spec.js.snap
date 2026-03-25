@@ -1,0 +1,126 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<EventsWidgetContent /> render() should render nothing without types 1`] = `""`;
+
+exports[`<EventsWidgetContent /> render() should render widget with types 1`] = `
+<Connect(InjectIntl(withRouter(Connect(RouteLinksWrapper))))
+  className="lib-events-widget-content"
+  filters={
+    Array [
+      Object {
+        "inputComponent": [Function],
+        "props": Object {
+          "groupClassName": "lib-events-widget-content__type",
+          "inputName": "eventType",
+          "label": <InjectIntl(FormattedMessage)
+            defaultMessage="Event type"
+            description="Event type filter"
+            id="library.eventsWidget.eventType"
+          />,
+          "modifiers": "input_m",
+          "nullOptionLabelMessage": Object {
+            "defaultMessage": "(All)",
+            "description": "Select all option",
+            "id": "common.selectAll",
+          },
+          "options": Array [],
+          "showNullOption": true,
+        },
+      },
+      Object {
+        "inputComponent": [Function],
+        "props": Object {
+          "formOptions": Object {
+            "validators": Array [
+              Object {
+                "args": Array [
+                  undefined,
+                ],
+                "message": Object {
+                  "defaultMessage": "Not a valid date range.",
+                  "description": "Field in the form is not a valid date range",
+                  "id": "form.validation.isDateRange",
+                },
+                "messageArgs": Object {},
+                "validator": [Function],
+              },
+            ],
+          },
+          "groupClassName": "lib-events-widget-content__createdAt",
+          "inputName": "createdAt",
+          "label": <InjectIntl(FormattedMessage)
+            defaultMessage="Created date"
+            description="Created at filter"
+            id="library.eventsWidget.createdAt"
+          />,
+          "modifiers": "input_l",
+          "outputDateFormat": "YYYY-MM-DDT00:00:00Z",
+        },
+      },
+      Object {
+        "inputComponent": [Function],
+        "props": Object {
+          "groupClassName": "lib-events-widget-content__createdBy",
+          "inputName": "creatorType",
+          "label": <InjectIntl(FormattedMessage)
+            defaultMessage="Created by"
+            description="Created by filter"
+            id="library.eventsWidget.createdBy"
+          />,
+          "modifiers": "input_m",
+          "nullOptionLabelMessage": Object {
+            "defaultMessage": "(All)",
+            "description": "Select all option",
+            "id": "common.selectAll",
+          },
+          "options": Array [
+            Object {
+              "label": <InjectIntl(FormattedMessage)
+                defaultMessage="System"
+                description="Created by option"
+                id="library.eventsWidget.createdBySystem"
+              />,
+              "value": "SYSTEM",
+            },
+            Object {
+              "label": <InjectIntl(FormattedMessage)
+                defaultMessage="Customer"
+                description="Created by option"
+                id="library.eventsWidget.createdByCustomer"
+              />,
+              "value": "CUSTOMER",
+            },
+            Object {
+              "label": <InjectIntl(FormattedMessage)
+                defaultMessage="Operator"
+                description="Created by option"
+                id="library.eventsWidget.createdByOperator"
+              />,
+              "value": "OPERATOR",
+            },
+          ],
+          "showNullOption": true,
+        },
+      },
+    ]
+  }
+  fulltextClassName="lib-events-widget-content__fulltext"
+  modifiers={
+    Array [
+      "no-spacing",
+    ]
+  }
+  noAutofocus={true}
+  prepareSubmitData={[Function]}
+  resetButtonClassName="lib-events-widget-content__reset"
+  resultComponent={[Function]}
+  resultComponentProps={
+    Object {
+      "types": Immutable.Map {},
+    }
+  }
+  searchName="lib-events-widget-form-undefined-undefined"
+  submitButtonClassName="lib-events-widget-content__submit"
+  type="FILTER"
+/>
+`;

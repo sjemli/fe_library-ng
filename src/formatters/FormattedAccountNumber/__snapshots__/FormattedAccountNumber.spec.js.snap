@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-formatted-account-number render should be rendered "unknown" with bank code 1`] = `
+<span
+  className="lib-formatted-account-number"
+>
+  BE96112100000205
+  <span
+    className="lib-formatted-account-number__bank-code"
+  >
+     (UN01)
+  </span>
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should be rendered IBAN with bank code 1`] = `
+<span
+  className="lib-formatted-account-number"
+>
+  <FormattedIBAN
+    value="BE96112100000205"
+  />
+  <span
+    className="lib-formatted-account-number__bank-code"
+  >
+     (BANK01)
+  </span>
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should be rendered as IBAN 1`] = `
+<span
+  className="lib-formatted-account-number"
+>
+  <FormattedIBAN
+    value="BE96112100000205"
+  />
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should be rendered as undefined account number type 1`] = `
+<span
+  className="lib-formatted-account-number"
+>
+  BE96112100000205
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should be rendered with required props 1`] = `
+<span
+  className="lib-formatted-account-number"
+>
+  <FormattedIBAN
+    value="BE96112100000205"
+  />
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should be rendered with value and classname 1`] = `
+<span
+  className="lib-formatted-account-number test"
+>
+  <FormattedIBAN
+    value="BE96112100000205"
+  />
+</span>
+`;
+
+exports[`@leveris/library-formatted-account-number render should render first account number 1`] = `
+<FormattedAccountNumber
+  showBankCode={false}
+  value={
+    Immutable.Map {
+      "accountNumber": "BE96112100000205",
+      "formatCode": "test",
+      "bankCode": "UN01",
+    }
+  }
+/>
+`;

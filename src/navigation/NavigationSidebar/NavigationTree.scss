@@ -1,0 +1,8 @@
+@use '~@leveris/library-common/styles/constants';
+
+$baseName: 'lib-navigation-tree';
+
+.#{$baseName} {
+  padding: constants.$size-m 0;
+  font-family: "Barlow", sans-serif;
+}

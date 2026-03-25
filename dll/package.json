@@ -1,0 +1,45 @@
+{
+  "name": "@leveris/library-dll",
+  "version": "4.0.0",
+  "description": "Library dll",
+  "main": "index.js",
+  "repository": "ssh://git@git.finfactory.com/fe_library-ng.git",
+  "author": "javascriptp@finfactory.com",
+  "license": "MIT",
+  "files": [
+    "./"
+  ],
+  "publishConfig": {
+    "registry": "https://repository.ffc.internal/api/npm/npm/"
+  },
+  "scripts": {
+    "dll:dev": "NODE_ENV=development webpack-cli --config ./webpack.dll.config.js",
+    "dll:prod": "NODE_ENV=production webpack-cli --config ./webpack.dll.config.js",
+    "build": "yarn run dll:dev && yarn run dll:prod"
+  },
+  "dependencies": {
+    "connected-react-router": "6.8.0",
+    "decimal.js": "10.2.0",
+    "history": "4.10.1",
+    "immutable": "3.8.2",
+    "intl": "1.2.5",
+    "moment": "^2.27.0",
+    "moment-timezone": "^0.5.31",
+    "prop-types": "^15.7.2",
+    "react": "17.0.1",
+    "react-dom": "17.0.1",
+    "react-immutable-proptypes": "^2.2.0",
+    "react-imported-component": "5.5.3",
+    "react-intl": "5.13.2",
+    "react-redux": "7.2.0",
+    "react-router": "5.2.0",
+    "react-router-dom": "5.2.0",
+    "redux": "4.0.5",
+    "redux-thunk": "2.3.0",
+    "reselect": "4.0.0",
+    "xorshift": "1.1.1"
+  },
+  "devDependencies": {
+    "@leveris/configuration": "^9.12.0"
+  }
+}

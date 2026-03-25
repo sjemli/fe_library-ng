@@ -1,0 +1,35 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+@import '../../constants';
+
+$block-name: 'lib-card-header';
+
+$card-header-padding: ($card-base-padding / 2) !default;
+$card-title-font-size: $heading2-size !default;
+$card-title-line-height: $heading2-line-height !default;
+$card-title-padding: 0 !default;
+$card-title-margin: 0 !default;
+$card-header-items-gap: 16px !default;
+$card-header-max-lines: 2 !default;
+
+.#{$block-name} {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  order: -10;
+  padding: $card-header-padding;
+
+  &__title {
+    padding: $card-title-padding;
+    margin: $card-title-margin;
+    font-size: $card-title-font-size;
+    line-height: $card-title-line-height;
+    word-break: break-word;
+
+    @include truncate-lines($card-header-max-lines, $card-title-line-height);
+  }
+
+  &__content {
+    padding-left: $card-header-items-gap;
+  }
+}

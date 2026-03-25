@@ -1,0 +1,55 @@
+@import '~@leveris/library-common/styles/constants';
+@import '~@leveris/library-page-sidebar/constants';
+
+$page-width: 100% !default;
+
+$page-heading-row-width: 100% !default;
+$page-heading-row-padding: 0 !default;
+$page-heading-row-small-screen-padding: $page-heading-row-padding !default;
+$page-heading-row-large-screen-padding: 0 !default;
+$page-heading-box-sizing: border-box !default;
+
+$page-heading-row-sub-heading-margin-bottom: $size-s !default;
+
+$page-heading-width: columns(9) !default;
+$page-heading-margin-right: $container-grid-column-gap !default;
+$page-heading-margin-bottom: 80px !default;
+
+$page-heading-text-padding: 0 !default;
+$page-heading-text-overflow-x: hidden !default;
+$page-heading-text-text-overflow: ellipsis !default;
+$page-heading-text-color: inherit !default;
+
+$page-buttons-align-self: center !default;
+$page-buttons-text-align: right !default;
+$page-buttons-width: columns(3) !default;
+
+$page-sub-heading-margin-bottom: $size-2xl !default;
+$page-sub-heading-height: $size-l !default;
+$page-sub-heading-padding: 0 !default;
+$page-sub-heading-color: inherit !default;
+$page-sub-heading-small-screen-padding: $page-sub-heading-padding !default;
+$page-sub-heading-large-screen-padding: $page-sub-heading-padding !default;
+
+$page-content-area-width: 100% !default;
+$page-content-area-padding: 0 !default;
+$page-content-area-small-screen-padding: $page-content-area-padding !default;
+$page-content-area-background-color: transparent !default;
+$page-content-area-box-sizing: content-box !default;
+
+$page-content-width: 100% !default;
+$page-content-margin-top: 0 !default;
+$page-content-padding: 0 !default;
+$page-content-background-color: transparent !default;
+$page-content-box-shadow: none !default;
+$page-content-box-sizing: content-box !default;
+$page-content-no-frame-padding: 0 !default;
+$page-content-no-frame-background-color: transparent !default;
+$page-content-no-frame-box-shadow: none !default;
+
+$page-has-sidebar-padding-right-m: $page-sidebar-width-m !default;
+$page-has-sidebar-padding-right-l: $page-sidebar-width-l !default;
+
+$ldb-bo-page-padding: $size-m !default;
+$ldb-bo-page-heading-margin-bottom: $size-xl !default;
+$ldb-bo-page-heading-padding-top: $size-sm !default;

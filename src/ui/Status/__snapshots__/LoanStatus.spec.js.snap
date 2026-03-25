@@ -1,0 +1,124 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<LoanStatus /> render() should be rendered with classname 1`] = `
+<LoanStatus
+  className="testClassName"
+  status="active"
+>
+  <Status
+    className="lib-loan-status testClassName"
+    config={
+      Object {
+        "ACCELERATED": Object {
+          "message": Object {
+            "defaultMessage": "Accelerated",
+            "description": "Status name - Accelerated",
+            "id": "ldb.status.statusAccelerated",
+          },
+          "modifier": "accelerated",
+        },
+        "ACTIVE": Object {
+          "message": Object {
+            "defaultMessage": "Active",
+            "description": "Status name - Active",
+            "id": "ldb.status.statusActive",
+          },
+          "modifier": "active",
+        },
+        "CLOSED": Object {
+          "message": undefined,
+          "modifier": undefined,
+        },
+        "EARLY_TERMINATED": Object {
+          "message": Object {
+            "defaultMessage": "Early terminated",
+            "description": "Status name - Early terminated",
+            "id": "ldb.status.statusEarlyTerminated",
+          },
+          "modifier": undefined,
+        },
+        "LATE": Object {
+          "message": Object {
+            "defaultMessage": "Late",
+            "description": "Status name - Late",
+            "id": "ldb.status.statusLate",
+          },
+          "modifier": "late",
+        },
+        "NEW": Object {
+          "message": Object {
+            "defaultMessage": "New",
+            "description": "Status name - New",
+            "id": "ldb.status.statusNew",
+          },
+          "modifier": "new",
+        },
+      }
+    }
+    status="active"
+    usage="table"
+  >
+    <div
+      className="lib-status__table lib-status__table_active lib-loan-status testClassName"
+    >
+      active
+    </div>
+  </Status>
+</LoanStatus>
+`;
+
+exports[`<LoanStatus /> render() should be rendered with status new 1`] = `
+<Status
+  className="lib-loan-status"
+  config={
+    Object {
+      "ACCELERATED": Object {
+        "message": Object {
+          "defaultMessage": "Accelerated",
+          "description": "Status name - Accelerated",
+          "id": "ldb.status.statusAccelerated",
+        },
+        "modifier": "accelerated",
+      },
+      "ACTIVE": Object {
+        "message": Object {
+          "defaultMessage": "Active",
+          "description": "Status name - Active",
+          "id": "ldb.status.statusActive",
+        },
+        "modifier": "active",
+      },
+      "CLOSED": Object {
+        "message": undefined,
+        "modifier": undefined,
+      },
+      "EARLY_TERMINATED": Object {
+        "message": Object {
+          "defaultMessage": "Early terminated",
+          "description": "Status name - Early terminated",
+          "id": "ldb.status.statusEarlyTerminated",
+        },
+        "modifier": undefined,
+      },
+      "LATE": Object {
+        "message": Object {
+          "defaultMessage": "Late",
+          "description": "Status name - Late",
+          "id": "ldb.status.statusLate",
+        },
+        "modifier": "late",
+      },
+      "NEW": Object {
+        "message": Object {
+          "defaultMessage": "New",
+          "description": "Status name - New",
+          "id": "ldb.status.statusNew",
+        },
+        "modifier": "new",
+      },
+    }
+  }
+  status="NEW"
+  usage="table"
+/>
+`;

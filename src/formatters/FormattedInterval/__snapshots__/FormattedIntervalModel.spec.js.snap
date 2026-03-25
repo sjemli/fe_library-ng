@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@leveris/library-forrmatted-interval/FormattedIntervalModel render should be change tagName 1`] = `
+<Memo(FormattedInterval)
+  className="lib-formatted-interval-model"
+  from={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__from"
+      value={5.32}
+    />
+  }
+  tagName="div"
+  to={
+    <TestFormatComponent2
+      amount={8.99}
+      className="lib-formatted-interval-model__to"
+    />
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedIntervalModel render should be changed className 1`] = `
+<Memo(FormattedInterval)
+  className="lib-formatted-interval-model test-classes"
+  from={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__from"
+      value={5.32}
+    />
+  }
+  to={
+    <TestFormatComponent2
+      amount={8.99}
+      className="lib-formatted-interval-model__to"
+    />
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedIntervalModel render should be render with required props 1`] = `
+<Memo(FormattedInterval)
+  className="lib-formatted-interval-model"
+  from={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__from"
+      value={5.32}
+    />
+  }
+  to={
+    <TestFormatComponent2
+      amount={8.99}
+      className="lib-formatted-interval-model__to"
+    />
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedIntervalModel render should be set other props for from or to 1`] = `
+<Memo(FormattedInterval)
+  className="lib-formatted-interval-model"
+  from={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__from TestFormatComponent1"
+      testProp="test"
+      value={5.32}
+    />
+  }
+  to={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__to TestFormatComponent2"
+      testProp="test2"
+      value={8.99}
+    />
+  }
+/>
+`;
+
+exports[`@leveris/library-forrmatted-interval/FormattedIntervalModel render should be use immutable data 1`] = `
+<Memo(FormattedInterval)
+  className="lib-formatted-interval-model"
+  from={
+    <TestFormatComponent1
+      className="lib-formatted-interval-model__from"
+      value={5.32}
+    />
+  }
+  to={
+    <TestFormatComponent2
+      amount={8.99}
+      className="lib-formatted-interval-model__to"
+    />
+  }
+/>
+`;

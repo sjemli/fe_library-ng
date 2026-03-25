@@ -1,0 +1,7 @@
+@import '~@leveris/library-common/styles/mixins/mixins';
+
+$block-name: 'ldb-lib-ui-line';
+
+.#{$block-name} {
+  @include line();
+ }

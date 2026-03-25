@@ -1,0 +1,82 @@
+@import '~@leveris/platform-backoffice/styles/mixins';
+@import '~@leveris/platform-backoffice/styles/constants';
+@import 'constants';
+
+
+body {
+  position: relative;
+  font-family: $default-font-family;
+  font-size: $font-size-m;
+  font-weight: $font-weight-normal;
+  color: $text-color-default;
+  line-height: $size-ml;
+  background-color: $background-color;
+}
+
+.modal-open {
+  overflow: hidden;
+}
+
+/* ------- Typography ------- */
+
+h1 {
+  @include heading-1;
+}
+
+h2 {
+  @include heading-2;
+}
+
+h3 {
+  @include heading-3;
+}
+
+h4 {
+  @include heading-4;
+}
+
+p {
+  margin: 0 0 $size-m 0;
+  font-size: $font-size-m;
+  color: $text-color-default;
+  line-height: $size-ml;
+}
+
+a {
+  box-sizing: border-box;
+  color: $business-color-3;
+  line-height: $size-l;
+  text-decoration: none;
+  border: 0;
+  box-shadow: none;
+
+  &:hover {
+    color: $business-color-5;
+  }
+
+  &:focus {
+    color: $business-color-3;
+    text-shadow: 0 0 8px rgba(28,140,236,0.5);
+    outline: none;
+  }
+
+  &:active {
+    color: $business-color-5;
+  }
+
+  &:disabled {
+    color: $grey-color-4;
+  }
+}
+
+strong {
+  font-weight: $font-weight-bold;
+}
+
+.page-heading {
+  margin-bottom: $size-xl;
+}
+
+.clickable {
+  cursor: pointer;
+}

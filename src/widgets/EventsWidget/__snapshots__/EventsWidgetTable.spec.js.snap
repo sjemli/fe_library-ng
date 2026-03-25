@@ -1,0 +1,247 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<EventsWidgetTable /> render() should be rendered with data 1`] = `
+<div
+  className="lib-events-widget-table"
+>
+  <Table
+    callbacks={Object {}}
+    data={
+      Object {
+        "body": Array [],
+        "header": Array [
+          Object {
+            "data": Array [
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdDate",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created date"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatedDate"
+                />,
+                "key": "events-widget-list-table-header-createdDate",
+                "type": "date",
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_event",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Event"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderEvent"
+                />,
+                "key": "events-widget-list-table-header-event",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_detail",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Detail"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderDetail"
+                />,
+                "key": "events-widget-list-table-header-detail",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_creatorType",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created by"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorType"
+                />,
+                "key": "events-widget-list-table-header-creatorType",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdByName",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Name"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorName"
+                />,
+                "key": "events-widget-list-table-header-createdByName",
+                "type": undefined,
+              },
+            ],
+            "key": "",
+          },
+        ],
+      }
+    }
+    options={
+      Object {
+        "tableClassName": "lib-events-widget-table__table",
+        "tbodyClassName": "lib-events-widget-table__tbody",
+      }
+    }
+    singleExpandedDetailOnly={false}
+    tbody={false}
+    tfoot={false}
+    thead={false}
+  />
+</div>
+`;
+
+exports[`<EventsWidgetTable /> render() should be rendered with data and types 1`] = `
+<div
+  className="lib-events-widget-table"
+>
+  <Table
+    callbacks={Object {}}
+    data={
+      Object {
+        "body": Array [],
+        "header": Array [
+          Object {
+            "data": Array [
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdDate",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created date"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatedDate"
+                />,
+                "key": "events-widget-list-table-header-createdDate",
+                "type": "date",
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_event",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Event"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderEvent"
+                />,
+                "key": "events-widget-list-table-header-event",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_detail",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Detail"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderDetail"
+                />,
+                "key": "events-widget-list-table-header-detail",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_creatorType",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created by"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorType"
+                />,
+                "key": "events-widget-list-table-header-creatorType",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdByName",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Name"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorName"
+                />,
+                "key": "events-widget-list-table-header-createdByName",
+                "type": undefined,
+              },
+            ],
+            "key": "",
+          },
+        ],
+      }
+    }
+    options={
+      Object {
+        "tableClassName": "lib-events-widget-table__table",
+        "tbodyClassName": "lib-events-widget-table__tbody",
+      }
+    }
+    singleExpandedDetailOnly={false}
+    tbody={false}
+    tfoot={false}
+    thead={false}
+  />
+</div>
+`;
+
+exports[`<EventsWidgetTable /> render() should render empty table without data 1`] = `
+<div
+  className="lib-events-widget-table"
+>
+  <Table
+    callbacks={Object {}}
+    data={
+      Object {
+        "body": Array [],
+        "header": Array [
+          Object {
+            "data": Array [
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdDate",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created date"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatedDate"
+                />,
+                "key": "events-widget-list-table-header-createdDate",
+                "type": "date",
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_event",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Event"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderEvent"
+                />,
+                "key": "events-widget-list-table-header-event",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_detail",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Detail"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderDetail"
+                />,
+                "key": "events-widget-list-table-header-detail",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_creatorType",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Created by"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorType"
+                />,
+                "key": "events-widget-list-table-header-creatorType",
+                "type": undefined,
+              },
+              Object {
+                "className": "lib-events-widget-table__column-heading lib-events-widget-table__column-heading_createdByName",
+                "data": <InjectIntl(FormattedMessage)
+                  defaultMessage="Name"
+                  description="Events widget table title"
+                  id="library.eventsWidget.tableHeaderCreatorName"
+                />,
+                "key": "events-widget-list-table-header-createdByName",
+                "type": undefined,
+              },
+            ],
+            "key": "",
+          },
+        ],
+      }
+    }
+    options={
+      Object {
+        "tableClassName": "lib-events-widget-table__table",
+        "tbodyClassName": "lib-events-widget-table__tbody",
+      }
+    }
+    singleExpandedDetailOnly={false}
+    tbody={false}
+    tfoot={false}
+    thead={false}
+  />
+</div>
+`;

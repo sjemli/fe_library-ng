@@ -1,0 +1,318 @@
+@import "~@leveris/library-common/styles/_constants.scss";
+
+$inputs-textarea-base-name: "textarea" !default;
+
+$inputs-textarea-small-width: $inputs-small-width !default;
+$inputs-textarea-medium-width: $inputs-medium-width !default;
+$inputs-textarea-large-width: $inputs-large-width !default;
+$inputs-textarea-xlarge-width: $inputs-xlarge-width !default;
+$inputs-textarea-full-width: $inputs-full-width !default;
+
+$inputs-textarea-has-error-border: $inputs-has-error-border !default;
+$inputs-textarea-has-error-shadow: $inputs-has-error-shadow !default;
+
+$inputs-textarea-label-container-margin-bottom: $inputs-label-container-margin-bottom !default;
+
+$inputs-textarea-label-display: $inputs-label-display !default;
+$inputs-textarea-label-color: $inputs-label-color !default;
+$inputs-textarea-label-display-inline: $inputs-label-display-inline !default;
+$inputs-textarea-label-font: $inputs-label-font !default;
+$inputs-textarea-label-font-size: $inputs-label-font-size !default;
+$inputs-textarea-label-font-weight: $inputs-label-font-weight !default;
+$inputs-textarea-label-line-height: $inputs-label-line-height !default;
+$inputs-textarea-label-inline-text-align: $inputs-label-inline-text-align !default;
+$inputs-textarea-label-inline-width: $inputs-label-inline-width !default;
+$inputs-textarea-label-inline-margin-right: $inputs-label-inline-margin-right !default;
+$inputs-textarea-label-inline-margin-top: $size-s !default;
+$inputs-textarea-label-inline-vertical-align: $inputs-label-inline-vertical-align !default;
+$inputs-textarea-label-inline-line-height: $inputs-label-inline-line-height !default;
+
+$inputs-textarea-inline-small-width: $inputs-inline-small-width !default;
+$inputs-textarea-inline-medium-width: $inputs-inline-medium-width !default;
+$inputs-textarea-inline-large-width: $inputs-inline-large-width !default;
+$inputs-textarea-inline-xlarge-width: $inputs-inline-xlarge-width !default;
+$inputs-textarea-inline-full-width: $inputs-inline-full-width !default;
+
+$inputs-textarea-inline-validation-container-position: $inputs-inline-validation-container-position !default;
+$inputs-textarea-inline-validation-container-display: $inputs-inline-validation-container-display !default;
+/* stylelint-disable max-line-length */
+$inputs-textarea-inline-validation-container-background-color: $inputs-inline-validation-container-background-color !default;
+/* stylelint-enable */
+$inputs-textarea-inline-validation-container-border-radius: $inputs-inline-validation-container-border-radius !default;
+$inputs-textarea-inline-validation-container-box-shadow: $inputs-inline-validation-container-box-shadow !default;
+$inputs-textarea-inline-validation-container-margin-left: $inputs-inline-validation-container-margin-left !default;
+$inputs-textarea-inline-validation-container-margin-top: $inputs-inline-validation-container-margin-top !default;
+$inputs-textarea-inline-validation-container-min-height: $inputs-inline-validation-container-min-height !default;
+$inputs-textarea-inline-validation-container-max-width: $inputs-inline-validation-container-max-width !default;
+$inputs-textarea-inline-validation-message-margin: $inputs-inline-validation-message-margin !default;
+
+
+$inputs-textarea-secondary-label-display: $inputs-secondary-label-display !default;
+$inputs-textarea-secondary-label-font: $inputs-secondary-label-font !default;
+$inputs-textarea-secondary-label-font-size: $inputs-secondary-label-font-size !default;
+$inputs-textarea-secondary-label-font-weight: $inputs-secondary-label-font-weight !default;
+$inputs-textarea-secondary-label-line-height: $inputs-secondary-label-line-height !default;
+
+$inputs-textarea-display: $inputs-display !default;
+$inputs-textarea-display-inline: $inputs-display-inline !default;
+$inputs-textarea-box-sizing: $inputs-box-sizing !default;
+$inputs-textarea-border: $inputs-border !default;
+$inputs-textarea-border-radius: $inputs-border-radius !default;
+
+$inputs-textarea-height: 120px !default;
+$inputs-textarea-width: $inputs-width !default;
+$inputs-textarea-padding: $inputs-padding !default;
+$inputs-textarea-small-padding: $inputs-small-padding !default;
+$inputs-textarea-small-height: $inputs-small-height !default;
+$inputs-textarea-inline-margin-top: $inputs-inline-margin-top !default;
+$inputs-textarea-inline-width: $inputs-inline-width !default;
+
+$inputs-textarea-color: $inputs-color !default;
+$inputs-textarea-font: $inputs-font !default;
+$inputs-textarea-font-weight: $inputs-font-weight !default;
+$inputs-textarea-font-size: $inputs-font-size !default;
+
+$inputs-textarea-placeholder-color: $inputs-placeholder-color !default;
+$inputs-textarea-placeholder-font-weight: $inputs-placeholder-font-weight !default;
+$inputs-textarea-placeholder-font-style: $inputs-placeholder-font-style !default;
+
+$inputs-textarea-focus-border: $inputs-focus-border !default;
+$inputs-textarea-focus-shadow: $inputs-focus-shadow !default;
+
+$inputs-textarea-disabled-color: $inputs-disabled-color !default;
+$inputs-textarea-disabled-background: $inputs-disabled-background !default;
+$inputs-textarea-disabled-border: none !default;
+
+$inputs-textarea-group-margin-bottom: $inputs-group-margin-bottom !default;
+$inputs-textarea-group-inline-margin-bottom: $inputs-group-inline-margin-bottom !default;
+$inputs-textarea-group-table-margin-bottom: $inputs-group-table-margin-bottom !default;
+
+$inputs-textarea-validation-container-min-height: $inputs-validation-container-min-height !default;
+$inputs-textarea-validation-message-margin-top: $inputs-validation-message-margin-top !default;
+
+$inputs-textarea-outline: none !default;
+
+$inputs-textarea-over-limit-color: $color-red !default;
+
+.#{$inputs-textarea-base-name} {
+  &__group {
+    margin-bottom: $inputs-textarea-group-margin-bottom;
+  }
+
+  &__label-container {
+    margin-bottom: $inputs-textarea-label-container-margin-bottom;
+  }
+
+  &__label {
+    display: $inputs-textarea-label-display;
+    font-family: $inputs-textarea-label-font;
+    font-size: $inputs-textarea-label-font-size;
+    font-weight: $inputs-textarea-label-font-weight;
+    color: $inputs-textarea-label-color;
+    line-height: $inputs-textarea-label-line-height;
+  }
+
+  &__secondary-label {
+    display: $inputs-textarea-secondary-label-display;
+    font-family: $inputs-textarea-secondary-label-font;
+    font-size: $inputs-textarea-secondary-label-font-size;
+    font-weight: $inputs-textarea-secondary-label-font-weight;
+    line-height: $inputs-textarea-secondary-label-line-height;
+  }
+
+  &__input {
+    display: $inputs-textarea-display;
+    box-sizing: $inputs-textarea-box-sizing;
+    width: $inputs-textarea-width;
+    height: $inputs-textarea-height;
+    min-height: $inputs-textarea-height;
+    padding: $inputs-textarea-padding;
+    font-family: $inputs-textarea-font;
+    font-size: $inputs-textarea-font-size;
+    font-weight: $inputs-textarea-font-weight;
+    color: $inputs-textarea-color;
+    vertical-align: top; // removing extra space under textarea
+    border: $inputs-textarea-border;
+    border-radius: $inputs-textarea-border-radius;
+    outline: $inputs-textarea-outline;
+
+    &::placeholder {
+      font-weight: $inputs-textarea-placeholder-font-weight;
+      font-style: $inputs-textarea-placeholder-font-style;
+      color: $inputs-textarea-placeholder-color;
+    }
+
+    &:focus {
+      border: $inputs-textarea-focus-border;
+      box-shadow: $inputs-textarea-focus-shadow;
+    }
+
+    &:disabled {
+      color: $inputs-textarea-disabled-color;
+      border: $inputs-textarea-disabled-border;
+      background-color: $inputs-textarea-disabled-background;
+    }
+  }
+
+  &__validation-container {
+    min-height: $inputs-textarea-validation-container-min-height;
+
+    .validation-message {
+      margin-top: $inputs-textarea-validation-message-margin-top;
+    }
+  }
+
+  &__over-limit {
+    color: $inputs-textarea-over-limit-color;
+  }
+}
+
+.has-error {
+  .#{$inputs-textarea-base-name}__input {
+    border: $inputs-textarea-has-error-border;
+    box-shadow: $inputs-textarea-has-error-shadow;
+
+    &:focus {
+      border: $inputs-textarea-focus-border;
+      box-shadow: $inputs-textarea-focus-shadow;
+    }
+  }
+}
+
+.inputs_small {
+  .#{$inputs-textarea-base-name}__input {
+    height: $inputs-textarea-small-height;
+    min-height: $inputs-textarea-small-height;
+    padding: $inputs-textarea-small-padding;
+  }
+}
+
+.input_s {
+  .#{$inputs-textarea-base-name}__input {
+    width: $inputs-textarea-small-width;
+  }
+}
+
+.input_m {
+  .#{$inputs-textarea-base-name}__input {
+    width: $inputs-textarea-medium-width;
+  }
+}
+
+.input_l {
+  .#{$inputs-textarea-base-name}__input {
+    width: $inputs-textarea-large-width;
+  }
+}
+
+.input_xl {
+  .#{$inputs-textarea-base-name}__input {
+    width: $inputs-textarea-xlarge-width;
+  }
+}
+
+.input_full {
+  .#{$inputs-textarea-base-name}__input {
+    width: $inputs-textarea-full-width;
+  }
+}
+
+.inputs_inline {
+  .#{$inputs-textarea-base-name}__group {
+    margin-bottom: $inputs-textarea-group-inline-margin-bottom;
+  }
+
+  .#{$inputs-textarea-base-name}__label-container {
+    display: $inputs-textarea-label-display-inline;
+    width: $inputs-textarea-label-inline-width;
+    margin-top: $inputs-textarea-label-inline-margin-top;
+    margin-right: $inputs-textarea-label-inline-margin-right;
+    vertical-align: top;
+    text-align: $inputs-textarea-label-inline-text-align;
+  }
+
+  .#{$inputs-textarea-base-name}__label {
+    line-height: $inputs-textarea-label-inline-line-height;
+  }
+
+  .#{$inputs-textarea-base-name}__input {
+    display: $inputs-textarea-display-inline;
+    width: $inputs-textarea-inline-width;
+    margin-top: $inputs-textarea-inline-margin-top;
+  }
+
+  .input_s {
+    .#{$inputs-textarea-base-name}__input {
+      width: $inputs-textarea-inline-small-width;
+    }
+  }
+
+  .input_m {
+    .#{$inputs-textarea-base-name}__input {
+      width: $inputs-textarea-inline-medium-width;
+    }
+  }
+
+  .input_l {
+    .#{$inputs-textarea-base-name}__input {
+      width: $inputs-textarea-inline-large-width;
+    }
+  }
+
+  .input_xl {
+    .#{$inputs-textarea-base-name}__input {
+      width: $inputs-textarea-inline-xlarge-width;
+    }
+  }
+
+  .input_full {
+    .#{$inputs-textarea-base-name}__input {
+      width: $inputs-textarea-inline-full-width;
+    }
+  }
+
+  .#{$inputs-textarea-base-name}__validation-container {
+    position: $inputs-textarea-inline-validation-container-position;
+    z-index: $inputs-inline-validation-container-z-index;
+    display: $inputs-textarea-inline-validation-container-display;
+    max-width: $inputs-textarea-inline-validation-container-max-width;
+    min-height: $inputs-textarea-inline-validation-container-min-height;
+    margin-top: $inputs-textarea-inline-validation-container-margin-top;
+    margin-left: $inputs-textarea-inline-validation-container-margin-left;
+    border-radius: $inputs-textarea-inline-validation-container-border-radius;
+    box-shadow: $inputs-textarea-inline-validation-container-box-shadow;
+    background-color: $inputs-textarea-inline-validation-container-background-color;
+
+    .validation-message {
+      margin: $inputs-textarea-inline-validation-message-margin;
+    }
+  }
+
+  &.inputs_small {
+    .#{$inputs-textarea-base-name}__validation-container {
+      margin-top: 0;
+    }
+  }
+}
+
+.inputs_table {
+  .#{$inputs-textarea-base-name}__group {
+    margin-bottom: $inputs-textarea-group-table-margin-bottom;
+  }
+}
+
+// Required / optional
+$inputs-textarea-requirement-font-size: $font-size-xs !default;
+$inputs-textarea-requirement-font-weight: $font-weight-bold !default;
+$inputs-textarea-requirement-color: $color-orange !default;
+$inputs-textarea-requirement-text-transform: uppercase !default;
+
+
+.#{$inputs-textarea-base-name}__requirement {
+  display: block;
+  font-size: $inputs-textarea-requirement-font-size;
+  font-weight: $inputs-textarea-requirement-font-weight;
+  color: $inputs-textarea-requirement-color;
+  line-height: 1;
+  text-transform: $inputs-textarea-requirement-text-transform;
+}

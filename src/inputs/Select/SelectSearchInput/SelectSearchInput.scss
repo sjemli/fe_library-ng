@@ -1,0 +1,42 @@
+@import '~@leveris/library-common/styles/constants';
+$base-name: 'lib-select-select-search-input';
+
+$select-search-input-border: $inputs-border !default;
+$select-search-input-border-radius: $inputs-border-radius !default;
+$select-search-input-color: $inputs-color !default;
+$select-search-input-box-shadow: none !default;
+$select-search-input-padding: 6px 12px !default;
+
+.#{$base-name} {
+  padding: 0 $size-sm;
+  margin: 0;
+  width: auto;
+
+  &__input {
+    &_delete {
+      padding-right: $size-2xl;
+    }
+  }
+
+  &__icon {
+    &_delete {
+      position: relative;
+      margin-left: -$size-2xl;
+      cursor: pointer;
+    }
+  }
+
+  &.input__group.input_full {
+    width: auto;
+    padding: $select-search-input-padding;
+  }
+}
+
+.has-error {
+  .#{$base-name}__input {
+    border: $select-search-input-border;
+    border-radius: $select-search-input-border-radius;
+    color: $select-search-input-color;
+    box-shadow: $select-search-input-box-shadow;
+  }
+}
